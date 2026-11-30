@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:19:19+09:00",
+ "updated": "2026-11-30T23:19:48+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -30,31 +30,10 @@
    "src": "manual"
   },
   {
-   "id": "pgazog",
-   "name": "ホタテ",
-   "loc": "fridge",
-   "added": "2026-11-15",
-   "src": "manual"
-  },
-  {
    "id": "pl27ah",
    "name": "卵",
    "loc": "fridge",
    "added": "2026-11-22",
-   "src": "manual"
-  },
-  {
-   "id": "pb7hhu",
-   "name": "かぼちゃ",
-   "loc": "fridge",
-   "added": "2026-11-23",
-   "src": "manual"
-  },
-  {
-   "id": "pco9f3",
-   "name": "玉ねぎ",
-   "loc": "pantry",
-   "added": "2026-11-23",
    "src": "manual"
   }
  ],
