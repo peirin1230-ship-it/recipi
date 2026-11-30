@@ -4,7 +4,7 @@ id: r-20261128-ninjin-to-jagaimo-no-slicer-hosogiri-gom
 title: にんじんとじゃがいものスライサー細切り ごま酢炒め
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-11-28'
 request: req-20261128-1550-kw5x
 generated_by: {model: claude-code, prompt_version: 11}
@@ -201,4 +201,4 @@ together: [r-20261128-hotate-to-kabocha-no-milk-cream-nikomi]
 - スライサーとザルも手洗い。スライサーの刃はスポンジで刃の向きに沿って洗う
 
 ## 作ったときのメモ
-
+- 2026-11-30 ・ 20 分（見込み 13）・ R 78 ・ F 3.7 ・ そのまま ・ 分量 ×2 ・ 📷 20261130-1.jpg
