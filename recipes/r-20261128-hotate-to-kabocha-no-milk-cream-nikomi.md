@@ -1,5 +1,5 @@
 ---
-listed: "2026-11-28T16:20:50+09:00"
+listed: '2026-11-28T16:20:50+09:00'
 id: r-20261128-hotate-to-kabocha-no-milk-cream-nikomi
 title: ホタテとかぼちゃのミルククリーム煮込み
 version: 1
@@ -188,8 +188,8 @@ cleanup:
   dishwasher: [bowl-m]
   hand: [pot20]
   note: 鍋は牛乳が焦げ付く前に、食べ始める前に湯を張っておくと落ちやすい
-photo: null
-stats: {cooked: 0, r_avg: null, f_avg: null, last: null}
+photo: photos/r-20261128-hotate-to-kabocha-no-milk-cream-nikomi/20261130-1.jpg
+stats: {cooked: 1, r_avg: 70, f_avg: 4.5, last: '2026-11-30'}
 detail: full
 together: [r-20261128-ninjin-to-jagaimo-no-slicer-hosogiri-gom]
 ---
@@ -288,4 +288,5 @@ together: [r-20261128-ninjin-to-jagaimo-no-slicer-hosogiri-gom]
 - 鍋は牛乳が焦げ付く前に、食べ始める前に湯を張っておくと落ちやすい
 
 ## 作ったときのメモ
+
 - 2026-11-30 ・ 65 分（見込み 43）・ R 70 ・ F 4.5 ・ 少し変えた ・ 📷 20261130-1.jpg

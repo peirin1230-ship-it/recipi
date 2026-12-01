@@ -1,24 +1,24 @@
 # profile/learned.yml — nightly-learn（scripts/learn.py）が logs/ から生成する。手で直さない（直すなら profile/overrides.yml）。
-updated: '2026-11-26'
+updated: '2026-12-01'
 window_days: 90
-n_logs: 38
-last_log_id: o4z9ii983jlj
-speed_factor: {overall: 0.96, prep: 1.18, heat: 1.04, serve: 0.86}
+n_logs: 40
+last_log_id: 4pupbmcjnesm
+speed_factor: {overall: 1.05, prep: 1.2, heat: 1.06, serve: 0.86}
 likes:
-- {key: 煮込み, score: 0.95, n: 4}
+- {key: 煮込み, score: 0.89, n: 5}
 - {key: チョッパー, score: 0.85, n: 10}
-- {key: 鍋ひとつ, score: 0.83, n: 8}
-- {key: 牛乳, score: 0.82, n: 10}
+- {key: 牛乳, score: 0.81, n: 11}
+- {key: 鍋ひとつ, score: 0.81, n: 9}
 - {key: しらす, score: 0.71, n: 3}
 - {key: スープ, score: 0.7, n: 9}
 - {key: 炊飯器, score: 0.69, n: 5}
 - {key: 卵, score: 0.61, n: 9}
 - {key: 炊き込みご飯, score: 0.6, n: 5}
 - {key: 米, score: 0.56, n: 6}
-- {key: にんじん, score: 0.56, n: 6}
-- {key: かぼちゃ, score: 0.52, n: 7}
-- {key: 子ども取り分け, score: 0.43, n: 21}
-- {key: 時短, score: 0.43, n: 7}
+- {key: じゃがいも, score: 0.56, n: 3}
+- {key: かぼちゃ, score: 0.54, n: 8}
+- {key: にんじん, score: 0.5, n: 7}
+- {key: 子ども取り分け, score: 0.43, n: 23}
 - {key: 低温調理, score: 0.43, n: 4}
 dislikes:
 - {key: 煮物, score: -0.56, n: 3}
@@ -26,10 +26,10 @@ dislikes:
 - {key: 作り置き, score: -0.4, n: 3}
 - {key: ブロッコリー, score: -0.24, n: 3}
 partner:
-  likes: [煮込み, 牛すじ, じゃがいも, ミキサー, 炒め物, 大豆水煮, 鍋ひとつ, 牛乳]
+  likes: [牛すじ, ミキサー, 炒め物, 大豆水煮, 煮込み, チョッパー, 鍋ひとつ, 牛乳]
   dislikes: [なす, レンジ, 豆腐, 野菜, いわしつみれ]
 kid:
-  eats_well: [子ども取り分け, 牛乳, チョッパー, スープ, 卵, 鍋ひとつ, かぼちゃ, 炊き込みご飯, 米, 時短, 副菜, 煮込み]
+  eats_well: [子ども取り分け, 牛乳, チョッパー, スープ, 卵, 鍋ひとつ, かぼちゃ, 時短, 副菜, にんじん, 炊き込みご飯, 米]
   refuses: []
   works_if: [甘めの味（BBQ風・ミルク・さつまいも）なら半分以上食べる]
 equipment_notes: [レンジ加熱ではにんじんが固く残るので、フライパンで炒めて柔らかくする, 低温調理の焼き芋風は硬め・甘み弱め。70℃に達してから入れ時間を長めに]
@@ -104,11 +104,20 @@ quality:
   adoption: 1.0
   prompt_versions: {'11': 2}
 - week: 2026-W48
-  generated: 4
+  generated: 5
   cooked: 4
   f_avg: 5.0
   r_avg: 76
   time_err_median: 0.69
   new_ratio: 0.75
-  adoption: 1.0
-  prompt_versions: {'11': 4}
+  adoption: 0.8
+  prompt_versions: {'11': 5}
+- week: 2026-W49
+  generated: 0
+  cooked: 2
+  f_avg: 4.1
+  r_avg: 74
+  time_err_median: 0.53
+  new_ratio: 1.0
+  adoption: null
+  prompt_versions: {}
