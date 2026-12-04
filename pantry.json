@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:33:55+09:00",
+ "updated": "2026-12-04T17:34:00+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -88,6 +88,13 @@
   {
    "id": "pq5533",
    "name": "調理済みうずらの卵",
+   "loc": "fridge",
+   "added": "2026-12-04",
+   "src": "manual"
+  },
+  {
+   "id": "p5h71h",
+   "name": "納豆",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
