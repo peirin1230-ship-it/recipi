@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:57:50+09:00",
+ "updated": "2026-12-04T16:58:11+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -67,6 +67,13 @@
   {
    "id": "pjzyni",
    "name": "豚肩ロース肉",
+   "loc": "fridge",
+   "added": "2026-12-04",
+   "src": "manual"
+  },
+  {
+   "id": "psx3rd",
+   "name": "めかじき",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
