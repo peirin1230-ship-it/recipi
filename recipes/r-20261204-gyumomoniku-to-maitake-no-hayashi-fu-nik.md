@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-04T17:41:46+09:00"
 id: r-20261204-gyumomoniku-to-maitake-no-hayashi-fu-nik
 title: 牛もも肉とまいたけのハヤシ風煮込み
 version: 1
