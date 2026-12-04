@@ -1,0 +1,21 @@
+{
+ "id": "req-20261204-1736-l0g3",
+ "ts": "2026-12-04T17:36:24+09:00",
+ "type": "recipe_detail",
+ "time_budget": 0,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [],
+ "exclude": [],
+ "note": "",
+ "mode": "auto",
+ "parent": "req-20261204-1706-ptkz",
+ "alternative": 0,
+ "status": "pending",
+ "error": null,
+ "result": null
+}
