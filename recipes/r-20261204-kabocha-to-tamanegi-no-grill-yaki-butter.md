@@ -4,7 +4,7 @@ id: r-20261204-kabocha-to-tamanegi-no-grill-yaki-butter
 title: かぼちゃと玉ねぎのグリル焼き バター醤油
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-04'
 request: req-20261204-1736-l0g3
 generated_by: {model: claude-code, prompt_version: 11}
@@ -176,4 +176,4 @@ together: [r-20261204-buta-kata-rosu-no-maitake-maki-mushiyaki]
 - グリルの受け皿は使った日に洗う。包丁・まな板は食洗機へ
 
 ## 作ったときのメモ
-
+- 2026-12-04 ・ 39 分（見込み 18）・ R 53 ・ F 3.7 ・ そのまま ・ 分量 ×2 ・ 📷 20261204-1.jpg
