@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-04T17:42:08+09:00"
 id: r-20261204-buta-kata-rosu-no-maitake-maki-mushiyaki
 title: 豚肩ロース肉のまいたけ巻き 蒸し焼き照り
 version: 1
