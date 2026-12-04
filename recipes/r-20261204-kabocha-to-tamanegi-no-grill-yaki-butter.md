@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-04T17:42:11+09:00"
 id: r-20261204-kabocha-to-tamanegi-no-grill-yaki-butter
 title: かぼちゃと玉ねぎのグリル焼き バター醤油
 version: 1
