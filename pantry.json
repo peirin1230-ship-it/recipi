@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:34:00+09:00",
+ "updated": "2026-12-04T17:34:10+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -95,6 +95,13 @@
   {
    "id": "p5h71h",
    "name": "納豆",
+   "loc": "fridge",
+   "added": "2026-12-04",
+   "src": "manual"
+  },
+  {
+   "id": "p8wsw0",
+   "name": "豆腐",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
