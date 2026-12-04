@@ -1,4 +1,5 @@
 ---
+listed: false
 id: r-20261204-kabocha-no-grill-yaki-olive-oil-shio
 title: かぼちゃのグリル焼き オリーブオイル塩
 version: 1
