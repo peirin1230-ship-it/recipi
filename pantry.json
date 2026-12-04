@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:56:45+09:00",
+ "updated": "2026-12-04T16:56:50+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -40,6 +40,13 @@
    "id": "pd270w",
    "name": "まいたけ",
    "loc": "fridge",
+   "added": "2026-12-04",
+   "src": "manual"
+  },
+  {
+   "id": "p93459",
+   "name": "玉ねぎ",
+   "loc": "pantry",
    "added": "2026-12-04",
    "src": "manual"
   }
