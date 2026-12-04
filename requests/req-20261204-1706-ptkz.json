@@ -13,7 +13,702 @@
  "exclude": [],
  "note": "",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "豚肩ロース肉のまいたけ巻き 蒸し焼き照り",
+    "minutes": 30,
+    "why": "在庫の豚肩ロースとまいたけで、巻いて蒸し焼きにする新しい形",
+    "kind": "new"
+   },
+   {
+    "title": "めかじきの片栗粉ソテー まいたけバターあんかけ",
+    "minutes": 25,
+    "why": "まだ作っていないめかじきのソテー。片栗粉で身をしっとり保つ",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261204-gyumomoniku-to-maitake-no-hayashi-fu-nik",
+  "recipe": {
+   "id": "r-20261204-gyumomoniku-to-maitake-no-hayashi-fu-nik",
+   "title": "牛もも肉とまいたけのハヤシ風煮込み",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-04",
+   "request": "req-20261204-1706-ptkz",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 0,
+    "planned": 87,
+    "active": 34,
+    "raw_estimate": 83,
+    "speed_factor": 1.05
+   },
+   "image_text": "つやのある赤茶色のソースに、ほろっと柔らかい牛もも肉とまいたけがたっぷり沈んだ煮込み。チョッパーで刻んだ玉ねぎが溶けてとろみになり、牛乳でまろやかな色に仕上がる。",
+   "dishes": [
+    {
+     "name": "牛もも肉とまいたけのハヤシ風煮込み",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "pot20",
+    "gas-l",
+    "kettle",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "牛もも肉",
+     "qty": 300,
+     "unit": "g",
+     "grams": 300,
+     "pantry": "牛もも肉",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ヨーグルト",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": "ヨーグルト",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "玉ねぎ",
+     "qty": 1,
+     "unit": "個",
+     "grams": 200,
+     "pantry": "玉ねぎ",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "まいたけ",
+     "qty": 1,
+     "unit": "パック",
+     "grams": 100,
+     "pantry": "まいたけ",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "小麦粉",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 9,
+     "pantry": "小麦粉",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": "片栗粉",
+     "use_up": false
+    },
+    {
+     "name": "バター",
+     "qty": 10,
+     "unit": "g",
+     "grams": 10,
+     "pantry": "バター",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": "サラダ油 小さじ 2",
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 300,
+     "unit": "ml",
+     "grams": 300,
+     "pantry": null,
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ケチャップ",
+     "qty": 3,
+     "unit": "大さじ",
+     "grams": 45,
+     "pantry": "ケチャップ",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "砂糖",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "牛乳",
+     "qty": 100,
+     "unit": "ml",
+     "grams": 100,
+     "pantry": "牛乳",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 6,
+     "pantry": "醤油",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "コンソメ",
+     "qty": 0.5,
+     "unit": "個",
+     "grams": 2.5,
+     "pantry": "コンソメ",
+     "for": "牛もも肉とまいたけのハヤシ風煮込み",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "煮込み",
+    "鍋ひとつ",
+    "チョッパー",
+    "牛乳",
+    "子ども取り分け",
+    "洋食"
+   ],
+   "salt": {
+    "total_g": 3.8,
+    "adult_per_serving_g": 1.75,
+    "kid_g": 0.3
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "牛肉は 1cm 以下に刻み、まいたけは 5mm に刻む。玉ねぎは溶けているのでそのまま",
+    "note": "ケチャップと牛乳を入れて煮た段階（醤油・コンソメの前）で取り分ける。ケチャップの甘さで食べやすい。冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": true,
+    "reheat": "鍋で湯気が立つまで温めるか、600W で 1 人分 1 分 30 秒〜2 分。途中で混ぜ、水 小さじ 1 を足す"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "牛もも肉を一口大に切り、ヨーグルトを揉み込む"
+    },
+    {
+     "minute": 4,
+     "lane": "hands",
+     "text": "漬けている間に玉ねぎをチョッパーでみじん切り、まいたけをほぐす。ケトルで湯 300ml"
+    },
+    {
+     "minute": 24,
+     "lane": "gas-l",
+     "text": "鍋でバターを溶かし、牛肉の表面を焼く"
+    },
+    {
+     "minute": 28,
+     "lane": "gas-l",
+     "text": "玉ねぎ・まいたけを炒め、小麦粉をふって炒める"
+    },
+    {
+     "minute": 32,
+     "lane": "gas-l",
+     "text": "湯を入れて煮立て、あくを取る"
+    },
+    {
+     "minute": 34,
+     "lane": "gas-l",
+     "text": "蓋をして弱火で 35 分煮込む（この間に副菜のかぼちゃのグリル焼き）"
+    },
+    {
+     "minute": 69,
+     "lane": "gas-l",
+     "text": "ケチャップ・砂糖・牛乳を入れて 5 分煮る"
+    },
+    {
+     "minute": 74,
+     "lane": "hands",
+     "text": "子どもの分を取り分けて刻む"
+    },
+    {
+     "minute": 76,
+     "lane": "gas-l",
+     "text": "醤油・コンソメを入れて 3 分煮る"
+    },
+    {
+     "minute": 79,
+     "lane": "hands",
+     "text": "盛り付け・配膳"
+    },
+    {
+     "minute": 83,
+     "lane": "hands",
+     "text": "できあがり"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 1,
+     "title": "牛肉にヨーグルトを揉み込む",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 4,
+     "start": 0,
+     "heat": null,
+     "text": "牛もも肉 300g を 3cm の一口大に切り、ボウル（中）でヨーグルト 大さじ 2 を揉み込む。脂の少ない牛ももを柔らかくする下味。",
+     "cue": "肉の表面全体が白っぽくヨーグルトで覆われている",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "牛もも肉",
+      "ヨーグルト"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 2,
+     "title": "漬けて待つ間に野菜の下ごしらえ",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 6,
+     "start": 4,
+     "heat": null,
+     "text": "肉は 20 分以上そのまま置く。その間に玉ねぎ 1 個を 4 つに切ってぶんぶんチョッパーでみじん切り（30 秒）、まいたけ 1 パックを小房にほぐす。電気ケトルで湯 300ml を沸かしておく。使い終わったチョッパーとまな板を洗う。",
+     "cue": "玉ねぎが 2〜3mm の粒にそろっている",
+     "caution": null,
+     "timer": 1200,
+     "kid": null,
+     "ingredients": [
+      "玉ねぎ",
+      "まいたけ",
+      "水"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 3,
+     "title": "牛肉の表面を焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 4,
+     "start": 24,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "鍋（pot20）を中火で温め、バター 10g を溶かす。牛肉をヨーグルトごと並べ、1 分半ほど触らずに焼き、返して全体の色を変える。",
+     "cue": "表面に焼き色が付き、赤い部分が見えなくなる",
+     "caution": "ヨーグルトが付いているので焦げやすい。中火より上げない",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "バター"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 4,
+     "title": "玉ねぎとまいたけを炒める",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 4,
+     "start": 28,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "玉ねぎとまいたけを入れて 3 分炒め、小麦粉 大さじ 1 をふり入れて粉っぽさが無くなるまで 1 分炒める。",
+     "cue": "玉ねぎが透き通ってしんなりし、粉が見えなくなる",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "玉ねぎ",
+      "まいたけ",
+      "小麦粉"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 5,
+     "title": "湯を入れて煮立てる",
+     "kind": "heat",
+     "tag": "boil",
+     "minutes": 2,
+     "start": 32,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "強火"
+     },
+     "text": "ケトルの湯 300ml を入れて底をこそげながら混ぜ、煮立ったら浮いたあくをお玉で取る。",
+     "cue": "全体がぐつぐつ沸き、灰色のあくが寄ってくる",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "水"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 6,
+     "title": "弱火で煮込む",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 35,
+     "start": 34,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "蓋をして弱火で 35 分煮込む。10 分ごとに底から混ぜる。この間に副菜のかぼちゃのグリル焼きを作る。",
+     "cue": "肉に竹串がすっと通り、切ると中まで茶色で赤みが無い（中心まで火が通った目安）",
+     "caution": "焦げ付かないよう、底から混ぜる。水が減りすぎたら湯を 50ml 足す",
+     "timer": 2100,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 7,
+     "title": "ケチャップと牛乳で煮る",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 5,
+     "start": 69,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "ケチャップ 大さじ 3、砂糖 小さじ 1、牛乳 100ml を入れて混ぜ、蓋を取って弱火で 5 分煮る。",
+     "cue": "ソースが赤茶色になり、お玉の背に薄く残るとろみが付く",
+     "caution": "牛乳を入れたら沸騰させない（分離する）",
+     "timer": 300,
+     "kid": null,
+     "ingredients": [
+      "ケチャップ",
+      "砂糖",
+      "牛乳"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 8,
+     "title": "子どもの分を取り分ける",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 2,
+     "start": 74,
+     "heat": null,
+     "text": "醤油・コンソメの前に、子どもの分（肉 3〜4 切れとソース お玉 1/2）を器に取り分け、牛肉は 1cm 以下、まいたけは 5mm に刻む。",
+     "cue": "肉が指でほぐれるくらい柔らかい",
+     "caution": null,
+     "timer": null,
+     "kid": "刻んで冷ましてから出す。ご飯に混ぜて丸めると手づかみで食べやすい",
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 9,
+     "title": "大人の味に仕上げる",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 3,
+     "start": 76,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "残りに醤油 小さじ 1 とコンソメ 1/2 個を入れ、溶かしながら弱火で 3 分煮る。",
+     "cue": "コンソメが溶けて香りが立ち、表面がふつふつする",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "醤油",
+      "コンソメ"
+     ]
+    },
+    {
+     "dish": "牛もも肉とまいたけのハヤシ風煮込み",
+     "n": 10,
+     "title": "盛り付ける",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 4,
+     "start": 79,
+     "heat": null,
+     "text": "深めの器に盛り、副菜のかぼちゃのグリル焼きを添えて配膳する。",
+     "cue": "湯気が立っている",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分は冷めているか確かめてから出す",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "pot20"
+    ],
+    "note": "ぶんぶんチョッパー・包丁・まな板は煮込みの 35 分の間に手洗いしておく"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261204-kabocha-no-grill-yaki-olive-oil-shio"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261204-kabocha-no-grill-yaki-olive-oil-shio"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261204-kabocha-no-grill-yaki-olive-oil-shio",
+    "title": "かぼちゃのグリル焼き オリーブオイル塩",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-04",
+    "request": "req-20261204-1706-ptkz",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 0,
+     "planned": 13,
+     "active": 7,
+     "raw_estimate": 13,
+     "speed_factor": 1.05
+    },
+    "image_text": "濃い黄色の断面に、こんがり茶色の焼き目が付いたかぼちゃの薄切り。オリーブオイルのつやと、ほんのりの塩で甘さが引き立つ。",
+    "dishes": [
+     {
+      "name": "かぼちゃのグリル焼き オリーブオイル塩",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "grill"
+    ],
+    "ingredients": [
+     {
+      "name": "かぼちゃ",
+      "qty": 0.125,
+      "unit": "個",
+      "grams": 150,
+      "pantry": "かぼちゃ",
+      "for": "かぼちゃのグリル焼き オリーブオイル塩",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "オリーブオイル",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 8,
+      "pantry": "オリーブオイル",
+      "for": "かぼちゃのグリル焼き オリーブオイル塩",
+      "substitute": "サラダ油",
+      "use_up": false
+     },
+     {
+      "name": "塩",
+      "qty": 0.1,
+      "unit": "小さじ",
+      "grams": 0.6,
+      "pantry": "塩",
+      "for": "かぼちゃのグリル焼き オリーブオイル塩",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "かぼちゃ",
+     "グリル",
+     "手づかみ"
+    ],
+    "salt": {
+     "total_g": 0.6,
+     "adult_per_serving_g": 0.3,
+     "kid_g": 0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "皮を外して 1cm 幅のスティック",
+     "note": "塩をふる前に取り分ける。かぼちゃの甘さだけで食べられる。冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "トースターで 2 分、または 600W で 30 秒"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "grill",
+      "text": "グリルを予熱（2 分）"
+     },
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "かぼちゃの種を取り 7mm の薄切りにし、オリーブオイルをからめる"
+     },
+     {
+      "minute": 3,
+      "lane": "grill",
+      "text": "かぼちゃを並べて 8 分焼く"
+     },
+     {
+      "minute": 3,
+      "lane": "hands",
+      "text": "まな板・包丁を洗う"
+     },
+     {
+      "minute": 11,
+      "lane": "hands",
+      "text": "子どもの分を取り分け、大人の分に塩をふって盛る"
+     },
+     {
+      "minute": 13,
+      "lane": "hands",
+      "text": "できあがり"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "かぼちゃのグリル焼き オリーブオイル塩",
+      "n": 1,
+      "title": "かぼちゃを切る",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 3,
+      "start": 0,
+      "heat": null,
+      "text": "魚焼きグリルを 2 分予熱する。かぼちゃ 1/8 個の種とわたをスプーンで取り、7mm 厚の薄切りにする。オリーブオイル 小さじ 2 を全体にからめる。",
+      "cue": "切り口全体にオイルのつやがある",
+      "caution": "かぼちゃは硬いので、平らな面を下にして包丁の背に手を添えて切る",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "かぼちゃ",
+       "オリーブオイル"
+      ]
+     },
+     {
+      "dish": "かぼちゃのグリル焼き オリーブオイル塩",
+      "n": 2,
+      "title": "グリルで焼く",
+      "kind": "wait",
+      "tag": "sear",
+      "minutes": 8,
+      "start": 3,
+      "heat": {
+       "equipment": "grill",
+       "level": "両面焼き 中火"
+      },
+      "text": "魚焼きグリルにかぼちゃを重ならないように並べ、8 分焼く（片面焼きなら 5 分で返して 3 分）。焼いている間に包丁とまな板を洗う。",
+      "cue": "表面に茶色の焼き目が付き、竹串がすっと通る",
+      "caution": null,
+      "timer": 480,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "かぼちゃのグリル焼き オリーブオイル塩",
+      "n": 3,
+      "title": "取り分けて塩をふる",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 2,
+      "start": 11,
+      "heat": null,
+      "text": "子どもの分 2〜3 枚を先に取り、皮を外して 1cm 幅のスティックに切る。大人の分に塩 小さじ 1/10（ひとつまみ）をふって盛る。",
+      "cue": "かぼちゃが指で押すとやわらかくへこむ",
+      "caution": null,
+      "timer": null,
+      "kid": "皮を外したスティックにして冷ましてから。手づかみで食べられる",
+      "ingredients": [
+       "塩"
+      ]
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [],
+     "hand": [
+      "grill"
+     ],
+     "note": "包丁・まな板は焼いている間に洗う。グリルの受け皿は使った日に洗う"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261204-gyumomoniku-to-maitake-no-hayashi-fu-nik"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-04T17:09:03+09:00"
 }
