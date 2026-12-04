@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:34:10+09:00",
+ "updated": "2026-12-04T19:05:59+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -37,13 +37,6 @@
    "src": "manual"
   },
   {
-   "id": "pd270w",
-   "name": "まいたけ",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
    "id": "p93459",
    "name": "玉ねぎ",
    "loc": "pantry",
@@ -60,13 +53,6 @@
   {
    "id": "pbjge8",
    "name": "牛もも肉",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
-   "id": "pjzyni",
-   "name": "豚肩ロース肉",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
