@@ -1,8 +1,8 @@
 # profile/learned.yml — nightly-learn（scripts/learn.py）が logs/ から生成する。手で直さない（直すなら profile/overrides.yml）。
-updated: '2026-12-01'
+updated: '2026-12-05'
 window_days: 90
-n_logs: 40
-last_log_id: 4pupbmcjnesm
+n_logs: 42
+last_log_id: vm3vhj1f2ozq
 speed_factor: {overall: 1.05, prep: 1.2, heat: 1.06, serve: 0.86}
 likes:
 - {key: 煮込み, score: 0.89, n: 5}
@@ -12,13 +12,13 @@ likes:
 - {key: しらす, score: 0.71, n: 3}
 - {key: スープ, score: 0.7, n: 9}
 - {key: 炊飯器, score: 0.69, n: 5}
+- {key: 手づかみ, score: 0.64, n: 3}
 - {key: 卵, score: 0.61, n: 9}
 - {key: 炊き込みご飯, score: 0.6, n: 5}
 - {key: 米, score: 0.56, n: 6}
 - {key: じゃがいも, score: 0.56, n: 3}
-- {key: かぼちゃ, score: 0.54, n: 8}
+- {key: かぼちゃ, score: 0.5, n: 9}
 - {key: にんじん, score: 0.5, n: 7}
-- {key: 子ども取り分け, score: 0.43, n: 23}
 - {key: 低温調理, score: 0.43, n: 4}
 dislikes:
 - {key: 煮物, score: -0.56, n: 3}
@@ -29,7 +29,7 @@ partner:
   likes: [牛すじ, ミキサー, 炒め物, 大豆水煮, 煮込み, チョッパー, 鍋ひとつ, 牛乳]
   dislikes: [なす, レンジ, 豆腐, 野菜, いわしつみれ]
 kid:
-  eats_well: [子ども取り分け, 牛乳, チョッパー, スープ, 卵, 鍋ひとつ, かぼちゃ, 時短, 副菜, にんじん, 炊き込みご飯, 米]
+  eats_well: [子ども取り分け, 牛乳, チョッパー, スープ, 卵, 鍋ひとつ, かぼちゃ, 副菜, 時短, にんじん, 玉ねぎ, 炊き込みご飯]
   refuses: []
   works_if: [甘めの味（BBQ風・ミルク・さつまいも）なら半分以上食べる]
 equipment_notes: [レンジ加熱ではにんじんが固く残るので、フライパンで炒めて柔らかくする, 低温調理の焼き芋風は硬め・甘み弱め。70℃に達してから入れ時間を長めに]
@@ -77,14 +77,14 @@ quality:
   adoption: null
   prompt_versions: {}
 - week: 2026-W45
-  generated: 8
+  generated: 3
   cooked: 7
   f_avg: 4.11
   r_avg: 70
   time_err_median: 0.4
   new_ratio: 0.86
-  adoption: 0.88
-  prompt_versions: {'10': 8}
+  adoption: 2.33
+  prompt_versions: {'10': 3}
 - week: 2026-W46
   generated: 10
   cooked: 6
@@ -113,11 +113,11 @@ quality:
   adoption: 0.8
   prompt_versions: {'11': 5}
 - week: 2026-W49
-  generated: 0
-  cooked: 2
-  f_avg: 4.1
-  r_avg: 74
-  time_err_median: 0.53
+  generated: 2
+  cooked: 4
+  f_avg: 3.9
+  r_avg: 65
+  time_err_median: 0.85
   new_ratio: 1.0
-  adoption: null
-  prompt_versions: {}
+  adoption: 2.0
+  prompt_versions: {'11': 2}

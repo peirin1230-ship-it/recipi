@@ -1,5 +1,5 @@
 ---
-listed: "2026-12-04T17:42:08+09:00"
+listed: '2026-12-04T17:42:08+09:00'
 id: r-20261204-buta-kata-rosu-no-maitake-maki-mushiyaki
 title: 豚肩ロース肉のまいたけ巻き 蒸し焼き照り
 version: 1
@@ -143,8 +143,8 @@ cleanup:
   dishwasher: [bowl-m]
   hand: [fp26]
   note: 包丁・まな板・菜箸も食洗機へ。たれが焦げつく前に、フライパンが温かいうちに湯を張っておく
-photo: null
-stats: {cooked: 0, r_avg: null, f_avg: null, last: null}
+photo: photos/r-20261204-buta-kata-rosu-no-maitake-maki-mushiyaki/20261204-1.jpg
+stats: {cooked: 1, r_avg: 60, f_avg: 3.7, last: '2026-12-04'}
 detail: full
 together: [r-20261204-kabocha-to-tamanegi-no-grill-yaki-butter]
 ---
@@ -229,4 +229,5 @@ together: [r-20261204-kabocha-to-tamanegi-no-grill-yaki-butter]
 - 包丁・まな板・菜箸も食洗機へ。たれが焦げつく前に、フライパンが温かいうちに湯を張っておく
 
 ## 作ったときのメモ
+
 - 2026-12-04 ・ 70 分（見込み 32）・ R 60 ・ F 3.7 ・ そのまま ・ 分量 ×1.5 ・ 📷 20261204-1.jpg
