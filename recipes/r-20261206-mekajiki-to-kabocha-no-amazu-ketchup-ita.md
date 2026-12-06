@@ -4,7 +4,7 @@ id: r-20261206-mekajiki-to-kabocha-no-amazu-ketchup-ita
 title: めかじきとかぼちゃの甘酢ケチャップ炒め
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-06'
 request: req-20261206-2133-qzsf
 generated_by: {model: claude-code, prompt_version: 11}
@@ -295,4 +295,4 @@ together: [r-20261206-gobo-to-ninjin-no-slicer-hosogiri-goma-m]
 - フライパンはたれが焦げつく前に、温かいうちに湯で流して洗う
 
 ## 作ったときのメモ
-
+- 2026-12-07 ・ 22 分（見込み 32）・ R 73 ・ F 3 ・ そのまま ・ 気づき: 片栗粉が多い気がする ・ 📷 20261207-1.jpg
