@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:41:08+09:00",
+ "updated": "2026-12-07T01:03:41+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -37,29 +37,8 @@
    "src": "manual"
   },
   {
-   "id": "p93459",
-   "name": "玉ねぎ",
-   "loc": "pantry",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
-   "id": "pg6k3m",
-   "name": "かぼちゃ",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
    "id": "pbjge8",
    "name": "牛もも肉",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
-   "id": "psx3rd",
-   "name": "めかじき",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
