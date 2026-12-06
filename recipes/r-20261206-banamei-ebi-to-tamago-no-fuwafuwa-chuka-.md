@@ -4,7 +4,7 @@ id: r-20261206-banamei-ebi-to-tamago-no-fuwafuwa-chuka-
 title: バナメイエビと卵のふんわり中華炒め
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-06'
 request: req-20261206-2141-gfn7
 generated_by: {model: claude-code, prompt_version: 11}
@@ -231,4 +231,4 @@ together: [r-20261206-ninjin-no-slicer-hosogiri-okaka-butter-m]
 - 包丁・まな板・菜箸・計量スプーンは手洗い。fp26 は卵がこびりつく前に湯で流す
 
 ## 作ったときのメモ
-
+- 2026-12-07 ・ 15 分（見込み 22）・ R 87 ・ F 4.3 ・ そのまま ・ 分量 ×1.5 ・ 📷 20261207-1.jpg
