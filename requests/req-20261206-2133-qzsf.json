@@ -1,0 +1,21 @@
+{
+ "id": "req-20261206-2133-qzsf",
+ "ts": "2026-12-06T21:33:32+09:00",
+ "type": "dinner",
+ "time_budget": 0,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "めかじき"
+ ],
+ "exclude": [],
+ "note": "野菜も取れる一品料理で炒める系",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
