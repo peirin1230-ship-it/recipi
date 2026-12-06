@@ -1,0 +1,19 @@
+{
+ "id": "req-20261206-2123-7vsg",
+ "ts": "2026-12-06T21:23:11+09:00",
+ "type": "dinner",
+ "time_budget": 0,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [],
+ "exclude": [],
+ "note": "野菜も取れる一品料理",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
