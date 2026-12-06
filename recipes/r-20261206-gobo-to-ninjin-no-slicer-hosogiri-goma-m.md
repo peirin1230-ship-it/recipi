@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-06T21:37:33+09:00"
 id: r-20261206-gobo-to-ninjin-no-slicer-hosogiri-goma-m
 title: ごぼうとにんじんのスライサー細切り ごまマヨサラダ
 version: 1
