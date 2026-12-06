@@ -15,7 +15,824 @@
  "exclude": [],
  "note": "野菜も取れる一品料理で炒める系",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "めかじきとにんじんの低温調理 オリーブオイル煮（コンフィ風）",
+    "minutes": 80,
+    "why": "時間無制限なので低温調理でしっとり。炒め物と調理法を変えた案",
+    "kind": "new"
+   },
+   {
+    "title": "牛もも肉と玉ねぎ・にんじんのチョッパーそぼろ炒め丼",
+    "minutes": 25,
+    "why": "主材料を牛に変え、チョッパーで野菜を細かく刻んで子どもも食べやすい炒め物",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261206-mekajiki-to-kabocha-no-amazu-ketchup-ita",
+  "recipe": {
+   "id": "r-20261206-mekajiki-to-kabocha-no-amazu-ketchup-ita",
+   "title": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-06",
+   "request": "req-20261206-2133-qzsf",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 0,
+    "planned": 32,
+    "active": 23,
+    "raw_estimate": 29,
+    "speed_factor": 1.05
+   },
+   "image_text": "片栗粉をまとったつやのあるめかじきと、黄色いかぼちゃ・透き通った玉ねぎに、赤い甘酢ケチャップのたれが照りよく絡んでいる。白い皿に山高に盛り、たれが少し皿に流れている。",
+   "dishes": [
+    {
+     "name": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "gas-r",
+    "fp26",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "めかじき",
+     "qty": 3,
+     "unit": "切れ",
+     "grams": 300,
+     "pantry": "めかじき",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "かぼちゃ",
+     "qty": 0.125,
+     "unit": "個",
+     "grams": 200,
+     "pantry": "かぼちゃ",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "玉ねぎ",
+     "qty": 0.5,
+     "unit": "個",
+     "grams": 100,
+     "pantry": "玉ねぎ",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "酒",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 15,
+     "pantry": "酒",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "塩",
+     "qty": 0.25,
+     "unit": "小さじ",
+     "grams": 1.5,
+     "pantry": "塩",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "片栗粉",
+     "qty": 1.5,
+     "unit": "大さじ",
+     "grams": 14,
+     "pantry": "片栗粉",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 12,
+     "pantry": "サラダ油",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 3,
+     "unit": "大さじ",
+     "grams": 45,
+     "pantry": null,
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ケチャップ",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 34,
+     "pantry": "ケチャップ",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "酢",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 15,
+     "pantry": "酢",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 6,
+     "pantry": "砂糖",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 6,
+     "pantry": "醤油",
+     "for": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "炒め物",
+    "魚",
+    "甘酢",
+    "かぼちゃ",
+    "子ども取り分け",
+    "野菜たっぷり"
+   ],
+   "salt": {
+    "total_g": 3.4,
+    "adult_per_serving_g": 1.6,
+    "kid_g": 0.3
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "1cm 角。めかじきは皮を外してほぐし、かぼちゃは皮を外して手づかみできる 1cm 角に",
+    "note": "たれを入れる前に取り分ける（下味の塩だけ）。かぼちゃと玉ねぎは蓋をして柔らかく蒸し焼きにしてあるので歯ぐきでつぶせる。冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": false,
+    "reheat": "レンジ 600W で 1 人分 1 分 30 秒、途中で混ぜて湯気が立つまで。水 小さじ 1 を足すと乾かない"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "めかじきをそぎ切りにして酒・塩で下味"
+    },
+    {
+     "minute": 2,
+     "lane": "hands",
+     "text": "かぼちゃの種とわたを取る"
+    },
+    {
+     "minute": 4,
+     "lane": "hands",
+     "text": "かぼちゃを 7mm 厚の一口大に切る"
+    },
+    {
+     "minute": 7,
+     "lane": "hands",
+     "text": "玉ねぎをくし切り"
+    },
+    {
+     "minute": 10,
+     "lane": "gas-r",
+     "text": "かぼちゃを焼く（中火）"
+    },
+    {
+     "minute": 12,
+     "lane": "gas-r",
+     "text": "水を入れて蓋、弱火で蒸し焼き"
+    },
+    {
+     "minute": 12,
+     "lane": "hands",
+     "text": "めかじきに片栗粉、甘酢ケチャップだれを混ぜる"
+    },
+    {
+     "minute": 16,
+     "lane": "gas-r",
+     "text": "玉ねぎを加えて炒める"
+    },
+    {
+     "minute": 18,
+     "lane": "gas-r",
+     "text": "めかじきを焼く"
+    },
+    {
+     "minute": 21,
+     "lane": "gas-r",
+     "text": "裏返して蓋、余熱で火を通す"
+    },
+    {
+     "minute": 22,
+     "lane": "hands",
+     "text": "子どもの分を取り分けて刻む"
+    },
+    {
+     "minute": 24,
+     "lane": "gas-r",
+     "text": "たれを入れて絡める（弱火）"
+    },
+    {
+     "minute": 26,
+     "lane": "hands",
+     "text": "盛り付け・配膳"
+    },
+    {
+     "minute": 29,
+     "lane": "hands",
+     "text": "できあがり"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 1,
+     "title": "めかじきに下味",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 2,
+     "start": 0,
+     "heat": null,
+     "text": "めかじき 3 切れの皮を外し、繊維を断つように 1.5cm 厚・3cm 幅のそぎ切りにする。ボウル（中）に入れ、酒 大さじ 1 と塩 小さじ 1/4 を揉み込んで 10 分おく（ぱさつかないための下味）。",
+     "cue": "表面がしっとりして、身に酒がなじんで少し白っぽくなる",
+     "caution": null,
+     "timer": 600,
+     "kid": "子どもの分 1/2 切れは皮と血合いを外しておく",
+     "ingredients": [
+      "めかじき",
+      "酒",
+      "塩"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 2,
+     "title": "野菜を切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 8,
+     "start": 2,
+     "heat": null,
+     "text": "かぼちゃ 1/8 個の種とわたをスプーンで取り、7mm 厚の一口大（3cm）に切る。玉ねぎ 1/2 個は 1cm 幅のくし切りにしてほぐす。",
+     "cue": "かぼちゃの厚さがそろっている（火の通りがそろう）",
+     "caution": "かぼちゃは固いので、まな板に平らな面を下にして置き、包丁の背に手を添えて押し切る",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "かぼちゃ",
+      "玉ねぎ"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 3,
+     "title": "かぼちゃを焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 2,
+     "start": 10,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を中火で 1 分予熱し、サラダ油 大さじ 1/2 を入れてかぼちゃを並べ、触らずに 2 分焼く。",
+     "cue": "裏返すと縁に焼き色が付いている",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "かぼちゃ",
+      "サラダ油"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 4,
+     "title": "蒸し焼き",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 4,
+     "start": 12,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "かぼちゃを裏返し、水 大さじ 2 を入れてすぐ蓋をし、弱火で 4 分蒸し焼きにする（レンジを使わずフライパンで柔らかくする）。",
+     "cue": "竹串がすっと通る。水けがほぼなくなっている",
+     "caution": null,
+     "timer": 240,
+     "kid": "子どもが歯ぐきでつぶせる柔らかさになるまで。固ければ水 小さじ 1 を足して 1 分延ばす",
+     "ingredients": [
+      "水"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 5,
+     "title": "片栗粉とたれ",
+     "kind": "prep",
+     "tag": "season",
+     "minutes": 3,
+     "start": 12,
+     "heat": null,
+     "text": "蒸し焼きの間に、めかじきの汁けをキッチンペーパーで軽く押さえ、片栗粉 大さじ 1 を全体に薄くまぶす。別の器にケチャップ 大さじ 2・酢 大さじ 1・砂糖 小さじ 2・醤油 小さじ 1・水 大さじ 1・片栗粉 大さじ 1/2（残り）を混ぜてたれを作る。",
+     "cue": "めかじきの表面が白く粉をまとい、たれは砂糖と片栗粉が溶けてなめらか",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "めかじき",
+      "片栗粉",
+      "ケチャップ",
+      "酢",
+      "砂糖",
+      "醤油",
+      "水"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 6,
+     "title": "玉ねぎを炒める",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 2,
+     "start": 16,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "蓋を取って中火にし、玉ねぎを加えて 2 分炒める。野菜をフライパンの片側に寄せる。",
+     "cue": "玉ねぎの縁が透き通り、甘い匂いがする",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "玉ねぎ"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 7,
+     "title": "めかじきを焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 4,
+     "start": 18,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "空いた側にサラダ油 大さじ 1/2（残り）を足し、めかじきを並べて中火で触らずに 2 分焼く。裏返して蓋をし、火を止めて 2 分余熱で火を通す（焼きすぎないのが柔らかさのこつ）。",
+     "cue": "厚い 1 切れを割ると中心まで白く、透明な汁が出る（中心まで火が通った目安）",
+     "caution": "片栗粉の面は 2 分触らない。動かすと衣がはがれてくっつく",
+     "timer": 120,
+     "kid": null,
+     "ingredients": [
+      "めかじき",
+      "サラダ油"
+     ]
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 8,
+     "title": "子どもの分を取り分け",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 2,
+     "start": 22,
+     "heat": null,
+     "text": "たれを入れる前に、めかじき 1/2 切れ分・かぼちゃ 3〜4 切れ・玉ねぎ少しを小皿に取り、かぼちゃの皮を外して 1cm 角に、めかじきはほぐし、玉ねぎは 5mm に刻む。",
+     "cue": "めかじきが中まで白く、指でつぶせる柔らかさ",
+     "caution": null,
+     "timer": null,
+     "kid": "たれは付けない（下味の塩だけ）。手づかみできる大きさにして冷ましてから出す",
+     "ingredients": []
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 9,
+     "title": "たれを絡める",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 24,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "弱火にかけ、たれをもう一度混ぜてから回し入れる。フライパンをゆすりながら 1 分、全体に絡める。",
+     "cue": "たれがふつふつして透明感のあるとろみが付き、具につやが出る",
+     "caution": "片栗粉が沈むので入れる直前に混ぜる。めかじきは崩れやすいので菜箸でかき混ぜず、フライパンをゆする",
+     "timer": null,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "めかじきとかぼちゃの甘酢ケチャップ炒め",
+     "n": 10,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 26,
+     "heat": null,
+     "text": "大人 2 人分を皿に盛り、フライパンに残ったたれを上からかける。",
+     "cue": "具全体に赤いたれが絡んで照りがある",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分が手で触って熱くないか確かめてから出す",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "fp26"
+    ],
+    "note": "フライパンはたれが焦げつく前に、温かいうちに湯で流して洗う"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261206-gobo-to-ninjin-no-slicer-hosogiri-goma-m"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261206-gobo-to-ninjin-no-slicer-hosogiri-goma-m"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261206-gobo-to-ninjin-no-slicer-hosogiri-goma-m",
+    "title": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-06",
+    "request": "req-20261206-2133-qzsf",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 0,
+     "planned": 14,
+     "active": 11,
+     "raw_estimate": 12,
+     "speed_factor": 1.05
+    },
+    "image_text": "1.2mm の細いごぼうとオレンジのにんじんが、白ごまをまぶしたマヨネーズで軽く和えてある。小鉢にふんわり盛り、ごまが点々と見える。",
+    "dishes": [
+     {
+      "name": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "kettle",
+     "gas-l",
+     "pot20",
+     "bowl-m"
+    ],
+    "ingredients": [
+     {
+      "name": "ごぼう",
+      "qty": 0.5,
+      "unit": "本",
+      "grams": 75,
+      "pantry": "ごぼう",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "にんじん",
+      "qty": 0.5,
+      "unit": "本",
+      "grams": 75,
+      "pantry": "にんじん",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "マヨネーズ",
+      "qty": 1.5,
+      "unit": "大さじ",
+      "grams": 18,
+      "pantry": "マヨネーズ",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "白ごま",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 9,
+      "pantry": "白ごま",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "酢",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 5,
+      "pantry": "酢",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 0.5,
+      "unit": "小さじ",
+      "grams": 1.5,
+      "pantry": "砂糖",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "醤油",
+      "qty": 0.5,
+      "unit": "小さじ",
+      "grams": 3,
+      "pantry": "醤油",
+      "for": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "サラダ",
+     "スライサー",
+     "根菜",
+     "時短"
+    ],
+    "salt": {
+     "total_g": 0.9,
+     "adult_per_serving_g": 0.45,
+     "kid_g": 0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "にんじんだけを 5mm に刻む（ごぼうは繊維が強いので大人へ）",
+     "note": "和える前に茹でたにんじんを取り分ける。味付け無しでも甘い"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "温めずに冷たいまま。食べる前に混ぜ直す"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "電気ケトルで湯を沸かす"
+     },
+     {
+      "minute": 1,
+      "lane": "hands",
+      "text": "ごぼう・にんじんをスライサーで細切り"
+     },
+     {
+      "minute": 5,
+      "lane": "gas-l",
+      "text": "鍋に湯を移して茹でる"
+     },
+     {
+      "minute": 8,
+      "lane": "hands",
+      "text": "ザルにあげて冷まし、子どもの分を取る"
+     },
+     {
+      "minute": 9,
+      "lane": "hands",
+      "text": "ごまマヨで和える"
+     },
+     {
+      "minute": 11,
+      "lane": "hands",
+      "text": "小鉢に盛る"
+     },
+     {
+      "minute": 12,
+      "lane": "hands",
+      "text": "できあがり"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 1,
+      "title": "湯を沸かす",
+      "kind": "prep",
+      "tag": "boil",
+      "minutes": 1,
+      "start": 0,
+      "heat": null,
+      "text": "電気ケトルに水を 1L 入れてスイッチを入れる。",
+      "cue": "ケトルのスイッチが切れたら沸いている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 2,
+      "title": "スライサーで細切り",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 4,
+      "start": 1,
+      "heat": null,
+      "text": "ごぼう 1/2 本は皮を包丁の背でこそげ、スライサー（1.2mm 細切り）で細切りにして水にさっとさらす。にんじん 1/2 本も皮をむいてスライサーで細切りにする。",
+      "cue": "どちらも 1.2mm のそろった細切りになっている",
+      "caution": "最後の 2cm はスライサーを使わず包丁で細く切る（指を守る）",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "ごぼう",
+       "にんじん"
+      ]
+     },
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 3,
+      "title": "茹でる",
+      "kind": "heat",
+      "tag": "boil",
+      "minutes": 3,
+      "start": 5,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "強火"
+      },
+      "text": "鍋（pot20）にケトルの湯を移して強火にかけ、ごぼうを入れて 2 分、にんじんを加えてさらに 1 分茹でる。",
+      "cue": "ごぼうが透き通ってしなり、にんじんの色が鮮やかになる",
+      "caution": null,
+      "timer": null,
+      "kid": "子どもの分のにんじんは指でつぶれる柔らかさまで、もう 1 分茹でてよい",
+      "ingredients": [
+       "ごぼう",
+       "にんじん"
+      ]
+     },
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 4,
+      "title": "冷ます・取り分け",
+      "kind": "prep",
+      "tag": "kid",
+      "minutes": 1,
+      "start": 8,
+      "heat": null,
+      "text": "ザルにあげて広げ、湯気を飛ばす。子どもの分のにんじんをひとつまみ取り、5mm に刻む。",
+      "cue": "手で触れるくらいまで冷めている（熱いとマヨが分離する）",
+      "caution": null,
+      "timer": null,
+      "kid": "味付け前のにんじんだけを 5mm に刻んで、冷ましてから出す",
+      "ingredients": []
+     },
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 5,
+      "title": "和える",
+      "kind": "prep",
+      "tag": "season",
+      "minutes": 2,
+      "start": 9,
+      "heat": null,
+      "text": "ボウル（中）にマヨネーズ 大さじ 1.5・白ごま 大さじ 1・酢 小さじ 1・砂糖 小さじ 1/2・醤油 小さじ 1/2 を混ぜ、水けを軽く絞ったごぼうとにんじんを入れて和える。",
+      "cue": "全体にマヨが薄く絡み、ボウルの底に水がたまっていない",
+      "caution": "水けを絞らないと味がぼやけて水っぽくなる",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "マヨネーズ",
+       "白ごま",
+       "酢",
+       "砂糖",
+       "醤油",
+       "ごぼう",
+       "にんじん"
+      ]
+     },
+     {
+      "dish": "ごぼうとにんじんのスライサー細切り ごまマヨサラダ",
+      "n": 6,
+      "title": "盛り付け",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 1,
+      "start": 11,
+      "heat": null,
+      "text": "小鉢にふんわり盛る。",
+      "cue": "細切りが立つようにふんわり盛れている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-m"
+     ],
+     "hand": [
+      "pot20"
+     ],
+     "note": "スライサーとザルも手洗い。スライサーの刃はごぼうのあくで黒くなるので、すぐ水で流す"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261206-mekajiki-to-kabocha-no-amazu-ketchup-ita"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-06T21:36:00+09:00"
 }
