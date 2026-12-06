@@ -3,7 +3,7 @@ id: r-20261013-suihanki-de-tsukureru-ryori-kabocha-to-s
 title: 炊飯器で作れる料理：かぼちゃとしらすの炊き込みご飯
 version: 2
 supersedes: null
-status: standard
+status: tried
 created: '2026-10-13'
 request: req-20261013-2245-7oa1
 generated_by: {model: claude-code, prompt_version: 8}
@@ -240,3 +240,4 @@ changes:
 - 2026-10-14 ・ 49 分（見込み 107）・ R 71 ・ F 4 ・ そのまま
 - 2026-10-19 ・ 54 分（見込み 107）・ R 80 ・ F 5 ・ そのまま
 - 2026-10-26 ・ 123 分（見込み 107）・ R 94 ・ F 5 ・ そのまま ・ 分量 ×0.5
+- 2026-12-07 ・ 74 分（見込み 107）・ R 80 ・ F 3.7 ・ そのまま
