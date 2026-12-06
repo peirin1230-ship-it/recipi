@@ -1,0 +1,22 @@
+{
+ "id": "req-20261206-2137-dutm",
+ "ts": "2026-12-06T21:37:50+09:00",
+ "type": "dinner",
+ "time_budget": 0,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "いわしつみれ",
+  "調理済みうずらの卵"
+ ],
+ "exclude": [],
+ "note": "野菜も取れる一品料理で炒める系",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
