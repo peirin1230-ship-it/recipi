@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:27:22+09:00",
+ "updated": "2026-12-06T21:27:33+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -102,6 +102,13 @@
   {
    "id": "p9juzt",
    "name": "ごぼう",
+   "loc": "fridge",
+   "added": "2026-12-06",
+   "src": "manual"
+  },
+  {
+   "id": "pl1zh8",
+   "name": "いわしつみれ",
    "loc": "fridge",
    "added": "2026-12-06",
    "src": "manual"
