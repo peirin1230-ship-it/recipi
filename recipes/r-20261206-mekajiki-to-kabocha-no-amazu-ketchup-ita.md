@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-06T21:37:31+09:00"
 id: r-20261206-mekajiki-to-kabocha-no-amazu-ketchup-ita
 title: めかじきとかぼちゃの甘酢ケチャップ炒め
 version: 1
