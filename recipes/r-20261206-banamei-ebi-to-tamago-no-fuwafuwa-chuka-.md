@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-06T21:51:04+09:00"
 id: r-20261206-banamei-ebi-to-tamago-no-fuwafuwa-chuka-
 title: バナメイエビと卵のふんわり中華炒め
 version: 1
