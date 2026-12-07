@@ -632,7 +632,7 @@ function openRecord(recipe, opts = {}) {
   const planned = recipe.time && isNum(recipe.time.planned) ? recipe.time.planned : null;
   if (rec && rec.photo && rec.photo.url) URL.revokeObjectURL(rec.photo.url);
   rec = { recipe, request: opts.request || null, doneAt: +opts.doneAt || null, scale: +opts.scale || 1, session: opts.session || null, handsOn: +opts.handsOn || null, kqLog: opts.kqLog !== false, actual: opts.actual || planned || 20, planned, fidelity: null, deviation: '', finish: null, me: null, partner: null, partnerLater: false, kid: null, kidLater: false, learned: '', photo: null, step_minutes: opts.step_minutes || null, fromCook: !!opts.fromCook, queue: Array.isArray(opts.queue) ? opts.queue : [], queueTotal: +opts.queueTotal || 0, startedAt: Date.now(), pantry: pantryRowsFor(recipe) };
-  renderRecord(); decorateCards();
+  renderRecord(); decorateCards(); kqRefreshRest();
 }
 // 材料のうち在庫（items）にある物。作ってなくなった物にチェックすると在庫から外す（在庫はあるかないかだけ）
 function pantryRowsFor(r) {
@@ -667,7 +667,7 @@ function renderRecord() {
   ${rec.pantry.length ? `<div class="rec-row full"><div class="lb">${ic('fridge')}なくなった食材を在庫から外す</div><p class="sub">使い切った物にチェック。在庫はあるかないかだけ</p><ul class="pc-list">${rec.pantry.map((p, i) => pcRowHTML(p, i)).join('')}</ul></div>` : ''}
   ${rec.scale && rec.scale !== 1 ? `<p class="note rec-scale">分量 ${fmtScale(rec.scale)} で作った記録（時間の学習には使わない）</p>` : ''}
   ${rec.session ? `<p class="note rec-session">まとめて調理（${rec.session.n} 品・全体 ${rec.session.total} 分）のうち、この料理の分として見込みの割合で ${rec.actual} 分を入れた。違えば上で直す</p>` : ''}
-  ${kq().write_cook_log && kqRepo().owner ? `<p class="note rec-kq">${rec.kqLog ? (() => { const t = kqCookTask(rec.doneAt, rec.recipe); return `kaji-quest には「${esc(t.title)}」で、手を動かした ${kqMinutes()} 分を記録する（${t.prep ? '仕込みのレシピ' : rec.doneAt ? `完成 ${esc(t.p.iso.slice(11, 16))}で判断` : '記録した時刻で判断'}。待ち時間は入れない）`; })() : 'kaji-quest には 1 本目の記録で書いた（まとめて調理は 1 回分）'}</p>` : ''}
+  ${kq().write_cook_log && kqRepo().owner ? `<p class="note rec-kq">${state.kqRest ? 'kaji-quest は記録のお休み中なので、調理の記録は書かない' : rec.kqLog ? (() => { const t = kqCookTask(rec.doneAt, rec.recipe); return `kaji-quest には「${esc(t.title)}」で、手を動かした ${kqMinutes()} 分を記録する（${t.prep ? '仕込みのレシピ' : rec.doneAt ? `完成 ${esc(t.p.iso.slice(11, 16))}で判断` : '記録した時刻で判断'}。待ち時間は入れない）`; })() : 'kaji-quest には 1 本目の記録で書いた（まとめて調理は 1 回分）'}</p>` : ''}
   <div class="actions"><button type="button" class="ghost" data-act="rec-cancel">やめる</button><button type="button" class="primary big" data-act="rec-save">${ic('check')}記録する</button></div>
   ${pendingPhotoHTML()}`;
 }
@@ -718,15 +718,25 @@ async function consumePantry(rows) {
 }
 // recipi で献立の注文を出したら、kaji-quest の「翌日の献立を決める」（menu-decide）の完了も書く。1 日 1 回まで（その日の記録があれば書かない）
 const MENU_TYPES = new Set(['dinner', 'prep', 'breakfast', 'lunchbox', 'recipe_detail', 'weekly']);
-// kaji-quest で消した（prefs.json の hidden。「id」か、その欄だけの「id@slot」）タスクには書かない。読めなければ消していない扱い
-async function kqHiddenHas(taskId, slot) {
-  try { const f = await gh.getFile('prefs.json', kqRepo()); const d = f.text ? JSON.parse(f.text) : {}; const h = Array.isArray(d.hidden) ? d.hidden : [];
-    return h.includes(taskId) || (!!slot && h.includes(`${taskId}@${slot}`)); }
-  catch { return false; }
+// kaji-quest の prefs.json（hidden: 消したタスク。「id」か、その欄だけの「id@slot」／rest: { from } 記録のお休み中）。読めなければ空（消していない・休んでいない扱い）
+async function kqPrefs() {
+  try { const f = await gh.getFile('prefs.json', kqRepo()); const d = f.text ? JSON.parse(f.text) : {}; return d && typeof d === 'object' ? d : {}; }
+  catch { return {}; }
+}
+const kqRestOf = d => !!(d && d.rest && typeof d.rest === 'object' && /^\d{4}-\d{2}-\d{2}$/.test(d.rest.from || ''));
+// 書かない: kaji-quest が記録のお休み中か、そのタスクを消している
+async function kqSkip(taskId, slot) {
+  const d = await kqPrefs(); state.kqRest = kqRestOf(d); const h = Array.isArray(d.hidden) ? d.hidden : [];
+  return state.kqRest || h.includes(taskId) || (!!slot && h.includes(`${taskId}@${slot}`));
+}
+// 記録の画面を開いたら、kaji-quest がお休み中かを読み直して、書く・書かないの一言を合わせる
+function kqRefreshRest() {
+  if (!kq().write_cook_log || !kqRepo().owner || !gh.hasToken()) return;
+  kqPrefs().then(d => { const was = !!state.kqRest; state.kqRest = kqRestOf(d); if (was !== state.kqRest && rec && $("#record .rec-kq")) { syncRecordInputs(); renderRecord(); } });
 }
 async function kqMenuLog() {
   const r = kqRepo(); if (!r.owner || !gh.hasToken()) return; const p = nowParts(); const n = 5, w = 1.3;
-  if (await kqHiddenHas('menu-decide', mealSlotOfHour(p.hour))) return;   // kaji-quest で「翌日の献立を決める」を消していれば書かない
+  if (await kqSkip('menu-decide', mealSlotOfHour(p.hour))) return;   // kaji-quest が記録のお休み中か、「翌日の献立を決める」を消していれば書かない
   const line = { date: p.date, ts: p.iso, task_id: 'menu-decide', title: '翌日の献立を決める', area: 'cooking', slot: mealSlotOfHour(p.hour), status: 'done', mode: 'full', actual_minutes: n, weight: w, weighted_minutes: round1(n * w), xp: Math.round(n * w), id: uid(12), via: 'recipi' };
   await gh.mutateFile(`logs/${ymOf(p.date)}.jsonl`, text => (String(text || '').split('\n').some(l => { try { const e = JSON.parse(l); return e && e.task_id === 'menu-decide' && e.date === p.date; } catch { return false; } }) ? null : appendLine(text, JSON.stringify(line))), gh.msg('recipi: 翌日の献立を決める'), r);
 }
@@ -749,7 +759,7 @@ function kqCookTask(at, recipe) {
 const kqMinutes = () => (rec ? (rec.handsOn || handsOnOf(rec.recipe, +rec.actual || 0, rec.step_minutes)) : 0);
 async function kqCookLog(e, at, recipe, minutes) {
   const r = kqRepo(); if (!r.owner) return null; const n = Math.max(1, Math.round(+minutes || +e.actual_minutes || 0)); const t = kqCookTask(at, recipe); const w = t.weight;
-  if (await kqHiddenHas(t.task_id, t.slot)) return null;   // kaji-quest で消したタスクには書かない
+  if (await kqSkip(t.task_id, t.slot)) return null;   // kaji-quest が記録のお休み中か、そのタスクを消していれば書かない
   const line = { date: t.p.date, ts: t.p.iso, task_id: t.task_id, title: t.title, area: 'cooking', slot: t.slot, status: 'done', mode: 'full', actual_minutes: n, weight: w, weighted_minutes: round1(n * w), xp: Math.round(n * w), elapsed_minutes: (e.session && e.session.total) || +e.actual_minutes || n };
   if (e.learned) line.learned = e.learned; line.id = uid(12);
   await gh.mutateFile(`logs/${ymOf(t.p.date)}.jsonl`, text => appendLine(text, JSON.stringify(line)), gh.msg(`recipi: ${t.title}`), r);

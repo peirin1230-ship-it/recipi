@@ -14,7 +14,7 @@ async function setup(browser, viewport) {
   const errors = [];
   page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource: .* 404/.test(m.text())) errors.push(m.text()); });
   page.on('pageerror', e => errors.push('pageerror: ' + e.message));
-  const puts = []; const store = {}; const mock = { recipe: null, extra: new Set() };   // mock.recipe = { id, text }: 一覧に無いがリポジトリにはあるレシピ。mock.extra: 同じく（中身は要らない物）
+  const puts = []; const store = {}; const mock = { recipe: null, extra: new Set(), kqPrefs: null };   // mock.recipe = { id, text }: 一覧に無いがリポジトリにはあるレシピ。mock.extra: 同じく（中身は要らない物）
   const extraHit = u => [...mock.extra].some(id => u.includes(`/recipes/${id}.md`));
   await page.route('https://raw.githubusercontent.com/**', route => { const u = route.request().url(); if (mock.recipe && u.includes(`/recipes/${mock.recipe.id}.md`)) return route.fulfill({ status: 200, contentType: 'text/plain', body: mock.recipe.text }); if (extraHit(u)) return route.fulfill({ status: 200, contentType: 'text/plain', body: '---\nid: x\n---\n' }); if (u.includes('/recipes/')) return route.fulfill({ status: 404, body: '' }); return route.continue(); });
   await page.route('https://api.github.com/**', async route => {
@@ -25,6 +25,7 @@ async function setup(browser, viewport) {
     if (req.method() === 'PUT') { const body = JSON.parse(req.postData()); puts.push({ url, body }); store[(url.includes('/kaji-quest/') ? 'kq:' : '') + url.split('/contents/')[1].split('?')[0]] = body.content; return route.fulfill({ status: 201, contentType: 'application/json', body: JSON.stringify({ content: { sha: 'newsha' } }) }); }
     if (req.method() === 'POST' && url.endsWith('/dispatches')) { puts.push({ url, body: JSON.parse(req.postData()) }); return route.fulfill({ status: 204, body: '' }); }
     if (url.includes('/contents/pantry.json')) return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ sha: 'p1', content: store['pantry.json'] || b64(pantry) }) });
+    if (url.includes('/kaji-quest/contents/prefs.json') && mock.kqPrefs) return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ sha: 'kqp', content: b64(JSON.stringify(mock.kqPrefs)) }) });
     if (url.includes('/kaji-quest/contents/logs/') && store['kq:' + url.split('/contents/')[1].split('?')[0]]) return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ sha: 'kq1', content: store['kq:' + url.split('/contents/')[1].split('?')[0]] }) });
     if (url.includes('/contents/logs/2026/10.jsonl')) {
       const line = JSON.stringify({ id: 'abcabcabcabc', date: '2026-10-06', ts: '2026-10-06T19:05:40+09:00', recipe_id: 'r-20261008-torimomo-teriyaki', title: '記録に残した照り焼きの名前', version: 1, request_id: null, type: 'dinner', planned_minutes: 18, actual_minutes: 22, fidelity: 'minor', deviation: '醤油を減らした', finish: 4, ratings: { me: 4, partner: null, kid: 'all' }, photo: null, learned: '皮目は 2 分半で十分', pantry_used: [], r_score: 73, f_score: 4.5 });
@@ -347,6 +348,15 @@ async function setup(browser, viewport) {
     { const menu = puts.filter(p => /\/kaji-quest\/contents\/logs\//.test(p.url)).map(p => Buffer.from(p.body.content, 'base64').toString('utf8').trim().split('\n')).filter(ls => JSON.parse(ls[ls.length - 1]).task_id === 'menu-decide');
       const orders = puts.filter(p => p.url.includes('/contents/requests/')).length;
       assert(orders >= 2 && menu.length === 1 && JSON.parse(menu[0][menu[0].length - 1]).actual_minutes === 5, `ordering completes kaji-quest 翌日の献立を決める once a day (${orders} orders, ${menu.length} menu lines)`); }
+    // kaji-quest が記録のお休み中（prefs.json の rest）: 記録の画面の一言が変わり、調理の記録を kaji-quest に書かない
+    mock.kqPrefs = { hidden: [], rest: { from: '2026-10-20' } };
+    await page.$eval('#record', e => e.scrollIntoView()); await page.click('#record [data-act="rec-start"]');
+    await page.waitForFunction(() => { const n = document.querySelector('#record .rec-kq'); return n && n.textContent.includes('お休み中'); });
+    assert(true, 'record note says kaji-quest is resting (お休み中なので書かない)');
+    { const b8 = puts.length; await page.click('[data-act="rec-save"]'); await page.waitForFunction(() => !document.querySelector('#record [data-act="rec-save"]'));
+      const kq8 = puts.slice(b8).filter(p => /\/kaji-quest\/contents\/logs\//.test(p.url)); const mine = puts.slice(b8).filter(p => /\/recipi\/contents\/logs\//.test(p.url));
+      assert(kq8.length === 0 && mine.length === 1 && !(await page.$eval('#toast', e => e.textContent.includes('kaji-quest'))), `while kaji-quest rests, recipi keeps its own log but writes nothing to kaji-quest (${mine.length} / ${kq8.length})`); }
+    mock.kqPrefs = null;
     await ctx.close().catch(() => {}); await c2.close();
   }
   await browser.close();
