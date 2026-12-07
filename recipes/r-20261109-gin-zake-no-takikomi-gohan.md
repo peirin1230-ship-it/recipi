@@ -200,7 +200,7 @@ cleanup:
   hand: [rice-cooker, grill]
   note: グリルの受け皿を洗う
 photo: photos/r-20261109-gin-zake-no-takikomi-gohan/20261110-1.jpg
-stats: {cooked: 1, r_avg: 82, f_avg: 4.0, last: '2026-11-10'}
+stats: {cooked: 1, r_avg: 82, f_avg: 3.7, last: '2026-11-10'}
 detail: full
 ---
 

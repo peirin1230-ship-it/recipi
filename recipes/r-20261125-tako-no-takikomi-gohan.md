@@ -124,7 +124,7 @@ cleanup:
   hand: [rice-cooker]
   note: チョッパーは刃を外して手洗い。内釜は水につけておくとこびりつきが取れる
 photo: photos/r-20261125-tako-no-takikomi-gohan/20261126-1.jpg
-stats: {cooked: 1, r_avg: 96, f_avg: 5.0, last: '2026-11-26'}
+stats: {cooked: 1, r_avg: 96, f_avg: 3.3, last: '2026-11-26'}
 detail: full
 together: [r-20261125-butakata-rosu-niku-to-jagaimo-no-german-]
 ---

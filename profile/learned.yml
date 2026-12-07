@@ -1,35 +1,35 @@
 # profile/learned.yml — nightly-learn（scripts/learn.py）が logs/ から生成する。手で直さない（直すなら profile/overrides.yml）。
-updated: '2026-12-05'
+updated: '2026-12-07'
 window_days: 90
-n_logs: 42
-last_log_id: vm3vhj1f2ozq
-speed_factor: {overall: 1.05, prep: 1.2, heat: 1.06, serve: 0.86}
+n_logs: 45
+last_log_id: wgrqqpxi97q4
+speed_factor: {overall: 0.96, prep: 1.22, heat: 1.09, serve: 0.81}
 likes:
-- {key: 煮込み, score: 0.89, n: 5}
-- {key: チョッパー, score: 0.85, n: 10}
-- {key: 牛乳, score: 0.81, n: 11}
-- {key: 鍋ひとつ, score: 0.81, n: 9}
-- {key: しらす, score: 0.71, n: 3}
+- {key: 煮込み, score: 0.83, n: 5}
+- {key: 牛乳, score: 0.78, n: 11}
+- {key: 鍋ひとつ, score: 0.76, n: 9}
 - {key: スープ, score: 0.7, n: 9}
-- {key: 炊飯器, score: 0.69, n: 5}
+- {key: チョッパー, score: 0.68, n: 11}
 - {key: 手づかみ, score: 0.64, n: 3}
-- {key: 卵, score: 0.61, n: 9}
-- {key: 炊き込みご飯, score: 0.6, n: 5}
-- {key: 米, score: 0.56, n: 6}
+- {key: 卵, score: 0.6, n: 10}
+- {key: しらす, score: 0.57, n: 4}
 - {key: じゃがいも, score: 0.56, n: 3}
-- {key: かぼちゃ, score: 0.5, n: 9}
-- {key: にんじん, score: 0.5, n: 7}
 - {key: 低温調理, score: 0.43, n: 4}
+- {key: 時短, score: 0.39, n: 8}
+- {key: 炊飯器, score: 0.38, n: 6}
+- {key: 炒め物, score: 0.38, n: 4}
+- {key: 子ども取り分け, score: 0.36, n: 28}
+- {key: かぼちゃ, score: 0.36, n: 11}
 dislikes:
 - {key: 煮物, score: -0.56, n: 3}
 - {key: レンジ, score: -0.47, n: 3}
 - {key: 作り置き, score: -0.4, n: 3}
 - {key: ブロッコリー, score: -0.24, n: 3}
 partner:
-  likes: [牛すじ, ミキサー, 炒め物, 大豆水煮, 煮込み, チョッパー, 鍋ひとつ, 牛乳]
-  dislikes: [なす, レンジ, 豆腐, 野菜, いわしつみれ]
+  likes: [牛すじ, ミキサー, 大豆水煮, 煮込み, 牛乳, 鍋ひとつ, じゃがいも, スープ]
+  dislikes: [なす, レンジ, 豆腐, 野菜, 魚, いわしつみれ]
 kid:
-  eats_well: [子ども取り分け, 牛乳, チョッパー, スープ, 卵, 鍋ひとつ, かぼちゃ, 副菜, 時短, にんじん, 玉ねぎ, 炊き込みご飯]
+  eats_well: [子ども取り分け, 牛乳, チョッパー, かぼちゃ, 鍋ひとつ, スープ, 卵, 玉ねぎ, 米, 副菜, 炊き込みご飯, 炊飯器]
   refuses: []
   works_if: [甘めの味（BBQ風・ミルク・さつまいも）なら半分以上食べる]
 equipment_notes: [レンジ加熱ではにんじんが固く残るので、フライパンで炒めて柔らかくする, 低温調理の焼き芋風は硬め・甘み弱め。70℃に達してから入れ時間を長めに]
@@ -88,7 +88,7 @@ quality:
 - week: 2026-W46
   generated: 10
   cooked: 6
-  f_avg: 3.88
+  f_avg: 3.83
   r_avg: 74
   time_err_median: 0.39
   new_ratio: 1.0
@@ -106,18 +106,27 @@ quality:
 - week: 2026-W48
   generated: 5
   cooked: 4
-  f_avg: 5.0
+  f_avg: 4.58
   r_avg: 76
   time_err_median: 0.69
   new_ratio: 0.75
   adoption: 0.8
   prompt_versions: {'11': 5}
 - week: 2026-W49
-  generated: 2
+  generated: 8
   cooked: 4
-  f_avg: 3.9
+  f_avg: 3.78
   r_avg: 65
   time_err_median: 0.85
   new_ratio: 1.0
-  adoption: 2.0
-  prompt_versions: {'11': 2}
+  adoption: 0.5
+  prompt_versions: {'11': 8}
+- week: 2026-W50
+  generated: 0
+  cooked: 3
+  f_avg: 3.67
+  r_avg: 80
+  time_err_median: 0.31
+  new_ratio: 0.67
+  adoption: null
+  prompt_versions: {}

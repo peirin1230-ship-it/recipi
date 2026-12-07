@@ -189,7 +189,7 @@ cleanup:
   hand: [pot20]
   note: 鍋は牛乳が焦げ付く前に、食べ始める前に湯を張っておくと落ちやすい
 photo: photos/r-20261128-hotate-to-kabocha-no-milk-cream-nikomi/20261130-1.jpg
-stats: {cooked: 1, r_avg: 70, f_avg: 4.5, last: '2026-11-30'}
+stats: {cooked: 1, r_avg: 70, f_avg: 4.0, last: '2026-11-30'}
 detail: full
 together: [r-20261128-ninjin-to-jagaimo-no-slicer-hosogiri-gom]
 ---
