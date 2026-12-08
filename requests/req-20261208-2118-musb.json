@@ -1,0 +1,23 @@
+{
+ "id": "req-20261208-2118-musb",
+ "ts": "2026-12-08T21:18:30+09:00",
+ "type": "recipe_detail",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "牛もも肉"
+ ],
+ "exclude": [],
+ "note": "牛もも肉のカット肉を最高に美味しく食べたい",
+ "mode": "auto",
+ "parent": "req-20261208-2115-gncb",
+ "alternative": 1,
+ "status": "pending",
+ "error": null,
+ "result": null
+}
