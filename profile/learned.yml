@@ -1,36 +1,37 @@
 # profile/learned.yml — nightly-learn（scripts/learn.py）が logs/ から生成する。手で直さない（直すなら profile/overrides.yml）。
-updated: '2026-12-07'
+updated: '2026-12-09'
 window_days: 90
-n_logs: 45
-last_log_id: wgrqqpxi97q4
-speed_factor: {overall: 0.96, prep: 1.22, heat: 1.09, serve: 0.81}
+n_logs: 47
+last_log_id: wc3ne7l9fyet
+speed_factor: {overall: 1.06, prep: 1.24, heat: 1.12, serve: 0.76}
 likes:
-- {key: 煮込み, score: 0.83, n: 5}
 - {key: 牛乳, score: 0.78, n: 11}
-- {key: 鍋ひとつ, score: 0.76, n: 9}
 - {key: スープ, score: 0.7, n: 9}
-- {key: チョッパー, score: 0.68, n: 11}
 - {key: 手づかみ, score: 0.64, n: 3}
-- {key: 卵, score: 0.6, n: 10}
 - {key: しらす, score: 0.57, n: 4}
+- {key: 鍋ひとつ, score: 0.56, n: 10}
 - {key: じゃがいも, score: 0.56, n: 3}
+- {key: チョッパー, score: 0.52, n: 12}
+- {key: 煮込み, score: 0.49, n: 6}
+- {key: 卵, score: 0.44, n: 12}
 - {key: 低温調理, score: 0.43, n: 4}
 - {key: 時短, score: 0.39, n: 8}
 - {key: 炊飯器, score: 0.38, n: 6}
 - {key: 炒め物, score: 0.38, n: 4}
-- {key: 子ども取り分け, score: 0.36, n: 28}
 - {key: かぼちゃ, score: 0.36, n: 11}
+- {key: にんじん, score: 0.33, n: 7}
 dislikes:
+- {key: 豆腐, score: -0.69, n: 3}
 - {key: 煮物, score: -0.56, n: 3}
 - {key: レンジ, score: -0.47, n: 3}
 - {key: 作り置き, score: -0.4, n: 3}
 - {key: ブロッコリー, score: -0.24, n: 3}
 partner:
-  likes: [牛すじ, ミキサー, 大豆水煮, 煮込み, 牛乳, 鍋ひとつ, じゃがいも, スープ]
-  dislikes: [なす, レンジ, 豆腐, 野菜, 魚, いわしつみれ]
+  likes: [牛すじ, ミキサー, 大豆水煮, 牛乳, じゃがいも, スープ, しらす, エビ]
+  dislikes: [豆腐, なす, レンジ, 野菜, 魚, いわしつみれ]
 kid:
-  eats_well: [子ども取り分け, 牛乳, チョッパー, かぼちゃ, 鍋ひとつ, スープ, 卵, 玉ねぎ, 米, 副菜, 炊き込みご飯, 炊飯器]
-  refuses: []
+  eats_well: [子ども取り分け, 牛乳, チョッパー, かぼちゃ, 卵, 鍋ひとつ, スープ, 玉ねぎ, 副菜, 米, 炊き込みご飯, 炊飯器]
+  refuses: [豆腐]
   works_if: [甘めの味（BBQ風・ミルク・さつまいも）なら半分以上食べる]
 equipment_notes: [レンジ加熱ではにんじんが固く残るので、フライパンで炒めて柔らかくする, 低温調理の焼き芋風は硬め・甘み弱め。70℃に達してから入れ時間を長めに, フライパンの蒸し物は深さ5〜6cmの器で。ボウルは蓋が閉まらない]
 recipe_notes: [焼き芋風のさつまいもは甘み不足が続く。糖が出る温度帯をゆっくり通す, 包む・返す・蒸す・豆腐を扱う工程は崩れやすい。コツと手当てを工程に書く, 片栗粉は多くなりがち。とろみ・衣とも控えめに書き、少しずつ足して調整する]
@@ -77,14 +78,14 @@ quality:
   adoption: null
   prompt_versions: {}
 - week: 2026-W45
-  generated: 3
+  generated: 0
   cooked: 7
   f_avg: 4.11
   r_avg: 70
   time_err_median: 0.4
   new_ratio: 0.86
-  adoption: 2.33
-  prompt_versions: {'10': 3}
+  adoption: null
+  prompt_versions: {}
 - week: 2026-W46
   generated: 10
   cooked: 6
@@ -122,11 +123,11 @@ quality:
   adoption: 0.5
   prompt_versions: {'11': 8}
 - week: 2026-W50
-  generated: 0
-  cooked: 3
-  f_avg: 3.67
-  r_avg: 80
-  time_err_median: 0.31
-  new_ratio: 0.67
-  adoption: null
-  prompt_versions: {}
+  generated: 2
+  cooked: 5
+  f_avg: 3.4
+  r_avg: 74
+  time_err_median: 0.32
+  new_ratio: 0.8
+  adoption: 2.5
+  prompt_versions: {'11': 2}

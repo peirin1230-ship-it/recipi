@@ -1,5 +1,5 @@
 ---
-listed: "2026-12-08T21:23:06+09:00"
+listed: '2026-12-08T21:23:06+09:00'
 id: r-20261208-gyu-momo-to-tofu-no-nikudofu-fu-gobo-iri
 title: 牛もも肉と豆腐の肉豆腐風 ごぼう入り卵落とし
 version: 1
@@ -193,8 +193,8 @@ cleanup:
   dishwasher: [bowl-m]
   hand: [pot20]
   note: ぶんぶんチョッパーとスライサーは卵を煮ている 7 分の間に洗う
-photo: null
-stats: {cooked: 0, r_avg: null, f_avg: null, last: null}
+photo: photos/r-20261208-gyu-momo-to-tofu-no-nikudofu-fu-gobo-iri/20261209-1.jpg
+stats: {cooked: 1, r_avg: 50, f_avg: 1.7, last: '2026-12-09'}
 detail: full
 together: [r-20261208-hotate-to-uzura-tamago-no-butter-shoyu-y]
 ---
@@ -298,4 +298,5 @@ together: [r-20261208-hotate-to-uzura-tamago-no-butter-shoyu-y]
 - ぶんぶんチョッパーとスライサーは卵を煮ている 7 分の間に洗う
 
 ## 作ったときのメモ
-- 2026-12-09 ・ 62 分（見込み 41）・ R 50 ・ F 1.7 ・ そのまま ・ 📷 20261209-1.jpg
+
+- 2026-12-09 ・ 62 分（見込み 41）・ R 50 ・ F 1.7 ・ そのまま ・ 気づき: 牛もも 5mm を卵込みで約 12 分煮て固くなった。湯 400ml に醤油 大さじ 1 で味が薄い ・ 📷 20261209-1.jpg
