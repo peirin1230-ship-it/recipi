@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-08T21:23:06+09:00"
 id: r-20261208-gyu-momo-to-tofu-no-nikudofu-fu-gobo-iri
 title: 牛もも肉と豆腐の肉豆腐風 ごぼう入り卵落とし
 version: 1
