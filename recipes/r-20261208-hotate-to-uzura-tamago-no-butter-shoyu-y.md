@@ -4,7 +4,7 @@ id: r-20261208-hotate-to-uzura-tamago-no-butter-shoyu-y
 title: ほたてとうずら卵のバター醤油焼き
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-08'
 request: req-20261208-2118-musb
 generated_by: {model: claude-code, prompt_version: 11}
@@ -158,4 +158,4 @@ together: [r-20261208-gyu-momo-to-tofu-no-nikudofu-fu-gobo-iri]
 - フライパンは冷めてから手洗い
 
 ## 作ったときのメモ
-
+- 2026-12-09 ・ 54 分（見込み 36）・ R 80 ・ F 4.3 ・ そのまま ・ 📷 20261209-1.jpg
