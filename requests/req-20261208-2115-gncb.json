@@ -15,7 +15,693 @@
  "exclude": [],
  "note": "牛もも肉のカット肉を最高に美味しく食べたい",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "牛もも肉とごぼうの魚焼きグリル串なし焼き 塩こしょうヨーグルトソース",
+    "minutes": 30,
+    "why": "同じ牛もも肉をグリルの強い火で焼き目重視に。ソースはヨーグルトで酸味を足し塩を控える",
+    "kind": "new"
+   },
+   {
+    "title": "牛もも肉と豆腐の肉豆腐風 ごぼう入り卵落とし",
+    "minutes": 35,
+    "why": "牛もも肉を煮る調理法で、豆腐とごぼうで量を出す新しい一品",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261208-gyu-momo-no-yogurt-shitaaji-hitokuchi-st",
+  "recipe": {
+   "id": "r-20261208-gyu-momo-no-yogurt-shitaaji-hitokuchi-st",
+   "title": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-08",
+   "request": "req-20261208-2115-gncb",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 43,
+    "active": 20,
+    "raw_estimate": 40,
+    "speed_factor": 0.96
+   },
+   "image_text": "焼き色のついた一口大の牛もも肉に、バター醤油の照りがつやっと絡んでいる。断面はしっとりとして、白ごまを散らしてある。",
+   "dishes": [
+    {
+     "name": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "gas-r",
+    "kettle",
+    "fp26",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "牛もも肉",
+     "qty": 300,
+     "unit": "g",
+     "grams": 300,
+     "pantry": "牛もも肉",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "ヨーグルト",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": "ヨーグルト",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "塩",
+     "qty": 0.17,
+     "unit": "小さじ",
+     "grams": 1,
+     "pantry": "塩",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 0.5,
+     "unit": "小さじ",
+     "grams": 1.5,
+     "pantry": "砂糖",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "片栗粉",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "片栗粉",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 4,
+     "pantry": "サラダ油",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "酒",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 15,
+     "pantry": "酒",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "みりん",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 18,
+     "pantry": "みりん",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 12,
+     "pantry": "醤油",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "バター",
+     "qty": 10,
+     "unit": "g",
+     "grams": 10,
+     "pantry": "バター",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "白ごま",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "白ごま",
+     "for": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "牛肉",
+    "焼く",
+    "ヨーグルト",
+    "子ども取り分け",
+    "チョッパー"
+   ],
+   "salt": {
+    "total_g": 3.2,
+    "adult_per_serving_g": 1.5,
+    "kid_g": 0.2
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "タレを入れる前に取り分け、ぶんぶんチョッパーで 2〜3mm のそぼろ状に刻む（1-2y は牛ももの塊は噛み切れない）",
+    "note": "下味の塩だけなので薄味。ご飯に混ぜて小さく握ると手づかみで食べやすい。冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": true,
+    "reheat": "レンジ 600W で 1 分。途中で混ぜ、湯気が立つまで。タレが少なければ水 小さじ 1 を足す"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "牛もも肉を 2.5cm 角に切り、ヨーグルト・塩・砂糖を揉み込む（20 分漬ける）"
+    },
+    {
+     "minute": 4,
+     "lane": "hands",
+     "text": "副菜: ケトルで湯を沸かし、ごぼうをスライサーで細切り"
+    },
+    {
+     "minute": 10,
+     "lane": "gas-l",
+     "text": "副菜: ごぼうを茹でる"
+    },
+    {
+     "minute": 14,
+     "lane": "hands",
+     "text": "副菜: 和える。酒・みりん・醤油を合わせておく"
+    },
+    {
+     "minute": 24,
+     "lane": "hands",
+     "text": "肉のヨーグルトをぬぐい、片栗粉をまぶす"
+    },
+    {
+     "minute": 26,
+     "lane": "gas-r",
+     "text": "フライパンを予熱し、肉を並べて 2 分触らない"
+    },
+    {
+     "minute": 29,
+     "lane": "gas-r",
+     "text": "返して 1 分 → 火を止めて蓋、余熱 4 分"
+    },
+    {
+     "minute": 30,
+     "lane": "hands",
+     "text": "使ったボウル・まな板を洗う"
+    },
+    {
+     "minute": 34,
+     "lane": "hands",
+     "text": "子どもの分を取り出してチョッパーで刻む"
+    },
+    {
+     "minute": 35,
+     "lane": "gas-r",
+     "text": "タレとバターを入れてからめる"
+    },
+    {
+     "minute": 37,
+     "lane": "hands",
+     "text": "盛り付け・配膳"
+    },
+    {
+     "minute": 40,
+     "lane": "hands",
+     "text": "配膳完了"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 1,
+     "title": "切って下味",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 4,
+     "start": 0,
+     "heat": null,
+     "text": "牛もも肉 300g の水けを拭き、繊維を断つ向きに 2.5cm 角に切る。ボウル（中）に入れ、ヨーグルト 大さじ 2、塩 小さじ 1/6、砂糖 小さじ 1/2 を揉み込んで 20 分置く。",
+     "cue": "ヨーグルトが肉全体に薄く行き渡り、表面がしっとりしている",
+     "caution": "筋が白く太い所は切り落とす（焼くと縮んで固くなる）",
+     "timer": 1200,
+     "kid": null,
+     "ingredients": [
+      "牛もも肉",
+      "ヨーグルト",
+      "塩",
+      "砂糖"
+     ]
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 2,
+     "title": "ぬぐって片栗粉",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 2,
+     "start": 24,
+     "heat": null,
+     "text": "キッチンペーパーで肉のヨーグルトを軽くぬぐい、片栗粉 小さじ 1 を薄くまぶす。",
+     "cue": "表面がうっすら白く、粉の塊が無い",
+     "caution": "片栗粉は多くなりがち。小さじ 1 で全体に薄く。ヨーグルトが残ると焦げるのでよくぬぐう",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "片栗粉"
+     ]
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 3,
+     "title": "焼き付ける",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 3,
+     "start": 26,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を gas-r の中火で 1 分予熱し、サラダ油 小さじ 1 を入れて肉を間隔をあけて並べる。2 分触らずに焼き、返してもう 1 分焼く。",
+     "cue": "底にこんがりした焼き色が付き、フライ返しで持ち上げるとすっとはがれる",
+     "caution": "触ると焼き色が付かない。はがれないうちは返さない",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "サラダ油"
+     ]
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 4,
+     "title": "余熱で火を通す",
+     "kind": "wait",
+     "tag": "wait",
+     "minutes": 4,
+     "start": 30,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "消火"
+     },
+     "text": "火を止めて蓋をし、4 分置いて余熱で中まで火を通す。この間にボウルとまな板を洗う。",
+     "cue": "1 個を切ると中に赤い所が無く、押すと透明な肉汁が出る。弾力はあるが固くない",
+     "caution": null,
+     "timer": 240,
+     "kid": "子どもの分は特に、切って中まで色が変わっているのを確かめる",
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 5,
+     "title": "子どもの分を刻む",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 1,
+     "start": 34,
+     "heat": null,
+     "text": "タレを入れる前に子どもの分（3〜4 切れ）を取り出し、ぶんぶんチョッパーで 2〜3mm に刻む。",
+     "cue": "ぽろぽろのそぼろ状で、大きな塊が無い",
+     "caution": null,
+     "timer": null,
+     "kid": "薄い下味だけ。ご飯に混ぜて小さく握ると手づかみで食べられる。冷ましてから",
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 6,
+     "title": "照りバター醤油をからめる",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 35,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "gas-r を中火にし、合わせておいた酒 大さじ 1、みりん 大さじ 1、醤油 小さじ 2 を回し入れ、煮立ったら弱火に落としてバター 10g を加え、フライパンをゆすって 1 分からめる。",
+     "cue": "タレが半分くらいに煮詰まり、肉に照りが出て、バターの香りが立つ",
+     "caution": "糖分が焦げやすいのでタレを入れたら火を 1 段落とす。長く煮ると固くなるので 1〜2 分で止める",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "酒",
+      "みりん",
+      "醤油",
+      "バター"
+     ]
+    },
+    {
+     "dish": "牛もも肉のヨーグルト下味 一口ステーキ 照りバター醤油",
+     "n": 7,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 37,
+     "heat": null,
+     "text": "器に盛り、フライパンに残ったタレをかけて白ごま 小さじ 1 を散らす。",
+     "cue": "湯気が立ち、タレがつやっと絡んでいる",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分は器に広げて冷ましてから出す",
+     "ingredients": [
+      "白ごま"
+     ]
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "fp26"
+    ],
+    "note": "ぶんぶんチョッパーの刃と容器はすぐ水で流す。フライパンはタレが固まる前にお湯でさっと流すと楽"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261208-gobo-no-slicer-hosogiri-gomazu-ae"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261208-gobo-no-slicer-hosogiri-gomazu-ae"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261208-gobo-no-slicer-hosogiri-gomazu-ae",
+    "title": "ごぼうのスライサー細切り ごま酢和え",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-08",
+    "request": "req-20261208-2115-gncb",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 21,
+     "active": 12,
+     "raw_estimate": 18,
+     "speed_factor": 0.96
+    },
+    "image_text": "細く揃ったごぼうが白ごまをまとい、ほんのり茶色につやめいている。かつお節がふわりとのっている。",
+    "dishes": [
+     {
+      "name": "ごぼうのスライサー細切り ごま酢和え",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "kettle",
+     "gas-l",
+     "pot20",
+     "bowl-l"
+    ],
+    "ingredients": [
+     {
+      "name": "ごぼう",
+      "qty": 1,
+      "unit": "本",
+      "grams": 150,
+      "pantry": "ごぼう",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "酢",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 15,
+      "pantry": "酢",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 3,
+      "pantry": "砂糖",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "醤油",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": "醤油",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "ごま油",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 4,
+      "pantry": "ごま油",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "白ごま",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": "白ごま",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "かつお節",
+      "qty": 2,
+      "unit": "g",
+      "grams": 2,
+      "pantry": "かつお節",
+      "for": "ごぼうのスライサー細切り ごま酢和え",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "スライサー",
+     "ごぼう",
+     "さっぱり"
+    ],
+    "salt": {
+     "total_g": 0.9,
+     "adult_per_serving_g": 0.45,
+     "kid_g": 0.0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "味付け前に少量取り分け、5mm 長さに刻む",
+     "note": "1-2y にはごぼうの繊維がかたいので、子どもの分は 2 分長く茹でて歯ぐきでつぶせる柔らかさに。かつお節だけで和え、酢・醤油はかけない"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "冷たいまま食べる"
+    },
+    "timeline": [
+     {
+      "minute": 4,
+      "lane": "hands",
+      "text": "ケトルで湯 1L を沸かす。ごぼうを洗って皮をこそげ、スライサーで細切りにし水にさらす"
+     },
+     {
+      "minute": 10,
+      "lane": "gas-l",
+      "text": "鍋に湯を移し、ごぼうを 3 分茹でる（子どもの分はあと 2 分）"
+     },
+     {
+      "minute": 13,
+      "lane": "hands",
+      "text": "ザルに上げ、子どもの分を取り分ける"
+     },
+     {
+      "minute": 14,
+      "lane": "hands",
+      "text": "調味料と和える"
+     },
+     {
+      "minute": 17,
+      "lane": "hands",
+      "text": "器に盛って冷蔵庫へ"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "ごぼうのスライサー細切り ごま酢和え",
+      "n": 1,
+      "title": "湯を沸かして細切り",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 6,
+      "start": 4,
+      "heat": null,
+      "text": "電気ケトルで湯 1L を沸かす。ごぼう 1 本を洗い、包丁の背で皮をこそげ、スライサー 1.2mm 細切りで細切りにして水を張ったボウル（大）にさらす。",
+      "cue": "細さがそろい、水が薄い茶色になる",
+      "caution": "指を守るため最後の 2cm は包丁で細く切る",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "ごぼう"
+      ]
+     },
+     {
+      "dish": "ごぼうのスライサー細切り ごま酢和え",
+      "n": 2,
+      "title": "茹でる",
+      "kind": "heat",
+      "tag": "boil",
+      "minutes": 3,
+      "start": 10,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "強火"
+      },
+      "text": "鍋（pot20）にケトルの湯を移して gas-l の強火にかけ、ごぼうの水けを切って入れ 3 分茹でる。",
+      "cue": "1 本つまむとしなっと曲がり、かじると歯切れよく、えぐみの匂いが無い",
+      "caution": null,
+      "timer": 180,
+      "kid": "子どもの分は大人の分を上げたあと、さらに 2 分茹でる",
+      "ingredients": []
+     },
+     {
+      "dish": "ごぼうのスライサー細切り ごま酢和え",
+      "n": 3,
+      "title": "和える",
+      "kind": "prep",
+      "tag": "season",
+      "minutes": 3,
+      "start": 14,
+      "heat": null,
+      "text": "ザルに上げて水けをよく切り、ボウル（大）で酢 大さじ 1、砂糖 小さじ 1、醤油 小さじ 1、ごま油 小さじ 1、白ごま 小さじ 2 と和え、かつお節 2g をのせる。",
+      "cue": "全体に調味料が回り、ボウルの底に汁がほとんど残らない",
+      "caution": null,
+      "timer": null,
+      "kid": "子どもの分は和える前に取り分け、5mm に刻んでかつお節だけで和える",
+      "ingredients": [
+       "酢",
+       "砂糖",
+       "醤油",
+       "ごま油",
+       "白ごま",
+       "かつお節"
+      ]
+     },
+     {
+      "dish": "ごぼうのスライサー細切り ごま酢和え",
+      "n": 4,
+      "title": "盛る",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 1,
+      "start": 17,
+      "heat": null,
+      "text": "器に盛り、食べるまで冷蔵庫で冷やす（味がなじむ）。",
+      "cue": "ごまとかつお節の香りがする",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-l"
+     ],
+     "hand": [
+      "pot20"
+     ],
+     "note": "ザルも一緒に洗う。スライサーの刃にごぼうの繊維が残りやすいので、すぐ水で流す"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261208-gyu-momo-no-yogurt-shitaaji-hitokuchi-st"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-08T21:17:42+09:00"
 }
