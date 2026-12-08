@@ -15,7 +15,675 @@
  "exclude": [],
  "note": "牛もも肉のカット肉を最高に美味しく食べたい",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "牛もも肉とにんじんのチョッパーそぼろ ミルクうどん",
+    "minutes": 25,
+    "why": "冷凍うどんで鍋ひとつ。牛肉をチョッパーで細かくして子どもも食べやすい",
+    "kind": "new"
+   },
+   {
+    "title": "牛もも肉とごぼうの低温調理 和風ポトフ",
+    "minutes": 130,
+    "why": "ごぼうも使い、牛ももを汁ごとほろりと煮込みで（パートナーの好きな煮込み・鍋ひとつ）",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261208-gyu-momo-niku-no-teion-chori-steak-kogas",
+  "recipe": {
+   "id": "r-20261208-gyu-momo-niku-no-teion-chori-steak-kogas",
+   "title": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-08",
+   "request": "req-20261208-2048-hq8b",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 0,
+    "planned": 150,
+    "active": 24,
+    "raw_estimate": 146,
+    "speed_factor": 0.96
+   },
+   "image_text": "表面だけこんがり茶色に焼き目が付き、切り口は中までしっとり均一な淡いロゼ色の牛もも肉。照りのある焦がし醤油バターソースが薄切りの上にとろりとかかり、にんじんのグラッセのオレンジが添えてある。",
+   "dishes": [
+    {
+     "name": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "sous-vide",
+    "kettle",
+    "pot20",
+    "fp26",
+    "gas-r"
+   ],
+   "ingredients": [
+    {
+     "name": "牛もも肉",
+     "qty": 300,
+     "unit": "g",
+     "grams": 300,
+     "pantry": "牛もも肉",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "塩",
+     "qty": 0.25,
+     "unit": "小さじ",
+     "grams": 1.5,
+     "pantry": "塩",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 0.5,
+     "unit": "小さじ",
+     "grams": 1.5,
+     "pantry": "砂糖",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "こしょう",
+     "qty": null,
+     "unit": "少々",
+     "grams": null,
+     "pantry": "こしょう",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "オリーブオイル",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 4,
+     "pantry": "オリーブオイル",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": "サラダ油",
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 4,
+     "pantry": "サラダ油",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "バター",
+     "qty": 10,
+     "unit": "g",
+     "grams": 10,
+     "pantry": "バター",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 1.5,
+     "unit": "小さじ",
+     "grams": 9,
+     "pantry": "醤油",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "みりん",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 18,
+     "pantry": "みりん",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "酒",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 15,
+     "pantry": "酒",
+     "for": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "低温調理",
+    "牛肉",
+    "ステーキ",
+    "子ども取り分け",
+    "ごちそう"
+   ],
+   "salt": {
+    "total_g": 3.3,
+    "adult_per_serving_g": 1.5,
+    "kid_g": 0.2
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "1cm 角（1-2y）。焼いたあと筋と脂身を外す",
+    "note": "低温調理のあと、ソースをからめる前に 40g を取り分けて 1cm 角に切り、フライパンで中まで火を通す（赤みが無くなるまで）。ソースは付けない。冷ましてから出す。"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": false,
+    "reheat": "冷たいまま薄切りで食べるか、フライパン弱火で両面 30 秒ずつ温める。子どもの分は中心まで湯気が立つまで再加熱"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "sous-vide",
+     "text": "ケトルの湯を鍋（pot20）に入れ水で調整、低温調理器を 63℃ にセット"
+    },
+    {
+     "minute": 3,
+     "lane": "hands",
+     "text": "牛もも肉に塩・砂糖を揉み込み、袋に入れて空気を抜く"
+    },
+    {
+     "minute": 10,
+     "lane": "sous-vide",
+     "text": "63℃ になったら袋を沈める（2 時間）"
+    },
+    {
+     "minute": 12,
+     "lane": "hands",
+     "text": "待ち時間（他の家事・副菜は 108 分から）"
+    },
+    {
+     "minute": 130,
+     "lane": "hands",
+     "text": "袋から出して水けを拭き、子どもの分 40g を 1cm 角に"
+    },
+    {
+     "minute": 134,
+     "lane": "gas-r",
+     "text": "フライパン中火で子どもの分を中まで焼く"
+    },
+    {
+     "minute": 137,
+     "lane": "gas-r",
+     "text": "大人の分の表面を焼く"
+    },
+    {
+     "minute": 140,
+     "lane": "hands",
+     "text": "まな板で 3 分休ませる"
+    },
+    {
+     "minute": 140,
+     "lane": "gas-r",
+     "text": "同じフライパンで焦がし醤油バターソース"
+    },
+    {
+     "minute": 143,
+     "lane": "hands",
+     "text": "薄切りにして盛り、ソースをかける"
+    },
+    {
+     "minute": 146,
+     "lane": "hands",
+     "text": "配膳"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 1,
+     "title": "湯を用意して低温調理器をセット",
+     "kind": "prep",
+     "tag": null,
+     "minutes": 3,
+     "start": 0,
+     "heat": null,
+     "text": "電気ケトルで 1L の湯を沸かし、鍋（pot20）に入れて水を足し、低温調理器を付けて 63℃ にセットする（ケトルの湯を使うと温まるのが早い）。",
+     "cue": "低温調理器の表示が上がり始め、7〜10 分で 63℃ に届く",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 2,
+     "title": "下味を揉み込んで袋に入れる",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 6,
+     "start": 3,
+     "heat": null,
+     "text": "牛もも肉 300g の水けをキッチンペーパーで拭き、塩 小さじ 1/4 と砂糖 小さじ 1/2 を全体に揉み込む（ブラインの下味でしっとりする）。こしょう 少々をふり、耐熱の袋（湯せん可）にオリーブオイル 小さじ 1 と一緒に入れ、厚さ 3cm 以内に平らにして空気を抜いて閉じる。",
+     "cue": "袋が肉にぴったり張り付き、空気の膨らみが無い",
+     "caution": "厚さが 3cm を超えるときは時間を 30 分足す",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "牛もも肉",
+      "塩",
+      "砂糖",
+      "こしょう",
+      "オリーブオイル"
+     ]
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 3,
+     "title": "63℃ で 2 時間",
+     "kind": "wait",
+     "tag": "wait",
+     "minutes": 120,
+     "start": 10,
+     "heat": {
+      "equipment": "sous-vide",
+      "level": "63℃"
+     },
+     "text": "低温調理器が 63℃ になってから袋を湯に沈め、2 時間置く。袋が浮くならお玉やクリップで沈める。この間は火を使わないので他の家事をしてよい。副菜のにんじんのバターグラッセは 108 分ごろからフライパン（fp26）で作る。",
+     "cue": "袋の中の肉の色が全体に均一な淡いピンク〜茶色に変わり、押すと弾力がある",
+     "caution": "袋が湯から出ていると温度が届かない。全体が沈んでいるか途中で 1 回見る",
+     "timer": 7200,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 4,
+     "title": "取り出して子どもの分を切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 4,
+     "start": 130,
+     "heat": null,
+     "text": "袋から肉を出し、出た汁は捨ててキッチンペーパーで表面の水けをしっかり拭く（焼き目が付きやすくなる）。端から 40g を切り分け、筋と脂身を外して 1cm 角に切る。",
+     "cue": "表面がさらっと乾いている",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分 40g を 1cm 角に。筋・脂身は外す",
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 5,
+     "title": "子どもの分を中まで焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 3,
+     "start": 134,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を中火で 1 分予熱し、サラダ油 小さじ 1 をなじませる。子どもの分の 1cm 角を入れ、転がしながら 2 分焼いて取り出す。",
+     "cue": "1 つ切って中に赤みが無く、肉汁が透明",
+     "caution": null,
+     "timer": null,
+     "kid": "ソースは付けない。皿に広げて冷ましてから出す（手づかみで食べやすい）",
+     "ingredients": [
+      "サラダ油"
+     ]
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 6,
+     "title": "大人の分の表面を焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 3,
+     "start": 137,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "同じフライパンで中火のまま、大人の分を入れて片面 1 分ずつ触らずに焼き、側面も菜箸で立てて 30 秒ずつ転がす。中はもう火が通っているので表面に焼き目を付けるだけ。",
+     "cue": "表面がこんがり茶色になり、香ばしい匂いがする",
+     "caution": "焼きすぎると低温調理のしっとり感が消える。合計 3 分で取り出す",
+     "timer": null,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 7,
+     "title": "休ませる",
+     "kind": "prep",
+     "tag": null,
+     "minutes": 3,
+     "start": 140,
+     "heat": null,
+     "text": "焼いた肉をまな板に取り出し、3 分休ませて肉汁を落ち着かせる。その間に次のソースを作る。",
+     "cue": "まな板に肉汁がほとんど出ない",
+     "caution": null,
+     "timer": 180,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 8,
+     "title": "焦がし醤油バターソース",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 140,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "肉を焼いたフライパンを弱火にし、酒 大さじ 1 とみりん 大さじ 1 を入れて底のうま味をこそげながら 30 秒煮立てる。醤油 小さじ 1.5 とバター 10g を加え、ゆすりながら 1 分煮詰める。",
+     "cue": "泡が細かくなり、とろりと照りが出て焦がし醤油の香りがする",
+     "caution": "糖分で焦げやすいので弱火で。黒くなる前に火を止める",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "酒",
+      "みりん",
+      "醤油",
+      "バター"
+     ]
+    },
+    {
+     "dish": "牛もも肉の低温調理ステーキ 焦がし醤油バターソース",
+     "n": 9,
+     "title": "切って盛る",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 143,
+     "heat": null,
+     "text": "繊維を断つ向きに 5mm 厚に切って皿に並べ、ソースをかける。にんじんのバターグラッセを添える。",
+     "cue": "切り口が端から中心まで均一な色でしっとりしている",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分は冷めているか手で触って確かめて出す",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "pot20",
+     "fp26",
+     "sous-vide"
+    ],
+    "note": "低温調理器は湯を捨ててから水気を拭いて乾かす。使った袋は捨てる"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261208-ninjin-no-butter-glace"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261208-ninjin-no-butter-glace"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261208-ninjin-no-butter-glace",
+    "title": "にんじんのバターグラッセ",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-08",
+    "request": "req-20261208-2048-hq8b",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 0,
+     "planned": 19,
+     "active": 8,
+     "raw_estimate": 18,
+     "speed_factor": 0.96
+    },
+    "image_text": "つやつやのオレンジ色のにんじんスティックが、バターの照りをまとって並ぶ。角が少し丸くなるほど柔らかく、ほんのり甘い。",
+    "dishes": [
+     {
+      "name": "にんじんのバターグラッセ",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "fp26",
+     "gas-r"
+    ],
+    "ingredients": [
+     {
+      "name": "にんじん",
+      "qty": 1,
+      "unit": "本",
+      "grams": 150,
+      "pantry": "にんじん",
+      "for": "にんじんのバターグラッセ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "バター",
+      "qty": 10,
+      "unit": "g",
+      "grams": 10,
+      "pantry": "バター",
+      "for": "にんじんのバターグラッセ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": "砂糖",
+      "for": "にんじんのバターグラッセ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "水",
+      "qty": 150,
+      "unit": "ml",
+      "grams": 150,
+      "pantry": null,
+      "for": "にんじんのバターグラッセ",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "甘め",
+     "手づかみ",
+     "子ども取り分け"
+    ],
+    "salt": {
+     "total_g": 0.15,
+     "adult_per_serving_g": 0.06,
+     "kid_g": 0.03
+    },
+    "kid": {
+     "rule": "shared",
+     "cut": "1cm × 5cm のスティック（手づかみ）",
+     "note": "味付けはバターと砂糖だけなので同じ物でよい。指でつぶせる柔らかさまで煮て、冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": true,
+     "reheat": "レンジ 600W で 40 秒、または主菜の付け合わせとして冷たいままでも"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "にんじんの皮をむき 1cm × 5cm のスティックに"
+     },
+     {
+      "minute": 3,
+      "lane": "gas-r",
+      "text": "フライパンに水・バター・砂糖・にんじん、蓋をして弱火で煮る"
+     },
+     {
+      "minute": 13,
+      "lane": "gas-r",
+      "text": "蓋を取って中火で煮汁を飛ばす"
+     },
+     {
+      "minute": 16,
+      "lane": "hands",
+      "text": "器に移す（主菜を焼く前にフライパンを拭く）"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "にんじんのバターグラッセ",
+      "n": 1,
+      "title": "スティックに切る",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 3,
+      "start": 0,
+      "heat": null,
+      "text": "にんじん 1 本をピーラーで皮をむき、長さ 5cm に切ってから 1cm 角の棒状に切る。",
+      "cue": "太さがそろっている（火の通りがそろう）",
+      "caution": null,
+      "timer": null,
+      "kid": "1cm × 5cm のまま手づかみ用に",
+      "ingredients": [
+       "にんじん"
+      ]
+     },
+     {
+      "dish": "にんじんのバターグラッセ",
+      "n": 2,
+      "title": "蓋をして煮る",
+      "kind": "wait",
+      "tag": "simmer",
+      "minutes": 10,
+      "start": 3,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "弱火"
+      },
+      "text": "フライパン（fp26）に、にんじん、水 150ml、バター 10g、砂糖 小さじ 2 を入れて中火にかけ、煮立ったら蓋をして弱火で 10 分煮る。",
+      "cue": "竹串がすっと通り、指で押すとつぶれる",
+      "caution": "レンジだとにんじんが固く残るので、フライパンで柔らかくなるまで煮る",
+      "timer": 600,
+      "kid": null,
+      "ingredients": [
+       "にんじん",
+       "水",
+       "バター",
+       "砂糖"
+      ]
+     },
+     {
+      "dish": "にんじんのバターグラッセ",
+      "n": 3,
+      "title": "煮汁を飛ばして照りを出す",
+      "kind": "heat",
+      "tag": "simmer",
+      "minutes": 3,
+      "start": 13,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "蓋を取って中火にし、フライパンをゆすりながら煮汁を飛ばしてにんじんにからめる。",
+      "cue": "煮汁がほぼ無くなり、表面がつやつやに光る",
+      "caution": "煮汁が無くなると一気に焦げる。泡が大きくなったら火を止める",
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "にんじんのバターグラッセ",
+      "n": 4,
+      "title": "器に移す",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 2,
+      "start": 16,
+      "heat": null,
+      "text": "器に移し、フライパンをキッチンペーパーで拭いて主菜の焼きに使う。",
+      "cue": "フライパンに焦げや煮汁が残っていない",
+      "caution": null,
+      "timer": null,
+      "kid": "子どもの分は皿に広げて冷ます",
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [],
+     "hand": [
+      "fp26"
+     ],
+     "note": "フライパンは拭くだけで主菜に続けて使い、最後に洗う"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261208-gyu-momo-niku-no-teion-chori-steak-kogas"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-08T20:51:04+09:00"
 }
