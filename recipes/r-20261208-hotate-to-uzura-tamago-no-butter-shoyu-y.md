@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-08T21:23:08+09:00"
 id: r-20261208-hotate-to-uzura-tamago-no-butter-shoyu-y
 title: ほたてとうずら卵のバター醤油焼き
 version: 1
