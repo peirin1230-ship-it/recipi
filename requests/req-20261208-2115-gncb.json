@@ -1,0 +1,21 @@
+{
+ "id": "req-20261208-2115-gncb",
+ "ts": "2026-12-08T21:15:41+09:00",
+ "type": "dinner",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "牛もも肉"
+ ],
+ "exclude": [],
+ "note": "牛もも肉のカット肉を最高に美味しく食べたい",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
