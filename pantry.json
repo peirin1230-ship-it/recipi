@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:15:10+09:00",
+ "updated": "2026-12-08T21:15:15+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -39,13 +39,6 @@
   {
    "id": "pbjge8",
    "name": "牛もも肉",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
-   "id": "puss8d",
-   "name": "ホタテ",
    "loc": "fridge",
    "added": "2026-12-04",
    "src": "manual"
