@@ -4,7 +4,7 @@ id: r-20261208-gyu-momo-to-tofu-no-nikudofu-fu-gobo-iri
 title: 牛もも肉と豆腐の肉豆腐風 ごぼう入り卵落とし
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-08'
 request: req-20261208-2118-musb
 generated_by: {model: claude-code, prompt_version: 11}
@@ -298,4 +298,4 @@ together: [r-20261208-hotate-to-uzura-tamago-no-butter-shoyu-y]
 - ぶんぶんチョッパーとスライサーは卵を煮ている 7 分の間に洗う
 
 ## 作ったときのメモ
-
+- 2026-12-09 ・ 62 分（見込み 41）・ R 50 ・ F 1.7 ・ そのまま ・ 📷 20261209-1.jpg
