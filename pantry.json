@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:40:22+09:00",
+ "updated": "2026-12-11T16:55:28+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -48,6 +48,13 @@
    "name": "いわしつみれ",
    "loc": "fridge",
    "added": "2026-12-06",
+   "src": "manual"
+  },
+  {
+   "id": "p3vp5n",
+   "name": "牛コマ肉",
+   "loc": "fridge",
+   "added": "2026-12-11",
    "src": "manual"
   }
  ],
