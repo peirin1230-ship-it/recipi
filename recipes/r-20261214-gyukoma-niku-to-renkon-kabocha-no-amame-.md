@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-14T16:39:32+09:00"
 id: r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-
 title: 牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め
 version: 1
