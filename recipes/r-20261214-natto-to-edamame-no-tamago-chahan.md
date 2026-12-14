@@ -4,7 +4,7 @@ id: r-20261214-natto-to-edamame-no-tamago-chahan
 title: 納豆と枝豆の卵チャーハン
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-14'
 request: req-20261214-1635-jniv
 generated_by: {model: claude-code, prompt_version: 11}
@@ -234,4 +234,4 @@ together: [r-20261214-renkon-to-kabocha-iwashi-tsumire-no-amaz]
 - 鍋は炊いたあとすぐ水につけるとこびりつきが落ちやすい。チョッパーは使ったらすぐ水洗い
 
 ## 作ったときのメモ
-
+- 2026-12-14 ・ 17 分（見込み 53）・ R 73 ・ F 3.3 ・ そのまま
