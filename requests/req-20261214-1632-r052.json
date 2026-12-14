@@ -18,7 +18,662 @@
  "exclude": [],
  "note": "",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "納豆と枝豆の卵チャーハン",
+    "minutes": 15,
+    "why": "冷凍ご飯が無くても炊いた米で。卵と米は子どもがよく食べ、炒め物で本命と調理法が違う",
+    "kind": "new"
+   },
+   {
+    "title": "牛コマ肉とれんこんのバター醤油炒め",
+    "minutes": 20,
+    "why": "在庫の牛コマとれんこんで、つみれと違う肉の炒め物",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261214-iwashi-tsumire-to-renkon-edamame-no-chop",
+  "recipe": {
+   "id": "r-20261214-iwashi-tsumire-to-renkon-edamame-no-chop",
+   "title": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-14",
+   "request": "req-20261214-1632-r052",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 29,
+    "active": 20,
+    "raw_estimate": 26,
+    "speed_factor": 1.06
+   },
+   "image_text": "小判形のつくねに甘辛だれがつやよくからみ、れんこんの白と枝豆の緑が断面からのぞく。皿の端に子ども用のたれ無しスティックつくねを添える。",
+   "dishes": [
+    {
+     "name": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "fp26",
+    "gas-r",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "いわしつみれ",
+     "qty": 10,
+     "unit": "個",
+     "grams": 150,
+     "pantry": "いわしつみれ",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "れんこん",
+     "qty": 0.5,
+     "unit": "節",
+     "grams": 100,
+     "pantry": "れんこん",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "冷凍枝豆",
+     "qty": 0.5,
+     "unit": "袋",
+     "grams": 100,
+     "pantry": "冷凍枝豆",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "卵",
+     "qty": 1,
+     "unit": "個",
+     "grams": 50,
+     "pantry": "卵",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "片栗粉",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 6,
+     "pantry": "片栗粉",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 8,
+     "pantry": "サラダ油",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": null,
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 1.5,
+     "unit": "小さじ",
+     "grams": 9,
+     "pantry": "醤油",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "みりん",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 18,
+     "pantry": "みりん",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "砂糖",
+     "for": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "チョッパー",
+    "焼き物",
+    "手づかみ",
+    "使い切り",
+    "子ども取り分け"
+   ],
+   "salt": {
+    "total_g": 3.1,
+    "adult_per_serving_g": 1.4,
+    "kid_g": 0.4
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "1cm 幅・5cm 長さのスティック形に焼き、たれの前に取り出す。手づかみで持てる形",
+    "note": "たれは付けない（つみれの塩気だけ）。枝豆とれんこんはチョッパーで米粒大まで刻むので丸のままの豆は入らない。冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": true,
+    "reheat": "レンジ 600W で 1 人分 1 分。水 小さじ 1 をふってラップ。湯気が立つまで"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "冷凍枝豆をボウルの水に浸けて解凍。れんこんの皮をピーラーでむき 2cm 角"
+    },
+    {
+     "minute": 3,
+     "lane": "hands",
+     "text": "枝豆をさやから出す"
+    },
+    {
+     "minute": 6,
+     "lane": "hands",
+     "text": "チョッパーでつみれ・れんこん・枝豆を刻み、卵・片栗粉を混ぜる"
+    },
+    {
+     "minute": 9,
+     "lane": "hands",
+     "text": "大人用 8 個の小判形、子ども用 4 本のスティック形にまとめる"
+    },
+    {
+     "minute": 13,
+     "lane": "gas-r",
+     "text": "fp26 中火で予熱・油、並べて 3 分触らずに焼く"
+    },
+    {
+     "minute": 16,
+     "lane": "gas-r",
+     "text": "返して水 大さじ 2、蓋をして弱火 4 分（待ち）"
+    },
+    {
+     "minute": 16,
+     "lane": "hands",
+     "text": "醤油・みりん・砂糖を合わせてたれを作る。チョッパーを洗う"
+    },
+    {
+     "minute": 20,
+     "lane": "gas-r",
+     "text": "蓋を取り、子どもの分を取り出す"
+    },
+    {
+     "minute": 21,
+     "lane": "gas-r",
+     "text": "たれを入れて中火で 2 分煮からめる"
+    },
+    {
+     "minute": 23,
+     "lane": "hands",
+     "text": "盛り付け・配膳"
+    },
+    {
+     "minute": 26,
+     "lane": "hands",
+     "text": "完成"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 1,
+     "title": "枝豆を解凍・れんこんを切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 6,
+     "start": 0,
+     "heat": null,
+     "text": "冷凍枝豆 1/2 袋をボウル（中）の水に浸けて解凍する。れんこん 1/2 節はピーラーで皮をむき、2cm 角に切って水にさっとくぐらせる。枝豆はさやから出す（豆は約 50g）。",
+     "cue": "枝豆がさやの上から押すと豆が飛び出す柔らかさ。れんこんの切り口が白い",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "冷凍枝豆",
+      "れんこん"
+     ]
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 2,
+     "title": "チョッパーでたねを作る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 3,
+     "start": 6,
+     "heat": null,
+     "text": "ぶんぶんチョッパーにいわしつみれ 10 個を手でちぎって入れ、れんこん・枝豆を加えて 15〜20 回引き、米粒大に刻む。ボウルに出して卵 1 個と片栗粉 小さじ 2 を加えてよく練る。",
+     "cue": "れんこんと枝豆が米粒大になり、つみれと一体になって手で丸めても崩れない粘り",
+     "caution": "片栗粉は小さじ 2 まで。まとまらなければ小さじ 1/2 ずつ足す（多いと固くなる）",
+     "timer": null,
+     "kid": "枝豆は丸のまま残らないよう、刻み残しがあれば包丁で刻む",
+     "ingredients": [
+      "いわしつみれ",
+      "れんこん",
+      "冷凍枝豆",
+      "卵",
+      "片栗粉"
+     ]
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 3,
+     "title": "形を作る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 4,
+     "start": 9,
+     "heat": null,
+     "text": "たねの 2/3 で大人用の小判形 8 個（厚さ 1cm）、残りで子ども用の 1cm 幅・5cm 長さのスティック形 4 本を作る。",
+     "cue": "表面がなめらかで、縁にひび割れが無い",
+     "caution": null,
+     "timer": null,
+     "kid": "子ども用は手づかみで持てるスティック形に",
+     "ingredients": []
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 4,
+     "title": "焼き色を付ける",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 3,
+     "start": 13,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を中火で 1 分予熱し、サラダ油 小さじ 2 をひいてつくねを並べ、3 分触らずに焼く。",
+     "cue": "裏の縁がきつね色になり、フライ返しを差し込むとするっと動く",
+     "caution": "はがれないうちは返さない。触ると崩れる",
+     "timer": 180,
+     "kid": null,
+     "ingredients": [
+      "サラダ油"
+     ]
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 5,
+     "title": "蒸し焼きにする",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 4,
+     "start": 16,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "返して水 大さじ 2 を入れ、すぐ蓋をして弱火で 4 分蒸し焼きにする。待つ間にたれ（醤油・みりん・砂糖）を合わせ、チョッパーを洗う。",
+     "cue": "押すと弾力があり、中まで熱く、割ると中心から湯気が出て生っぽい色が無い（卵が固まっている）",
+     "caution": null,
+     "timer": 240,
+     "kid": "子どもの分も同じく中心まで火を通す",
+     "ingredients": [
+      "水"
+     ]
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 6,
+     "title": "子どもの分を取り出す",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 1,
+     "start": 20,
+     "heat": null,
+     "text": "蓋を取り、子ども用のスティック 4 本を皿に取り出して冷ます。",
+     "cue": "スティックの両面に焼き色が付いている",
+     "caution": null,
+     "timer": null,
+     "kid": "たれを入れる前に取り出す。冷ましてから出す",
+     "ingredients": []
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 7,
+     "title": "たれをからめる",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 21,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "醤油 小さじ 1 と 1/2・みりん 大さじ 1・砂糖 小さじ 1 を回し入れ、フライパンをゆすりながら中火で 2 分煮からめる。",
+     "cue": "たれが泡立って半量になり、つくねの表面に照りが出る",
+     "caution": "糖分で焦げやすいので、泡が大きくなったら火を止める",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "醤油",
+      "みりん",
+      "砂糖"
+     ]
+    },
+    {
+     "dish": "いわしつみれとれんこん・枝豆のチョッパーつくね 甘辛照り焼き",
+     "n": 8,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 23,
+     "heat": null,
+     "text": "大人の皿に 4 個ずつ盛り、残ったたれをかける。子どもの皿にスティックを 2〜4 本。",
+     "cue": "たれがつくねの上につやよく残っている",
+     "caution": null,
+     "timer": null,
+     "kid": "手で触って熱くないのを確かめてから出す",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "fp26"
+    ],
+    "note": "ぶんぶんチョッパー（刃と容器）は蒸し焼きの待ち時間に手洗いする"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261214-kabocha-no-goma-miso-mayo-ae"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261214-kabocha-no-goma-miso-mayo-ae"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261214-kabocha-no-goma-miso-mayo-ae",
+    "title": "かぼちゃのごま味噌マヨ和え",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-14",
+    "request": "req-20261214-1632-r052",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 13,
+     "active": 8,
+     "raw_estimate": 13,
+     "speed_factor": 1.06
+    },
+    "image_text": "ほくほくに茹でたかぼちゃを粗くつぶし、白ごまの混じったごま味噌マヨでまとめた黄色い和え物。ところどころ緑の皮がのぞく。",
+    "dishes": [
+     {
+      "name": "かぼちゃのごま味噌マヨ和え",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "pot20",
+     "gas-l",
+     "kettle",
+     "bowl-l"
+    ],
+    "ingredients": [
+     {
+      "name": "かぼちゃ",
+      "qty": 0.25,
+      "unit": "個",
+      "grams": 300,
+      "pantry": "かぼちゃ",
+      "for": "かぼちゃのごま味噌マヨ和え",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "白ごま",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 9,
+      "pantry": "白ごま",
+      "for": "かぼちゃのごま味噌マヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "味噌",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": "味噌",
+      "for": "かぼちゃのごま味噌マヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "マヨネーズ",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 12,
+      "pantry": "マヨネーズ",
+      "for": "かぼちゃのごま味噌マヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 0.5,
+      "unit": "小さじ",
+      "grams": 1.5,
+      "pantry": "砂糖",
+      "for": "かぼちゃのごま味噌マヨ和え",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "和え物",
+     "かぼちゃ",
+     "鍋ひとつ",
+     "使い切り",
+     "子ども取り分け"
+    ],
+    "salt": {
+     "total_g": 1.0,
+     "adult_per_serving_g": 0.5,
+     "kid_g": 0.0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "1cm 角に崩す。皮は外す",
+     "note": "味付け前に取り分け、そのまま（かぼちゃの甘さだけ）。手づかみで食べられる。冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "冷たいままでよい。温めるならレンジ 600W 30 秒"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "ケトルで湯 1L を沸かす。かぼちゃの種とわたを取り 2cm 角"
+     },
+     {
+      "minute": 4,
+      "lane": "gas-l",
+      "text": "pot20 に湯とかぼちゃ、中火で 6 分茹でる（待ち）"
+     },
+     {
+      "minute": 4,
+      "lane": "hands",
+      "text": "ボウル（大）で白ごま・味噌・マヨネーズ・砂糖を合わせる"
+     },
+     {
+      "minute": 10,
+      "lane": "hands",
+      "text": "ザルにあげ、子どもの分を取り分ける"
+     },
+     {
+      "minute": 11,
+      "lane": "hands",
+      "text": "粗くつぶして和え、盛る"
+     },
+     {
+      "minute": 13,
+      "lane": "hands",
+      "text": "完成"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "かぼちゃのごま味噌マヨ和え",
+      "n": 1,
+      "title": "湯を沸かしてかぼちゃを切る",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 4,
+      "start": 0,
+      "heat": null,
+      "text": "電気ケトルで湯 1L を沸かす。かぼちゃ 1/4 個は種とわたをスプーンで取り、2cm 角に切る。",
+      "cue": "かぼちゃの角がそろって同じ大きさ",
+      "caution": "かたいので包丁の背に手を添え、少しずつ押し切る",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "かぼちゃ"
+      ]
+     },
+     {
+      "dish": "かぼちゃのごま味噌マヨ和え",
+      "n": 2,
+      "title": "茹でる",
+      "kind": "wait",
+      "tag": "boil",
+      "minutes": 6,
+      "start": 4,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "中火"
+      },
+      "text": "鍋（pot20）にケトルの湯を入れ、かぼちゃを入れて中火で 6 分茹でる。待つ間にボウル（大）で白ごま 大さじ 1・味噌 小さじ 1・マヨネーズ 大さじ 1・砂糖 小さじ 1/2 を混ぜる。",
+      "cue": "竹串がすっと通り、角が少し丸くなる",
+      "caution": null,
+      "timer": 360,
+      "kid": null,
+      "ingredients": [
+       "白ごま",
+       "味噌",
+       "マヨネーズ",
+       "砂糖"
+      ]
+     },
+     {
+      "dish": "かぼちゃのごま味噌マヨ和え",
+      "n": 3,
+      "title": "取り分けて和える",
+      "kind": "serve",
+      "tag": "season",
+      "minutes": 3,
+      "start": 10,
+      "heat": null,
+      "text": "ザルにあげて湯をきり、子どもの分（6〜7 切れ）を先に取り分けて皮を外す。残りをボウルに入れ、フォークで半分ほど粗くつぶしてたれと和えて盛る。",
+      "cue": "黄色い身がところどころ崩れ、たれが全体になじんでいる",
+      "caution": null,
+      "timer": null,
+      "kid": "味付け前に取り分け、皮を外して 1cm 角に。冷ましてから出す",
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-l"
+     ],
+     "hand": [
+      "pot20"
+     ],
+     "note": "ザルは手洗い"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261214-iwashi-tsumire-to-renkon-edamame-no-chop"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-14T16:34:55+09:00"
 }
