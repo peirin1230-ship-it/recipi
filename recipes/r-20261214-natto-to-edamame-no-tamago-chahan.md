@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-14T16:38:46+09:00"
 id: r-20261214-natto-to-edamame-no-tamago-chahan
 title: 納豆と枝豆の卵チャーハン
 version: 1
