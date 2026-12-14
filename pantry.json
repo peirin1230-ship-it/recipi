@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:32:24+09:00",
+ "updated": "2026-12-14T16:40:01+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -75,6 +75,13 @@
    "id": "psxg6m",
    "name": "冷凍枝豆",
    "loc": "freezer",
+   "added": "2026-12-14",
+   "src": "manual"
+  },
+  {
+   "id": "pajwns",
+   "name": "調理済うずらの卵",
+   "loc": "fridge",
    "added": "2026-12-14",
    "src": "manual"
   }
