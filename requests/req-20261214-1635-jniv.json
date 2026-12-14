@@ -20,7 +20,761 @@
  "mode": "auto",
  "parent": "req-20261214-1632-r052",
  "alternative": 0,
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "かまぼこと卵のミルクスープ",
+    "minutes": 20,
+    "why": "定番で家族の評価が高く、鍋ひとつで牛乳とスープが好きな家族向き",
+    "kind": "standard"
+   },
+   {
+    "title": "牛コマ肉とれんこんのきんぴら風炒め",
+    "minutes": 20,
+    "why": "牛コマと根菜を炒め物に。牛肉は最後に入れて固くしない新しい組み合わせ",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261214-natto-to-edamame-no-tamago-chahan",
+  "recipe": {
+   "id": "r-20261214-natto-to-edamame-no-tamago-chahan",
+   "title": "納豆と枝豆の卵チャーハン",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-14",
+   "request": "req-20261214-1635-jniv",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "recipe_detail",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 53,
+    "active": 21,
+    "raw_estimate": 50,
+    "speed_factor": 1.06
+   },
+   "image_text": "ふんわりした黄色い炒り卵と、刻んだ枝豆の緑が混ざったぱらりとしたチャーハン。ところどころに焼き色の付いた納豆が見え、ごま油と醤油の香ばしい香りが立つ。",
+   "dishes": [
+    {
+     "name": "納豆と枝豆の卵チャーハン",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "pot20",
+    "gas-l",
+    "fp26",
+    "gas-r",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "米",
+     "qty": 1.5,
+     "unit": "合",
+     "grams": 225,
+     "pantry": "米",
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 330,
+     "unit": "ml",
+     "grams": 330,
+     "pantry": null,
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "冷凍枝豆",
+     "qty": 0.5,
+     "unit": "袋",
+     "grams": 120,
+     "pantry": "冷凍枝豆",
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "納豆",
+     "qty": 1,
+     "unit": "パック",
+     "grams": 45,
+     "pantry": "納豆",
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "卵",
+     "qty": 2,
+     "unit": "個",
+     "grams": 100,
+     "pantry": "卵",
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ごま油",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 8,
+     "pantry": null,
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "鶏がらスープの素",
+     "qty": 0.5,
+     "unit": "小さじ",
+     "grams": 1.5,
+     "pantry": null,
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 6,
+     "pantry": null,
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "こしょう",
+     "qty": null,
+     "unit": "少々",
+     "grams": null,
+     "pantry": null,
+     "for": "納豆と枝豆の卵チャーハン",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "チャーハン",
+    "炒め物",
+    "卵",
+    "米",
+    "納豆",
+    "チョッパー",
+    "子ども取り分け"
+   ],
+   "salt": {
+    "total_g": 1.5,
+    "adult_per_serving_g": 0.7,
+    "kid_g": 0.1
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "鶏がらスープの素と醤油を入れる前に、茶碗に軽く 1 杯分を取り分ける。枝豆はチョッパーで 1/4 くらいに刻んであるので丸ごとの粒は残らない。小さめのおにぎりにすると手づかみしやすい",
+    "note": "味付け前の卵・納豆・枝豆の味だけ。卵は完全に固まっているのを確かめる。こしょうはかけない。冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 1,
+    "freezer": true,
+    "reheat": "ラップをして 600W で 1 人分 1 分 30 秒、途中で混ぜて湯気が立つまで。冷凍は 1 食ずつ平らに包み 2 週間以内"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "米 1.5 合を研いで鍋に入れ、水 330ml で浸水。冷凍枝豆をボウルの水につけて解凍"
+    },
+    {
+     "minute": 3,
+     "lane": "hands",
+     "text": "（副菜）かぼちゃ・れんこん・つみれを切る"
+    },
+    {
+     "minute": 13,
+     "lane": "gas-l",
+     "text": "鍋のご飯を強火で沸騰させる"
+    },
+    {
+     "minute": 18,
+     "lane": "gas-l",
+     "text": "弱火で 12 分炊く（放っておく）"
+    },
+    {
+     "minute": 18,
+     "lane": "hands",
+     "text": "（副菜）甘酢焼きを仕上げてフライパンを洗う"
+    },
+    {
+     "minute": 27,
+     "lane": "hands",
+     "text": "枝豆をさやから出してチョッパーで粗く刻む。卵を溶き、納豆を混ぜる"
+    },
+    {
+     "minute": 30,
+     "lane": "gas-l",
+     "text": "火を止めて蓋のまま 10 分蒸らす"
+    },
+    {
+     "minute": 33,
+     "lane": "hands",
+     "text": "器を出し、副菜を盛っておく"
+    },
+    {
+     "minute": 40,
+     "lane": "gas-r",
+     "text": "卵 → ご飯 → 納豆・枝豆の順に炒める"
+    },
+    {
+     "minute": 46,
+     "lane": "gas-r",
+     "text": "子どもの分を取り分け、鶏がらスープの素と醤油で味付け"
+    },
+    {
+     "minute": 48,
+     "lane": "hands",
+     "text": "盛り付け・子どもの分を冷ます"
+    },
+    {
+     "minute": 50,
+     "lane": "hands",
+     "text": "配膳"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 1,
+     "title": "米を研いで浸水・枝豆の解凍",
+     "kind": "prep",
+     "tag": "rice",
+     "minutes": 3,
+     "start": 0,
+     "heat": null,
+     "text": "米 1.5 合を研いで鍋（pot20）に入れ、水 330ml を注いで浸水させる。冷凍枝豆 1/2 袋はボウル（中）に入れて水を張り、解凍しておく。 そのまま 10 分浸水させる（この間に副菜の下ごしらえ）。",
+     "cue": "米粒が白く不透明になり、水に沈んでいる",
+     "caution": null,
+     "timer": 600,
+     "kid": null,
+     "ingredients": [
+      "米",
+      "水",
+      "冷凍枝豆"
+     ]
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 2,
+     "title": "鍋で炊く（沸騰まで）",
+     "kind": "heat",
+     "tag": "boil",
+     "minutes": 5,
+     "start": 13,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "強火"
+     },
+     "text": "蓋をして鍋をガスコンロ左の強火にかけ、沸騰させる。",
+     "cue": "蓋のすき間から湯気が勢いよく出て、ふつふつと音がする",
+     "caution": "吹きこぼれそうなら蓋を少しずらす",
+     "timer": null,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 3,
+     "title": "弱火で炊いて蒸らす",
+     "kind": "wait",
+     "tag": "rice",
+     "minutes": 22,
+     "start": 18,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "沸騰したら弱火にして蓋をしたまま 12 分。火を止めて、蓋をしたまま 10 分蒸らす。この間に副菜を焼き、チャーハンの準備をする。",
+     "cue": "弱火の終わりにパチパチと小さな音がして水けの音がしなくなる。蒸らし後は表面に小さな穴があき、つやが出ている",
+     "caution": "途中で蓋を開けない",
+     "timer": 1320,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 4,
+     "title": "枝豆・卵・納豆の準備",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 6,
+     "start": 27,
+     "heat": null,
+     "text": "解凍した枝豆をさやから出し、ぶんぶんチョッパーで 3〜4 回引いて粗く刻む。卵 2 個をボウルに溶く。納豆 1 パックは付属のたれは使わず、よく混ぜておく。",
+     "cue": "枝豆が 1/4 くらいの粒になり、丸ごとの粒が残っていない",
+     "caution": null,
+     "timer": null,
+     "kid": "1-2 歳は丸い豆が喉に詰まりやすいので、刻み残しがあれば包丁で切る",
+     "ingredients": [
+      "卵",
+      "納豆"
+     ]
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 5,
+     "title": "炒める",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 6,
+     "start": 40,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を中火で 1 分予熱し、ごま油 小さじ 2 を入れて溶き卵を流す。縁が固まり始めたらすぐ炊いたご飯（全量）を卵の上にのせ、へらで切るように 2 分炒める。納豆と枝豆を加え、さらに 2〜3 分炒める。",
+     "cue": "卵に生の部分が無く全体に黄色い粒になり、納豆の糸が切れてご飯がぱらりとほぐれる",
+     "caution": "ご飯は押し付けず切るように混ぜる。炊きたてで水けが多いので、炒める前にしゃもじで広げて湯気を飛ばすとぱらりとする",
+     "timer": null,
+     "kid": "卵が完全に固まっていることを確かめる",
+     "ingredients": [
+      "ごま油",
+      "卵",
+      "米",
+      "納豆",
+      "冷凍枝豆"
+     ]
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 6,
+     "title": "子どもの分を取り分けて味付け",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 46,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "子どもの分（茶碗に軽く 1 杯）を先に取り出す。残りに鶏がらスープの素 小さじ 1/2 をふって混ぜ、醤油 小さじ 1 を鍋肌から回し入れ、こしょう少々をふって 30 秒炒める。",
+     "cue": "醤油が焦げる香ばしい匂いがして、全体が薄く色づく",
+     "caution": "醤油は焦げやすいので回し入れたら 30 秒で火を止める",
+     "timer": null,
+     "kid": "味付け前に取り分け、こしょうはかけない",
+     "ingredients": [
+      "鶏がらスープの素",
+      "醤油",
+      "こしょう"
+     ]
+    },
+    {
+     "dish": "納豆と枝豆の卵チャーハン",
+     "n": 7,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 4,
+     "start": 48,
+     "heat": null,
+     "text": "大人の分を皿に盛る。子どもの分は小さめのおにぎりにして手づかみできるようにし、冷ましてから出す。",
+     "cue": "子どもの分が手で触って温かい程度に冷めている",
+     "caution": null,
+     "timer": null,
+     "kid": "冷ましてから出す。小さなおにぎりにすると手づかみしやすい",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "pot20",
+     "fp26"
+    ],
+    "note": "鍋は炊いたあとすぐ水につけるとこびりつきが落ちやすい。チョッパーは使ったらすぐ水洗い"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261214-renkon-to-kabocha-iwashi-tsumire-no-amaz"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261214-renkon-to-kabocha-iwashi-tsumire-no-amaz"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261214-renkon-to-kabocha-iwashi-tsumire-no-amaz",
+    "title": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-14",
+    "request": "req-20261214-1635-jniv",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "recipe_detail",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 29,
+     "active": 15,
+     "raw_estimate": 27,
+     "speed_factor": 1.06
+    },
+    "image_text": "焼き色の付いたかぼちゃのオレンジと、穴の見えるれんこんの白、こんがりしたつみれが甘酢でつややかに光る。白ごまが散っている。",
+    "dishes": [
+     {
+      "name": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "fp26",
+     "gas-r"
+    ],
+    "ingredients": [
+     {
+      "name": "かぼちゃ",
+      "qty": 0.125,
+      "unit": "個",
+      "grams": 200,
+      "pantry": "かぼちゃ",
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "れんこん",
+      "qty": 0.5,
+      "unit": "節",
+      "grams": 80,
+      "pantry": "れんこん",
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "いわしつみれ",
+      "qty": 6,
+      "unit": "個",
+      "grams": 120,
+      "pantry": "いわしつみれ",
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "サラダ油",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 4,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "水",
+      "qty": 2,
+      "unit": "大さじ",
+      "grams": 30,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "酢",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 15,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "醤油",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 12,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "白ごま",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 3,
+      "pantry": null,
+      "for": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "焼き物",
+     "かぼちゃ",
+     "れんこん",
+     "甘酢",
+     "子ども取り分け"
+    ],
+    "salt": {
+     "total_g": 1.7,
+     "adult_per_serving_g": 0.9,
+     "kid_g": 0.2
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "甘酢を入れる前に、かぼちゃ 2 切れとつみれ 1 個を取り出す。かぼちゃは皮を外して 1cm 角、つみれは 1cm 角。れんこんは固いので大人の分だけ",
+     "note": "かぼちゃの甘みとつみれの味だけで味付けなし。冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "600W で 1 分、途中で混ぜて湯気が立つまで。つみれは中まで温める"
+    },
+    "timeline": [
+     {
+      "minute": 3,
+      "lane": "hands",
+      "text": "かぼちゃ・れんこんを切り、つみれを半分に。甘酢を合わせる"
+     },
+     {
+      "minute": 13,
+      "lane": "gas-r",
+      "text": "かぼちゃ・れんこんを中火で両面焼く"
+     },
+     {
+      "minute": 15,
+      "lane": "gas-r",
+      "text": "水を入れて蓋、弱火で 5 分蒸し焼き"
+     },
+     {
+      "minute": 20,
+      "lane": "gas-r",
+      "text": "つみれを加えて 2 分焼き、子どもの分を取り分ける"
+     },
+     {
+      "minute": 22,
+      "lane": "gas-r",
+      "text": "甘酢をからめて白ごまをふる"
+     },
+     {
+      "minute": 24,
+      "lane": "hands",
+      "text": "器に移してフライパンを洗う"
+     },
+     {
+      "minute": 27,
+      "lane": "hands",
+      "text": "完了"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 1,
+      "title": "切る・甘酢を合わせる",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 8,
+      "start": 3,
+      "heat": null,
+      "text": "かぼちゃ 1/8 個は種とわたを取り、7mm 厚・3cm 幅に切る。れんこん 1/2 節は皮をむいて 5mm 厚の半月切りにし、水にさっとさらして水けを拭く。いわしつみれ 6 個は半分に切る。小さな器に酢 大さじ 1・砂糖 小さじ 2・醤油 小さじ 2 を混ぜておく。",
+      "cue": "かぼちゃとれんこんの厚さがそろっている。甘酢の砂糖が溶けている",
+      "caution": "かぼちゃは固いので、皮を下にしてまな板に置き、包丁の背に手を添えて押し切る",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "かぼちゃ",
+       "れんこん",
+       "いわしつみれ",
+       "酢",
+       "砂糖",
+       "醤油"
+      ]
+     },
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 2,
+      "title": "焼き色を付ける",
+      "kind": "heat",
+      "tag": "sear",
+      "minutes": 2,
+      "start": 13,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "フライパン（fp26）を中火で予熱し、サラダ油 小さじ 1 をひいてかぼちゃとれんこんを並べる。1 分触らずに焼き、焼き色が付いたら返す。",
+      "cue": "下の面にきつね色の焼き目が付いている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "サラダ油",
+       "かぼちゃ",
+       "れんこん"
+      ]
+     },
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 3,
+      "title": "蒸し焼き",
+      "kind": "wait",
+      "tag": "simmer",
+      "minutes": 5,
+      "start": 15,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "弱火"
+      },
+      "text": "水 大さじ 2 を入れてすぐ蓋をし、弱火で 5 分蒸し焼きにする。",
+      "cue": "かぼちゃに竹串がすっと通り、れんこんが少し透き通る",
+      "caution": null,
+      "timer": 300,
+      "kid": null,
+      "ingredients": [
+       "水"
+      ]
+     },
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 4,
+      "title": "つみれを焼く・取り分け",
+      "kind": "heat",
+      "tag": "sear",
+      "minutes": 2,
+      "start": 20,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "蓋を取って中火にし、つみれを加えて転がしながら 2 分焼く。子どもの分（かぼちゃ 2 切れ・つみれ 1 個）を取り出す。",
+      "cue": "つみれの表面に焼き色が付き、押すと中まで熱く弾力がある（切ると中心まで湯気が立つ）",
+      "caution": null,
+      "timer": null,
+      "kid": "甘酢の前に取り出し、かぼちゃは皮を外して 1cm 角、つみれも 1cm 角に切って冷ます",
+      "ingredients": [
+       "いわしつみれ"
+      ]
+     },
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 5,
+      "title": "甘酢をからめる",
+      "kind": "heat",
+      "tag": "season",
+      "minutes": 2,
+      "start": 22,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "弱火"
+      },
+      "text": "火を弱火に落とし、合わせた甘酢（酢 大さじ 1・砂糖 小さじ 2・醤油 小さじ 2）を回し入れ、フライパンをゆすりながら 1 分からめる。火を止めて白ごま 小さじ 1 をふる。",
+      "cue": "汁けがほぼなくなり、具につやが出る",
+      "caution": "砂糖が入ると焦げやすいので弱火のまま手早く",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "酢",
+       "砂糖",
+       "醤油",
+       "白ごま"
+      ]
+     },
+     {
+      "dish": "れんこんとかぼちゃ、いわしつみれの甘酢焼き",
+      "n": 6,
+      "title": "盛り付け・フライパンを洗う",
+      "kind": "serve",
+      "tag": "cleanup",
+      "minutes": 3,
+      "start": 24,
+      "heat": null,
+      "text": "器に移す。フライパンはすぐに洗って水けを拭き、チャーハンに使う。",
+      "cue": "フライパンに甘酢のべたつきが残っていない",
+      "caution": null,
+      "timer": null,
+      "kid": "子どもの分は冷ましてから出す",
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [],
+     "hand": [
+      "fp26"
+     ],
+     "note": "甘酢が乾く前に洗うと楽。主菜で同じフライパンを使う"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261214-natto-to-edamame-no-tamago-chahan"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-14T16:38:17+09:00"
 }
