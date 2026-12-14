@@ -18,7 +18,695 @@
  "exclude": [],
  "note": "",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "いわしつみれとかぼちゃのトースター味噌マヨ焼き",
+    "minutes": 25,
+    "why": "スープではなくトースターの焼き目で、つみれとかぼちゃを香ばしく",
+    "kind": "new"
+   },
+   {
+    "title": "牛コマ肉とれんこんの塩バタースープ",
+    "minutes": 25,
+    "why": "主材料を牛コマとれんこんに替えた洋風の汁物。子どもはバター塩前に取り分け",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261214-iwashi-tsumire-to-uzura-no-tamago-no-kab",
+  "recipe": {
+   "id": "r-20261214-iwashi-tsumire-to-uzura-no-tamago-no-kab",
+   "title": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-14",
+   "request": "req-20261214-1640-m97k",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 28,
+    "active": 14,
+    "raw_estimate": 27,
+    "speed_factor": 1.06
+   },
+   "image_text": "黄色いかぼちゃと薄茶色のいわしつみれ、白いうずらの卵が澄んだ味噌色のスープに浮かぶ。仕上げの白ごまとごま油の香りが立つ。",
+   "dishes": [
+    {
+     "name": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "kettle",
+    "pot20",
+    "gas-l"
+   ],
+   "ingredients": [
+    {
+     "name": "いわしつみれ",
+     "qty": 1,
+     "unit": "パック",
+     "grams": 160,
+     "pantry": "いわしつみれ",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "調理済うずらの卵",
+     "qty": 10,
+     "unit": "個",
+     "grams": 100,
+     "pantry": "調理済うずらの卵",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "かぼちゃ",
+     "qty": 0.125,
+     "unit": "個",
+     "grams": 200,
+     "pantry": "かぼちゃ",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 700,
+     "unit": "ml",
+     "grams": 700,
+     "pantry": null,
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "だしパック",
+     "qty": 1,
+     "unit": "袋",
+     "grams": 10,
+     "pantry": "だしパック",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "味噌",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 18,
+     "pantry": "味噌",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ごま油",
+     "qty": 0.5,
+     "unit": "小さじ",
+     "grams": 2,
+     "pantry": "ごま油",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "白ごま",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "白ごま",
+     "for": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "スープ",
+    "鍋ひとつ",
+    "かぼちゃ",
+    "和風",
+    "子ども取り分け",
+    "使い切り"
+   ],
+   "salt": {
+    "total_g": 3.4,
+    "adult_per_serving_g": 1.5,
+    "kid_g": 0.3
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "うずらの卵は必ず 4 等分、つみれとかぼちゃは 1cm 角",
+    "note": "味噌を溶く前に具と汁 100ml を取り分ける。つみれ自体の塩分だけなので味付けは足さない。冷ましてから出す。かぼちゃとつみれは手づかみできる大きさにしてもよい"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": false,
+    "reheat": "鍋で湯気が立つまで温め直す。煮立てると味噌の香りが飛ぶので沸く直前で止める。子どもの分は 1 日以内"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "電気ケトルで水 700ml を沸かす。かぼちゃの種とわたを取り、2cm 角に切る"
+    },
+    {
+     "minute": 3,
+     "lane": "gas-l",
+     "text": "鍋にケトルの湯とだしパックを入れ、中火で 5 分煮出す"
+    },
+    {
+     "minute": 5,
+     "lane": "hands",
+     "text": "いわしつみれを半分に切る。うずらの卵の汁けを切る"
+    },
+    {
+     "minute": 8,
+     "lane": "gas-l",
+     "text": "だしパックを取り出し、かぼちゃを入れて蓋を少しずらし中火で 8 分"
+    },
+    {
+     "minute": 10,
+     "lane": "hands",
+     "text": "待つ間に使った包丁とまな板を洗う・器を出す"
+    },
+    {
+     "minute": 16,
+     "lane": "gas-l",
+     "text": "つみれを入れて 3 分、うずらの卵を入れて 1 分"
+    },
+    {
+     "minute": 20,
+     "lane": "hands",
+     "text": "子どもの分を取り分けて小さく切り、冷ます"
+    },
+    {
+     "minute": 22,
+     "lane": "gas-l",
+     "text": "弱火にして味噌を溶き、沸く直前で火を止める"
+    },
+    {
+     "minute": 24,
+     "lane": "hands",
+     "text": "器に盛り、ごま油と白ごまをかける。配膳"
+    },
+    {
+     "minute": 27,
+     "lane": "hands",
+     "text": "配膳終わり"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 1,
+     "title": "湯を沸かしてかぼちゃを切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 3,
+     "start": 0,
+     "heat": null,
+     "text": "電気ケトルで水 700ml を沸かす。その間にかぼちゃ 1/8 個の種とわたをスプーンで取り、皮のかたい所を所々むいて 2cm 角に切る。",
+     "cue": "かぼちゃの角がそろって 2cm 前後になっている",
+     "caution": "かぼちゃはかたいので、平らな面を下にして置き、包丁の背に手を添えて押し切る",
+     "timer": null,
+     "kid": "子どもの分にするかぼちゃは皮をすべてむいておく",
+     "ingredients": [
+      "水",
+      "かぼちゃ"
+     ]
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 2,
+     "title": "だしを取る",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 5,
+     "start": 3,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "鍋（pot20）にケトルの湯 700ml とだしパック 1 袋を入れ、ガスコンロ左の中火で 5 分煮出す。待つ間につみれを半分に切り、うずらの卵の汁けを切る。",
+     "cue": "湯が薄い黄金色になり、かつおの香りが立つ",
+     "caution": null,
+     "timer": 300,
+     "kid": null,
+     "ingredients": [
+      "だしパック"
+     ]
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 3,
+     "title": "かぼちゃを煮る",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 8,
+     "start": 8,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "だしパックを取り出し、かぼちゃを入れて蓋を少しずらし、中火で 8 分煮る。待つ間に包丁とまな板を洗い、器を出しておく。",
+     "cue": "竹串がかぼちゃの中心まですっと通る",
+     "caution": "強く煮立てるとかぼちゃが崩れる。ふつふつする火加減を保つ",
+     "timer": 480,
+     "kid": null,
+     "ingredients": [
+      "かぼちゃ"
+     ]
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 4,
+     "title": "つみれとうずらの卵を温める",
+     "kind": "heat",
+     "tag": "simmer",
+     "minutes": 4,
+     "start": 16,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "半分に切ったいわしつみれ 1 パックを入れて 3 分煮る。うずらの卵 10 個を入れてさらに 1 分温める。",
+     "cue": "つみれがふっくら膨らみ、切ると中心まで熱く白っぽい（中心 75℃ 以上）。うずらの卵が温まって浮く",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "いわしつみれ",
+      "調理済うずらの卵"
+     ]
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 5,
+     "title": "子どもの分を取り分ける",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 2,
+     "start": 20,
+     "heat": null,
+     "text": "味噌を入れる前に、子どもの器につみれ 2 切れ・かぼちゃ数切れ・うずらの卵 2 個と汁 100ml を取り分ける。つみれとかぼちゃは 1cm 角に、うずらの卵は必ず 4 等分に切る。",
+     "cue": "うずらの卵に丸いままの物が残っていない",
+     "caution": "うずらの卵は丸いままだと窒息の危険がある。必ず 4 等分",
+     "timer": null,
+     "kid": "味付けはしない。冷ましてから出す",
+     "ingredients": []
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 6,
+     "title": "味噌を溶く",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 22,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "弱火にして、お玉の中で味噌 大さじ 1 を汁で溶きのばしてから鍋に入れる。味を見て、沸く直前で火を止める。",
+     "cue": "鍋のふちに小さな泡が出始めたところで火を止める",
+     "caution": "薄味の家なので味噌は足さない。物足りなければ仕上げのごま油と白ごまで香りを足す",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "味噌"
+     ]
+    },
+    {
+     "dish": "いわしつみれとうずらの卵のかぼちゃ味噌スープ",
+     "n": 7,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 24,
+     "heat": null,
+     "text": "大人の器に盛り、ごま油 小さじ 1/2 を数滴ずつ回しかけ、白ごま 小さじ 1 をふる。",
+     "cue": "湯気とごま油の香りが立つ",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分は手で触って熱くないか確かめてから出す",
+     "ingredients": [
+      "ごま油",
+      "白ごま"
+     ]
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [],
+    "hand": [
+     "pot20"
+    ],
+    "note": "包丁・まな板はかぼちゃを煮ている 8 分の間に洗う。器とお玉は食洗機へ"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261214-renkon-to-edamame-no-goma-mayo-ae"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261214-renkon-to-edamame-no-goma-mayo-ae"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261214-renkon-to-edamame-no-goma-mayo-ae",
+    "title": "れんこんと枝豆のごまマヨ和え",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-14",
+    "request": "req-20261214-1640-m97k",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 13,
+     "active": 9,
+     "raw_estimate": 12,
+     "speed_factor": 1.06
+    },
+    "image_text": "白い半月のれんこんと緑の枝豆が、ごまマヨでまとまる。白ごまの粒が全体に散って香ばしい。",
+    "dishes": [
+     {
+      "name": "れんこんと枝豆のごまマヨ和え",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "kettle",
+     "fp26",
+     "gas-r",
+     "bowl-m"
+    ],
+    "ingredients": [
+     {
+      "name": "れんこん",
+      "qty": 0.5,
+      "unit": "節",
+      "grams": 100,
+      "pantry": "れんこん",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "冷凍枝豆",
+      "qty": 0.25,
+      "unit": "袋",
+      "grams": 60,
+      "pantry": "冷凍枝豆",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "水",
+      "qty": 400,
+      "unit": "ml",
+      "grams": 400,
+      "pantry": null,
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "酢",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 5,
+      "pantry": "酢",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "マヨネーズ",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 12,
+      "pantry": "マヨネーズ",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "白ごま",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 6,
+      "pantry": "白ごま",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "醤油",
+      "qty": 0.5,
+      "unit": "小さじ",
+      "grams": 3,
+      "pantry": "醤油",
+      "for": "れんこんと枝豆のごまマヨ和え",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "和え物",
+     "チョッパー",
+     "時短"
+    ],
+    "salt": {
+     "total_g": 0.8,
+     "adult_per_serving_g": 0.4,
+     "kid_g": 0.0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "れんこんはぶんぶんチョッパーで 5mm 以下に刻む。枝豆は薄皮をむいて半分に割る",
+     "note": "和える前に取り分ける。味付けはしない。冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "冷たいまま食べる。水けが出たら軽く混ぜる"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "電気ケトルで水 400ml を沸かす。れんこんの皮をむき 3mm の半月切り"
+     },
+     {
+      "minute": 3,
+      "lane": "gas-r",
+      "text": "フライパンにケトルの湯と酢を入れ、れんこんを中火で 3 分茹でる"
+     },
+     {
+      "minute": 6,
+      "lane": "gas-r",
+      "text": "冷凍枝豆を加えて 1 分。ザルにあげる"
+     },
+     {
+      "minute": 7,
+      "lane": "hands",
+      "text": "枝豆をさやから出す。子どもの分を取り分けてチョッパーで刻む"
+     },
+     {
+      "minute": 10,
+      "lane": "hands",
+      "text": "大人の分をごまマヨで和えて盛る"
+     },
+     {
+      "minute": 12,
+      "lane": "hands",
+      "text": "配膳"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 1,
+      "title": "れんこんを切る",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 3,
+      "start": 0,
+      "heat": null,
+      "text": "電気ケトルで水 400ml を沸かす。れんこん 1/2 節をピーラーで皮をむき、縦半分にして 3mm 厚の半月切りにする。",
+      "cue": "厚さがそろい、穴の形がきれいに出ている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "水",
+       "れんこん"
+      ]
+     },
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 2,
+      "title": "れんこんを茹でる",
+      "kind": "wait",
+      "tag": "boil",
+      "minutes": 3,
+      "start": 3,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "フライパン（fp26）にケトルの湯と酢 小さじ 1 を入れ、ガスコンロ右の中火でれんこんを 3 分茹でる。",
+      "cue": "れんこんが白く透き通り、竹串が少し抵抗を残して通る",
+      "caution": null,
+      "timer": 180,
+      "kid": null,
+      "ingredients": [
+       "酢"
+      ]
+     },
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 3,
+      "title": "枝豆を加える",
+      "kind": "heat",
+      "tag": "boil",
+      "minutes": 1,
+      "start": 6,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "冷凍枝豆 1/4 袋を加えて 1 分茹で、ザルにあげて水けを切る。",
+      "cue": "枝豆が鮮やかな緑になり、さやが温まっている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "冷凍枝豆"
+      ]
+     },
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 4,
+      "title": "子どもの分を刻む",
+      "kind": "prep",
+      "tag": "kid",
+      "minutes": 3,
+      "start": 7,
+      "heat": null,
+      "text": "枝豆をさやから出す。和える前に、れんこん数切れと枝豆少しを取り分け、れんこんはぶんぶんチョッパーで 5mm 以下に刻み、枝豆は薄皮をむいて半分に割る。",
+      "cue": "れんこんが米粒〜5mm くらいの細かさになっている",
+      "caution": "れんこんはかたさが残るので、子どもの分は必ず細かく刻む",
+      "timer": null,
+      "kid": "味付けなし。冷ましてから出す",
+      "ingredients": []
+     },
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 5,
+      "title": "和える",
+      "kind": "prep",
+      "tag": "season",
+      "minutes": 2,
+      "start": 10,
+      "heat": null,
+      "text": "ボウル（中）にマヨネーズ 大さじ 1、白ごま 小さじ 2、醤油 小さじ 1/2 を混ぜ、大人の分のれんこんと枝豆を和える。",
+      "cue": "全体に白くからみ、底に水けがたまっていない",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "マヨネーズ",
+       "白ごま",
+       "醤油"
+      ]
+     },
+     {
+      "dish": "れんこんと枝豆のごまマヨ和え",
+      "n": 6,
+      "title": "盛り付け",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 2,
+      "start": 12,
+      "heat": null,
+      "text": "小鉢に盛って配膳する。",
+      "cue": "白と緑がまんべんなく見える",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-m"
+     ],
+     "hand": [
+      "fp26"
+     ],
+     "note": "ぶんぶんチョッパー・ザル・小鉢は食洗機へ、包丁とまな板は手洗い"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261214-iwashi-tsumire-to-uzura-no-tamago-no-kab"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-14T16:42:31+09:00"
 }
