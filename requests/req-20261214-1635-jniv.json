@@ -1,0 +1,26 @@
+{
+ "id": "req-20261214-1635-jniv",
+ "ts": "2026-12-14T16:35:39+09:00",
+ "type": "recipe_detail",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "冷凍枝豆",
+  "れんこん",
+  "かぼちゃ",
+  "いわしつみれ"
+ ],
+ "exclude": [],
+ "note": "",
+ "mode": "auto",
+ "parent": "req-20261214-1632-r052",
+ "alternative": 0,
+ "status": "pending",
+ "error": null,
+ "result": null
+}
