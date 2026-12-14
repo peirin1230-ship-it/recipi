@@ -17,7 +17,767 @@
  "exclude": [],
  "note": "",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "いわしつみれとれんこん・かぼちゃのミルクグラタン（トースター）",
+    "minutes": 35,
+    "why": "使い切りの 3 つを 1 皿に。牛乳好きの家族と子どもに合う焼き目の新しい料理",
+    "kind": "new"
+   },
+   {
+    "title": "牛コマ肉とかぼちゃのミルク卵とじうどん",
+    "minutes": 20,
+    "why": "冷凍うどんと卵で鍋ひとつ。子どもが食べやすい甘めのやわらか麺",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-",
+  "recipe": {
+   "id": "r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-",
+   "title": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-14",
+   "request": "req-20261214-1636-lthd",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 27,
+    "active": 20,
+    "raw_estimate": 25,
+    "speed_factor": 1.06
+   },
+   "image_text": "かぼちゃの黄色とれんこんの白に、ケチャップ醤油の赤茶のたれが照りよくからむ。牛肉は片栗粉でつやっと柔らかく、かぼちゃの縁にこんがり焼き色。",
+   "dishes": [
+    {
+     "name": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "gas-r",
+    "fp26",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "牛コマ肉",
+     "qty": 200,
+     "unit": "g",
+     "grams": 200,
+     "pantry": "牛コマ肉",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "かぼちゃ",
+     "qty": 0.125,
+     "unit": "個",
+     "grams": 150,
+     "pantry": "かぼちゃ",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "れんこん",
+     "qty": 0.5,
+     "unit": "節",
+     "grams": 100,
+     "pantry": "れんこん",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "酒",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 5,
+     "pantry": "酒",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "片栗粉",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "片栗粉",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ケチャップ",
+     "qty": 1.5,
+     "unit": "大さじ",
+     "grams": 27,
+     "pantry": "ケチャップ",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 12,
+     "pantry": "醤油",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "砂糖",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "砂糖",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "酢",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 5,
+     "pantry": "酢",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 2,
+     "unit": "小さじ",
+     "grams": 8,
+     "pantry": "サラダ油",
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": null,
+     "for": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "炒め物",
+    "かぼちゃ",
+    "れんこん",
+    "牛肉",
+    "甘め",
+    "子ども取り分け"
+   ],
+   "salt": {
+    "total_g": 2.5,
+    "adult_per_serving_g": 1.2,
+    "kid_g": 0.1
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "かぼちゃは皮を外して 1cm 角、牛肉は 1cm 以下に刻む。れんこんは固いので子どもの分には入れない",
+    "note": "たれを入れる前に、蒸し焼きのかぼちゃと焼いた牛肉を取り分ける。味は付けずに、かぼちゃの甘さで食べさせる。冷ましてから手づかみで"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": false,
+    "reheat": "レンジ 600W で 1 人分 1 分 30 秒、途中で混ぜ、湯気が立つまで。水 小さじ 1 を足すと乾かない"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "かぼちゃを 5mm 厚に切る・れんこんを半月切りにして水にさらす"
+    },
+    {
+     "minute": 6,
+     "lane": "hands",
+     "text": "牛肉に酒と片栗粉をまぶす・たれを合わせる"
+    },
+    {
+     "minute": 9,
+     "lane": "gas-r",
+     "text": "かぼちゃ・れんこんを中火で焼く"
+    },
+    {
+     "minute": 12,
+     "lane": "gas-r",
+     "text": "水を入れて蓋、弱火で蒸し焼き（5 分）"
+    },
+    {
+     "minute": 12,
+     "lane": "hands",
+     "text": "副菜の汁物を進める（ミルクスープ）・まな板を洗う"
+    },
+    {
+     "minute": 17,
+     "lane": "gas-r",
+     "text": "牛肉を焼く → 子どもの分を取り分け"
+    },
+    {
+     "minute": 20,
+     "lane": "gas-r",
+     "text": "たれをからめる"
+    },
+    {
+     "minute": 22,
+     "lane": "hands",
+     "text": "盛り付け・配膳"
+    },
+    {
+     "minute": 25,
+     "lane": "hands",
+     "text": "完成"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 1,
+     "title": "野菜を切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 6,
+     "start": 0,
+     "heat": null,
+     "text": "かぼちゃ 1/8 個は種とわたを取り、5mm 厚・4cm 長さに切る。れんこん 1/2 節は皮をピーラーでむき、5mm 厚の半月切りにして水に 2 分さらし、ザルで水けを切る。",
+     "cue": "かぼちゃは同じ厚さにそろっている。れんこんの切り口が白く、水が少し濁ったら上げる",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "かぼちゃ",
+      "れんこん"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 2,
+     "title": "牛肉の下ごしらえとたれ",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 3,
+     "start": 6,
+     "heat": null,
+     "text": "牛コマ肉 200g は大きい物を一口大に切り、酒 小さじ 1 をもみ込んでから片栗粉 小さじ 1 を薄くまぶす（片栗粉のコーティングで縮まず柔らかい）。ボウル（中）にケチャップ 大さじ 1.5・醤油 小さじ 2・砂糖 小さじ 1・酢 小さじ 1 を混ぜておく。",
+     "cue": "肉の表面がうっすら白く、粉のかたまりが無い。たれは砂糖が溶けてなめらか",
+     "caution": "片栗粉は小さじ 1 まで。多いとたれがもったりする",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "牛コマ肉",
+      "酒",
+      "片栗粉",
+      "ケチャップ",
+      "醤油",
+      "砂糖",
+      "酢"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 3,
+     "title": "野菜を焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 3,
+     "start": 9,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）を中火で 1 分予熱し、サラダ油 小さじ 1 を入れ、かぼちゃとれんこんを重ならないように並べる。2 分触らずに焼く。",
+     "cue": "裏返すと縁にこんがり焼き色。じゅうっという音が続いている",
+     "caution": null,
+     "timer": 120,
+     "kid": null,
+     "ingredients": [
+      "サラダ油",
+      "かぼちゃ",
+      "れんこん"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 4,
+     "title": "蒸し焼き",
+     "kind": "wait",
+     "tag": "wait",
+     "minutes": 5,
+     "start": 12,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "上下を返して水 大さじ 2 を入れ、すぐ蓋をして弱火で 5 分蒸し焼きにする。待つ間に副菜のスープを進める。",
+     "cue": "かぼちゃに竹串がすっと通り、れんこんは透き通ってしゃきっと噛める固さ。水けがほぼ無い",
+     "caution": null,
+     "timer": 300,
+     "kid": null,
+     "ingredients": [
+      "水"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 5,
+     "title": "牛肉を焼いて取り分け",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 3,
+     "start": 17,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "蓋を取り、野菜を端に寄せて空いた所にサラダ油 小さじ 1 を入れ、牛肉を広げて中火で 2〜3 分、ほぐしながら焼く。焼けたら、かぼちゃ 2〜3 切れと牛肉 ひとつまみを子どもの皿に取り分ける。",
+     "cue": "肉に赤いところが無く、全体が茶色。肉汁が透明",
+     "caution": null,
+     "timer": null,
+     "kid": "たれを入れる前に、かぼちゃ（皮を外して 1cm 角）と牛肉（1cm 以下に刻む）を取り分ける。れんこんは入れない。冷ましてから",
+     "ingredients": [
+      "サラダ油",
+      "牛コマ肉"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 6,
+     "title": "たれをからめる",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 20,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "弱火"
+     },
+     "text": "火を弱火に落とし、合わせたたれを回し入れて、全体を大きく返しながら 1〜2 分からめる。",
+     "cue": "たれがふつふつして照りが出て、フライパンの底にたれがほとんど残らない",
+     "caution": "砂糖とケチャップは焦げやすい。弱火で、焦げた匂いがしたらすぐ火を止める",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "ケチャップ",
+      "醤油",
+      "砂糖",
+      "酢"
+     ]
+    },
+    {
+     "dish": "牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め",
+     "n": 7,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 22,
+     "heat": null,
+     "text": "大人 2 人分を皿に盛り、フライパンに残ったたれをかける。子どもの皿は冷めたのを確かめて出す。",
+     "cue": "かぼちゃが崩れず、たれが全体に薄くからんでいる",
+     "caution": null,
+     "timer": null,
+     "kid": "手で触って熱くないのを確かめてから出す",
+     "ingredients": []
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "fp26"
+    ],
+    "note": "たれの砂糖がこびり付く前に、フライパンは温かいうちに湯を張っておく"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261214-iwashi-tsumire-to-renkon-no-chopper-milk"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261214-iwashi-tsumire-to-renkon-no-chopper-milk"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261214-iwashi-tsumire-to-renkon-no-chopper-milk",
+    "title": "いわしつみれとれんこんのチョッパーミルクスープ",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-14",
+    "request": "req-20261214-1636-lthd",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 17,
+     "active": 10,
+     "raw_estimate": 16,
+     "speed_factor": 1.06
+    },
+    "image_text": "白いミルクスープに、ふっくらしたいわしつみれと米粒くらいのれんこんが浮かぶ。バターの香りでやさしい味。",
+    "dishes": [
+     {
+      "name": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "gas-l",
+     "pot20",
+     "kettle"
+    ],
+    "ingredients": [
+     {
+      "name": "いわしつみれ",
+      "qty": 6,
+      "unit": "個",
+      "grams": 120,
+      "pantry": "いわしつみれ",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "れんこん",
+      "qty": 0.5,
+      "unit": "節",
+      "grams": 100,
+      "pantry": "れんこん",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "バター",
+      "qty": 10,
+      "unit": "g",
+      "grams": 10,
+      "pantry": "バター",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "水",
+      "qty": 200,
+      "unit": "ml",
+      "grams": 200,
+      "pantry": null,
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "牛乳",
+      "qty": 300,
+      "unit": "ml",
+      "grams": 309,
+      "pantry": "牛乳",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "鶏がらスープの素",
+      "qty": 1,
+      "unit": "小さじ",
+      "grams": 2.5,
+      "pantry": "鶏がらスープの素",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "こしょう",
+      "qty": null,
+      "unit": "少々",
+      "grams": null,
+      "pantry": "こしょう",
+      "for": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "スープ",
+     "牛乳",
+     "チョッパー",
+     "鍋ひとつ",
+     "使い切り"
+    ],
+    "salt": {
+     "total_g": 1.4,
+     "adult_per_serving_g": 0.6,
+     "kid_g": 0.3
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "つみれは 1cm 角に切る。れんこんはチョッパーで米粒くらいなのでそのまま",
+     "note": "牛乳を入れて温まったら、鶏がらスープの素とこしょうを入れる前に取り分ける。つみれの塩気だけで十分。冷ましてから"
+    },
+    "keep": {
+     "fridge_days": 1,
+     "freezer": false,
+     "reheat": "鍋で弱火、沸騰させずに湯気が立つまで温める"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "電気ケトルで水を沸かす"
+     },
+     {
+      "minute": 1,
+      "lane": "hands",
+      "text": "れんこんをチョッパーで刻む・つみれを半分に切る"
+     },
+     {
+      "minute": 4,
+      "lane": "gas-l",
+      "text": "バターでれんこんを炒める"
+     },
+     {
+      "minute": 6,
+      "lane": "gas-l",
+      "text": "湯とつみれを入れ、蓋をして弱火で 5 分"
+     },
+     {
+      "minute": 11,
+      "lane": "gas-l",
+      "text": "牛乳を入れて温め、子どもの分を取り分け"
+     },
+     {
+      "minute": 13,
+      "lane": "gas-l",
+      "text": "鶏がらスープの素で味をととのえる"
+     },
+     {
+      "minute": 14,
+      "lane": "hands",
+      "text": "盛り付け"
+     },
+     {
+      "minute": 16,
+      "lane": "hands",
+      "text": "完成"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 1,
+      "title": "湯を沸かす",
+      "kind": "prep",
+      "tag": null,
+      "minutes": 1,
+      "start": 0,
+      "heat": null,
+      "text": "電気ケトルで水 200ml を沸かす。",
+      "cue": "ケトルのスイッチが切れたら沸いている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "水"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 2,
+      "title": "れんこんを刻む",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 3,
+      "start": 1,
+      "heat": null,
+      "text": "れんこん 1/2 節は皮をむいて 2cm 角に切り、ぶんぶんチョッパーで 15 回ほど引いて米粒くらいに刻む。いわしつみれ 6 個は半分に切る。",
+      "cue": "れんこんが米粒くらいにそろい、大きな塊が残っていない",
+      "caution": null,
+      "timer": null,
+      "kid": "子どもの分のつみれは、あとで 1cm 角に切る",
+      "ingredients": [
+       "れんこん",
+       "いわしつみれ"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 3,
+      "title": "れんこんを炒める",
+      "kind": "heat",
+      "tag": "stir-fry",
+      "minutes": 2,
+      "start": 4,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "中火"
+      },
+      "text": "鍋（pot20）にバター 10g を中火で溶かし、刻んだれんこんを 1〜2 分炒める。",
+      "cue": "れんこんが透き通り、バターの香ばしい匂いがする",
+      "caution": "バターが茶色くなる前にれんこんを入れる",
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "バター",
+       "れんこん"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 4,
+      "title": "つみれを煮る",
+      "kind": "wait",
+      "tag": "simmer",
+      "minutes": 5,
+      "start": 6,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "弱火"
+      },
+      "text": "沸いた湯 200ml といわしつみれを入れ、蓋をして弱火で 5 分煮る。",
+      "cue": "つみれがふっくら浮き、割ると中まで熱く色が均一（中心まで火が通っている）",
+      "caution": null,
+      "timer": 300,
+      "kid": null,
+      "ingredients": [
+       "水",
+       "いわしつみれ"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 5,
+      "title": "牛乳を入れて取り分け",
+      "kind": "heat",
+      "tag": "simmer",
+      "minutes": 2,
+      "start": 11,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "弱火"
+      },
+      "text": "牛乳 300ml を入れ、弱火で沸騰させずに温める。子どもの分（つみれ 1 個とスープ お玉 1 杯）を先に器に取り分ける。",
+      "cue": "鍋の縁に小さな泡が出て湯気が立つ。表面に膜が張る前",
+      "caution": "沸騰させると牛乳が分離する。ふつふつしたらすぐ弱める",
+      "timer": null,
+      "kid": "味付け前に取り分け、つみれは 1cm 角に切って冷ます",
+      "ingredients": [
+       "牛乳"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 6,
+      "title": "味をととのえる",
+      "kind": "heat",
+      "tag": "season",
+      "minutes": 1,
+      "start": 13,
+      "heat": {
+       "equipment": "gas-l",
+       "level": "弱火"
+      },
+      "text": "鶏がらスープの素 小さじ 1 を溶かし入れ、こしょう少々で味をととのえて火を止める。",
+      "cue": "味見して、ほんのり塩気とつみれのうまみがある",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "鶏がらスープの素",
+       "こしょう"
+      ]
+     },
+     {
+      "dish": "いわしつみれとれんこんのチョッパーミルクスープ",
+      "n": 7,
+      "title": "盛り付け",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 2,
+      "start": 14,
+      "heat": null,
+      "text": "大人 2 人分を器に盛る。子どもの分はぬるくなったのを確かめて出す。",
+      "cue": "つみれとれんこんが均等に入っている",
+      "caution": null,
+      "timer": null,
+      "kid": "冷ましてから。スプーンで",
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [],
+     "hand": [
+      "pot20"
+     ],
+     "note": "チョッパーの刃はれんこんのでんぷんが乾く前にすぐ水で流す。牛乳の鍋は湯を張っておく"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-14T16:38:50+09:00"
 }
