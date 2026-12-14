@@ -1,0 +1,24 @@
+{
+ "id": "req-20261214-1632-r052",
+ "ts": "2026-12-14T16:32:36+09:00",
+ "type": "dinner",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "冷凍枝豆",
+  "れんこん",
+  "かぼちゃ",
+  "いわしつみれ"
+ ],
+ "exclude": [],
+ "note": "",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
