@@ -4,7 +4,7 @@ id: r-20261214-iwashi-tsumire-to-uzura-no-tamago-no-kab
 title: いわしつみれとうずらの卵のかぼちゃ味噌スープ
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-14'
 request: req-20261214-1640-m97k
 generated_by: {model: claude-code, prompt_version: 11}
@@ -230,4 +230,4 @@ together: [r-20261214-renkon-to-edamame-no-goma-mayo-ae]
 - 包丁・まな板はかぼちゃを煮ている 8 分の間に洗う。器とお玉は食洗機へ
 
 ## 作ったときのメモ
-
+- 2026-12-14 ・ 26 分（見込み 28）・ R 97 ・ F 4 ・ そのまま ・ 📷 20261214-1.jpg
