@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:28:37+09:00",
+ "updated": "2026-12-14T17:51:16+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -34,20 +34,6 @@
    "name": "卵",
    "loc": "fridge",
    "added": "2026-11-22",
-   "src": "manual"
-  },
-  {
-   "id": "p5h71h",
-   "name": "納豆",
-   "loc": "fridge",
-   "added": "2026-12-04",
-   "src": "manual"
-  },
-  {
-   "id": "psxg6m",
-   "name": "冷凍枝豆",
-   "loc": "freezer",
-   "added": "2026-12-14",
    "src": "manual"
   },
   {
