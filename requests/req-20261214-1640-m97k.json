@@ -1,0 +1,24 @@
+{
+ "id": "req-20261214-1640-m97k",
+ "ts": "2026-12-14T16:40:12+09:00",
+ "type": "dinner",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [
+  "スープ"
+ ],
+ "use_up": [
+  "調理済うずらの卵",
+  "いわしつみれ"
+ ],
+ "exclude": [],
+ "note": "",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
