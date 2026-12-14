@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:07:55+09:00",
+ "updated": "2026-12-14T16:32:24+09:00",
  "items": [
   {
    "id": "p1qnvb",
@@ -69,6 +69,13 @@
    "name": "かぼちゃ",
    "loc": "fridge",
    "added": "2026-12-11",
+   "src": "manual"
+  },
+  {
+   "id": "psxg6m",
+   "name": "冷凍枝豆",
+   "loc": "freezer",
+   "added": "2026-12-14",
    "src": "manual"
   }
  ],
