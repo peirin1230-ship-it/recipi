@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-14T16:43:35+09:00"
 id: r-20261214-iwashi-tsumire-to-uzura-no-tamago-no-kab
 title: いわしつみれとうずらの卵のかぼちゃ味噌スープ
 version: 1
