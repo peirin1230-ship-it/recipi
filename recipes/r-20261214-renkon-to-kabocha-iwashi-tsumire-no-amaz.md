@@ -1,4 +1,5 @@
 ---
+listed: false
 id: r-20261214-renkon-to-kabocha-iwashi-tsumire-no-amaz
 title: れんこんとかぼちゃ、いわしつみれの甘酢焼き
 version: 1
