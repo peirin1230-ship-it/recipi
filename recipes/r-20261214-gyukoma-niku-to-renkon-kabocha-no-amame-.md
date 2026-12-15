@@ -1,5 +1,5 @@
 ---
-listed: "2026-12-14T16:39:32+09:00"
+listed: '2026-12-14T16:39:32+09:00'
 id: r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-
 title: 牛コマ肉とれんこん・かぼちゃの甘めBBQ風炒め
 version: 1
@@ -145,8 +145,8 @@ cleanup:
   dishwasher: [bowl-m]
   hand: [fp26]
   note: たれの砂糖がこびり付く前に、フライパンは温かいうちに湯を張っておく
-photo: null
-stats: {cooked: 0, r_avg: null, f_avg: null, last: null}
+photo: photos/r-20261214-gyukoma-niku-to-renkon-kabocha-no-amame-/20261214-1.jpg
+stats: {cooked: 1, r_avg: 97, f_avg: 3.7, last: '2026-12-14'}
 detail: full
 together: [r-20261214-iwashi-tsumire-to-renkon-no-chopper-milk]
 ---
@@ -231,4 +231,5 @@ together: [r-20261214-iwashi-tsumire-to-renkon-no-chopper-milk]
 - たれの砂糖がこびり付く前に、フライパンは温かいうちに湯を張っておく
 
 ## 作ったときのメモ
+
 - 2026-12-14 ・ 25 分（見込み 27）・ R 97 ・ F 3.7 ・ そのまま ・ 分量 ×1.5 ・ 📷 20261214-1.jpg
