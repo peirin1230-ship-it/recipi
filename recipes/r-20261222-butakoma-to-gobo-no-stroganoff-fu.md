@@ -1,5 +1,5 @@
 ---
-listed: "2026-12-22T23:52:42+09:00"
+listed: '2026-12-22T23:52:42+09:00'
 id: r-20261222-butakoma-to-gobo-no-stroganoff-fu
 title: 豚こまとごぼうのストロガノフ風 ミルクトマトソース
 version: 1
@@ -224,8 +224,8 @@ cleanup:
   dishwasher: [bowl-m]
   hand: [pot20, fp26]
   note: フライパンは鍋で煮ている間に洗い、副菜に使う。生肉を切ったまな板と包丁は、副菜を切る前に洗剤で洗う
-photo: null
-stats: {cooked: 0, r_avg: null, f_avg: null, last: null}
+photo: photos/r-20261222-butakoma-to-gobo-no-stroganoff-fu/20261223-1.jpg
+stats: {cooked: 1, r_avg: 97, f_avg: 4.0, last: '2026-12-23'}
 detail: full
 together: [r-20261222-ninjin-to-mini-tomato-no-omelette]
 ---
@@ -339,4 +339,5 @@ together: [r-20261222-ninjin-to-mini-tomato-no-omelette]
 - フライパンは鍋で煮ている間に洗い、副菜に使う。生肉を切ったまな板と包丁は、副菜を切る前に洗剤で洗う
 
 ## 作ったときのメモ
+
 - 2026-12-23 ・ 58 分（見込み 54）・ R 97 ・ F 4 ・ そのまま ・ 分量 ×3 ・ 📷 20261223-1.jpg
