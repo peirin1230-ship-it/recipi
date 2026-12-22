@@ -15,7 +15,916 @@
  "exclude": [],
  "note": "",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "豚こまのチョッパー肉団子 ミニトマトの甘酢焼き",
+    "minutes": 35,
+    "why": "豚こまを刻んで丸めて焼く。柔らかく手づかみしやすい",
+    "kind": "new"
+   },
+   {
+    "title": "豚こまとにんじんの味噌ミルクうどん",
+    "minutes": 25,
+    "why": "冷凍うどんと牛乳で鍋ひとつ。早くて温まる汁物の一杯",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261222-butakoma-to-gobo-no-stroganoff-fu",
+  "recipe": {
+   "id": "r-20261222-butakoma-to-gobo-no-stroganoff-fu",
+   "title": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-22",
+   "request": "req-20261222-2344-74aj",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 54,
+    "active": 31,
+    "raw_estimate": 51,
+    "speed_factor": 0.96
+   },
+   "image_text": "淡いサーモン色のとろりとしたソースが、豚こまと細切りごぼうにからんで白いご飯にかかる。にんじんの橙色がのぞき、つやのある仕上がり。",
+   "dishes": [
+    {
+     "name": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "rice-cooker",
+    "kettle",
+    "pot20",
+    "fp26",
+    "gas-l",
+    "gas-r",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "豚こま切れ肉",
+     "qty": 250,
+     "unit": "g",
+     "grams": 250,
+     "pantry": "豚こま切れ肉",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": true
+    },
+    {
+     "name": "ごぼう",
+     "qty": 1,
+     "unit": "本",
+     "grams": 150,
+     "pantry": "ごぼう",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "にんじん",
+     "qty": 0.5,
+     "unit": "本",
+     "grams": 75,
+     "pantry": "にんじん",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "米",
+     "qty": 1.5,
+     "unit": "合",
+     "grams": 225,
+     "pantry": "米",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 200,
+     "unit": "ml",
+     "grams": 200,
+     "pantry": null,
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "牛乳",
+     "qty": 150,
+     "unit": "ml",
+     "grams": 155,
+     "pantry": "牛乳",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ヨーグルト",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": "ヨーグルト",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": "牛乳 大さじ 2（酸味は弱くなる）",
+     "use_up": false
+    },
+    {
+     "name": "酒",
+     "qty": 1,
+     "unit": "大さじ",
+     "grams": 15,
+     "pantry": "酒",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "小麦粉",
+     "qty": 1.5,
+     "unit": "大さじ",
+     "grams": 13,
+     "pantry": "小麦粉",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "サラダ油",
+     "qty": 1,
+     "unit": "小さじ",
+     "grams": 4,
+     "pantry": "サラダ油",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "バター",
+     "qty": 10,
+     "unit": "g",
+     "grams": 10,
+     "pantry": "バター",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "ケチャップ",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 36,
+     "pantry": "ケチャップ",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "コンソメ",
+     "qty": 0.5,
+     "unit": "個",
+     "grams": 2.5,
+     "pantry": "コンソメ",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "醤油",
+     "qty": 0.5,
+     "unit": "小さじ",
+     "grams": 3,
+     "pantry": "醤油",
+     "for": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "煮込み",
+    "牛乳",
+    "洋風",
+    "スライサー",
+    "炊飯器"
+   ],
+   "salt": {
+    "total_g": 3.1,
+    "adult_per_serving_g": 1.5,
+    "kid_g": 0.2
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "豚肉は 1cm 以下、ごぼうは 5mm 以下に刻み、にんじんは歯ぐきでつぶせる柔らかさの 1cm 角",
+    "note": "コンソメと醤油を入れる前に取り分ける。牛乳とケチャップの甘めの味。ご飯に混ぜ、冷ましてから出す"
+   },
+   "keep": {
+    "fridge_days": 2,
+    "freezer": true,
+    "reheat": "鍋の弱火で混ぜながら湯気が立つまで。固ければ牛乳 大さじ 1 を足し、煮立てない"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "米を洗い、炊飯器の早炊きを 3 分に始める（炊き上がりは 48 分ごろ）"
+    },
+    {
+     "minute": 3,
+     "lane": "hands",
+     "text": "電気ケトルで水 200ml を沸かし、ごぼうをスライサーで細切り、にんじんをいちょう切り"
+    },
+    {
+     "minute": 10,
+     "lane": "gas-l",
+     "text": "鍋でバターを溶かし、ごぼうとにんじんを中火で炒める"
+    },
+    {
+     "minute": 13,
+     "lane": "gas-l",
+     "text": "湯を入れて蓋をし、弱火で 12 分煮る"
+    },
+    {
+     "minute": 14,
+     "lane": "hands",
+     "text": "豚肉を切り、酒と小麦粉をまぶす"
+    },
+    {
+     "minute": 18,
+     "lane": "gas-r",
+     "text": "フライパンで豚肉を中火で焼く"
+    },
+    {
+     "minute": 23,
+     "lane": "hands",
+     "text": "フライパンを洗う（副菜で使う）"
+    },
+    {
+     "minute": 25,
+     "lane": "gas-l",
+     "text": "豚肉、牛乳、ケチャップを入れて弱火で 5 分煮る"
+    },
+    {
+     "minute": 26,
+     "lane": "hands",
+     "text": "副菜の野菜を切り、卵を溶く"
+    },
+    {
+     "minute": 30,
+     "lane": "hands",
+     "text": "子どもの分を取り分けて刻む"
+    },
+    {
+     "minute": 33,
+     "lane": "gas-l",
+     "text": "コンソメ、残りのケチャップ、醤油を入れて弱火で 2 分。火を止めて蓋"
+    },
+    {
+     "minute": 35,
+     "lane": "gas-r",
+     "text": "副菜のオムレツを焼く"
+    },
+    {
+     "minute": 48,
+     "lane": "gas-l",
+     "text": "弱火で 1 分温め、火を止めてヨーグルトを混ぜる"
+    },
+    {
+     "minute": 49,
+     "lane": "hands",
+     "text": "ご飯にかけて盛り付け"
+    },
+    {
+     "minute": 51,
+     "lane": "hands",
+     "text": "配膳"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 1,
+     "title": "米を洗う",
+     "kind": "prep",
+     "tag": "rice",
+     "minutes": 3,
+     "start": 0,
+     "heat": null,
+     "text": "米 1.5 合を洗い、炊飯器の内釜の 1.5 合の目盛りまで水を入れる。",
+     "cue": "水が目盛りにそろい、米が平らになっている",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "米"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 2,
+     "title": "早炊きで炊く",
+     "kind": "wait",
+     "tag": "rice",
+     "minutes": 45,
+     "start": 3,
+     "heat": {
+      "equipment": "rice-cooker",
+      "level": "早炊き"
+     },
+     "text": "炊飯器の早炊き（45 分）を始める。炊いている間に主菜と副菜を作る。",
+     "cue": "炊き上がりの合図が鳴り、米粒がふっくらしている",
+     "caution": null,
+     "timer": 2700,
+     "kid": null,
+     "ingredients": [
+      "米"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 3,
+     "title": "ごぼうとにんじんを切る",
+     "kind": "prep",
+     "tag": "cut",
+     "minutes": 7,
+     "start": 3,
+     "heat": null,
+     "text": "電気ケトルで水 200ml を沸かし始める。ごぼう 1 本はよく洗い、スライサー（1.2mm）で 4〜5cm 長さの細切りにして水にさっとくぐらせ、ザルにあげる。にんじん 1/2 本は皮をむき、包丁で 3mm 厚のいちょう切りにする。",
+     "cue": "ごぼうが細くそろい、にんじんの厚さがそろっている",
+     "caution": "スライサーは最後の 2cm を残し、残りは包丁で切る",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "ごぼう",
+      "にんじん"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 4,
+     "title": "野菜をバターで炒める",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 3,
+     "start": 10,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "鍋（pot20）をガスコンロ左の中火にかけ、バター 10g を溶かし、ごぼうとにんじんを炒める。",
+     "cue": "ごぼうの香りが立ち、全体につやが出てしんなりしている",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "バター",
+      "ごぼう",
+      "にんじん"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 5,
+     "title": "野菜を煮る",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 12,
+     "start": 13,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "沸かした湯 200ml を注ぎ、蓋をしてガスコンロ左の弱火で 12 分煮る。",
+     "cue": "ごぼうを噛むと柔らかく、にんじんがスプーンの背でつぶれる",
+     "caution": "にんじんが固ければ蓋をして 3 分足す。水けが無ければ湯を少し足す",
+     "timer": 720,
+     "kid": null,
+     "ingredients": [
+      "水"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 6,
+     "title": "豚肉に粉をまぶす",
+     "kind": "prep",
+     "tag": "marinate",
+     "minutes": 4,
+     "start": 14,
+     "heat": null,
+     "text": "豚こま切れ肉 250g を 2〜3cm 幅に切ってボウル（中）に入れ、酒 大さじ 1 を揉み込み、小麦粉 大さじ 1.5 を全体に薄くまぶす。この粉が肉を柔らかく保ち、ソースのとろみにもなる。",
+     "cue": "白い粉のかたまりが無く、肉の表面がしっとりしている",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "豚こま切れ肉",
+      "酒",
+      "小麦粉"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 7,
+     "title": "豚肉を焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 5,
+     "start": 18,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火"
+     },
+     "text": "フライパン（fp26）にサラダ油 小さじ 1 を入れてガスコンロ右の中火で熱し、豚肉を広げて 2 分触らずに焼き、ほぐしながら 2〜3 分炒める。",
+     "cue": "赤い所が無くなり、所々に薄い焼き色が付いている",
+     "caution": "入れてすぐ動かすと粉がはがれてくっつく。最初の 2 分は触らない",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "サラダ油",
+      "豚こま切れ肉"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 8,
+     "title": "牛乳を入れて煮る",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 5,
+     "start": 25,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "鍋に豚肉を移し、牛乳 150ml とケチャップ 大さじ 1（残りは仕上げに）を入れて混ぜ、ガスコンロ左の弱火で蓋をせずに 5 分煮る。途中で 2 回、底から混ぜる。",
+     "cue": "ふつふつと小さな泡が出てとろみが付き、豚肉を切ると中まで白い",
+     "caution": "強く煮立てると牛乳が分離する。大きな泡が出たら火をさらに弱める",
+     "timer": 300,
+     "kid": null,
+     "ingredients": [
+      "豚こま切れ肉",
+      "牛乳",
+      "ケチャップ"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 9,
+     "title": "子どもの分を取り分ける",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 3,
+     "start": 30,
+     "heat": null,
+     "text": "鍋の火を止める。大さじ 4 ほどを子どもの器に取り、豚肉は 1cm 以下、ごぼうは 5mm 以下に包丁で刻む。",
+     "cue": "ごぼうの長い繊維が残らず、にんじんが指でつぶれる",
+     "caution": null,
+     "timer": null,
+     "kid": "コンソメと醤油を入れる前の甘めの味。ご飯に混ぜて、冷ましてから出す",
+     "ingredients": []
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 10,
+     "title": "大人の味を付ける",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 2,
+     "start": 33,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "鍋にコンソメ 1/2 個を崩して入れ、残りのケチャップ 大さじ 1 と醤油 小さじ 1/2 を加え、ガスコンロ左の弱火で混ぜながら 2 分煮る。火を止めて蓋をする。",
+     "cue": "コンソメの粒が溶け、木べらやお玉の跡がゆっくり消えるとろみ",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "コンソメ",
+      "ケチャップ",
+      "醤油"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 11,
+     "title": "ヨーグルトで仕上げる",
+     "kind": "heat",
+     "tag": "season",
+     "minutes": 1,
+     "start": 48,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "ガスコンロ左の弱火で混ぜながら 1 分温め、火を止めてからヨーグルト 大さじ 2 を混ぜる。固ければ湯を少し足す。",
+     "cue": "湯気が立ち、ソースが淡いサーモン色でなめらか",
+     "caution": "ヨーグルトは必ず火を止めてから入れる。煮ると分離する",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "ヨーグルト"
+     ]
+    },
+    {
+     "dish": "豚こまとごぼうのストロガノフ風 ミルクトマトソース",
+     "n": 12,
+     "title": "盛り付け",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 2,
+     "start": 49,
+     "heat": null,
+     "text": "炊き上がったご飯をほぐして皿に盛り、ソースをかける。子どもの分は取り分けた物をご飯に混ぜる。配膳する。",
+     "cue": "ご飯の半分にソースがかかり、つやがある",
+     "caution": null,
+     "timer": null,
+     "kid": "子どもの分は触って熱くないか確かめる",
+     "ingredients": [
+      "米"
+     ]
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "pot20",
+     "fp26"
+    ],
+    "note": "フライパンは鍋で煮ている間に洗い、副菜に使う。生肉を切ったまな板と包丁は、副菜を切る前に洗剤で洗う"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261222-ninjin-to-mini-tomato-no-omelette"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261222-ninjin-to-mini-tomato-no-omelette"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261222-ninjin-to-mini-tomato-no-omelette",
+    "title": "にんじんとミニトマトの半月オムレツ",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-22",
+    "request": "req-20261222-2344-74aj",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 19,
+     "active": 12,
+     "raw_estimate": 17,
+     "speed_factor": 0.96
+    },
+    "image_text": "黄色い半月形のオムレツの断面から、にんじんの橙色とミニトマトの赤がのぞく。表面には薄いきつね色の焼き目が付く。",
+    "dishes": [
+     {
+      "name": "にんじんとミニトマトの半月オムレツ",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "fp26",
+     "gas-r",
+     "bowl-l"
+    ],
+    "ingredients": [
+     {
+      "name": "卵",
+      "qty": 3,
+      "unit": "個",
+      "grams": 150,
+      "pantry": "卵",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "にんじん",
+      "qty": 0.5,
+      "unit": "本",
+      "grams": 75,
+      "pantry": "にんじん",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "ミニトマト",
+      "qty": 6,
+      "unit": "個",
+      "grams": 60,
+      "pantry": "ミニトマト",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "牛乳",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 15,
+      "pantry": "牛乳",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "オリーブオイル",
+      "qty": 2,
+      "unit": "小さじ",
+      "grams": 8,
+      "pantry": "オリーブオイル",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": "サラダ油",
+      "use_up": false
+     },
+     {
+      "name": "塩",
+      "qty": 0.125,
+      "unit": "小さじ",
+      "grams": 0.75,
+      "pantry": "塩",
+      "for": "にんじんとミニトマトの半月オムレツ",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "副菜",
+     "卵",
+     "スライサー",
+     "時短",
+     "手づかみ"
+    ],
+    "salt": {
+     "total_g": 0.8,
+     "adult_per_serving_g": 0.4,
+     "kid_g": 0.0
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "1cm 角か、手で持てる 1cm 幅の棒状。ミニトマトは 4 等分",
+     "note": "塩をふる前に取り分ける。卵は中まで完全に固め、冷ましてから出す"
+    },
+    "keep": {
+     "fridge_days": 2,
+     "freezer": false,
+     "reheat": "レンジ 600W で 1 切れ 30〜40 秒、中まで湯気が立つまで"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "にんじんをスライサーで細切り、ミニトマトを 4 等分、卵を溶く"
+     },
+     {
+      "minute": 4,
+      "lane": "gas-r",
+      "text": "フライパンでにんじんを中火で炒める"
+     },
+     {
+      "minute": 8,
+      "lane": "gas-r",
+      "text": "ミニトマトと卵液を入れて大きく混ぜる"
+     },
+     {
+      "minute": 9,
+      "lane": "gas-r",
+      "text": "蓋をして弱火で 4 分"
+     },
+     {
+      "minute": 10,
+      "lane": "hands",
+      "text": "皿を出し、使ったボウルを片付ける"
+     },
+     {
+      "minute": 13,
+      "lane": "gas-r",
+      "text": "半分に折って 1 分焼く"
+     },
+     {
+      "minute": 14,
+      "lane": "hands",
+      "text": "切って子どもの分を取り、大人の分に塩をふる"
+     },
+     {
+      "minute": 16,
+      "lane": "hands",
+      "text": "配膳"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 1,
+      "title": "野菜を切り卵を溶く",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 4,
+      "start": 0,
+      "heat": null,
+      "text": "にんじん 1/2 本は皮をむき、スライサー（1.2mm）で細切りにして長さを 2cm に切る。ミニトマト 6 個はヘタを取って 4 等分にする。ボウル（大）に卵 3 個を割り、牛乳 大さじ 1 を加えて溶く。主菜の煮ている間に済ませておくとよい。",
+      "cue": "卵の白身のかたまりが無く、黄色が均一",
+      "caution": "ミニトマトは丸のまま残さない",
+      "timer": null,
+      "kid": "ミニトマトは必ず 4 等分にする",
+      "ingredients": [
+       "にんじん",
+       "ミニトマト",
+       "卵",
+       "牛乳"
+      ]
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 2,
+      "title": "にんじんを炒める",
+      "kind": "heat",
+      "tag": "stir-fry",
+      "minutes": 4,
+      "start": 4,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "フライパン（fp26）にオリーブオイル 小さじ 2 を入れてガスコンロ右の中火で熱し、にんじんを 4 分炒める。",
+      "cue": "にんじんがしんなりして、箸でつまむと折れ曲がる柔らかさ",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "オリーブオイル",
+       "にんじん"
+      ]
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 3,
+      "title": "卵を入れる",
+      "kind": "heat",
+      "tag": "stir-fry",
+      "minutes": 1,
+      "start": 8,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "中火"
+      },
+      "text": "ミニトマトを広げて卵液を一気に流し、ガスコンロ右の中火のまま菜箸で大きく 5〜6 回混ぜて平らにする。",
+      "cue": "縁が固まり、全体が半分ほど固まっている",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": [
+       "ミニトマト",
+       "卵"
+      ]
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 4,
+      "title": "蓋をして火を通す",
+      "kind": "wait",
+      "tag": "wait",
+      "minutes": 4,
+      "start": 9,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "弱火"
+      },
+      "text": "蓋をして、ガスコンロ右の弱火で 4 分焼く。",
+      "cue": "表面に液体の卵が無く、中央を押すと弾力がある",
+      "caution": "表面が濡れていたら折る前に 1 分足す",
+      "timer": 240,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 5,
+      "title": "半分に折って焼く",
+      "kind": "heat",
+      "tag": "sear",
+      "minutes": 1,
+      "start": 13,
+      "heat": {
+       "equipment": "gas-r",
+       "level": "弱火"
+      },
+      "text": "フライ返しで縁から底をはがし、半分に折って軽く押さえ、ガスコンロ右の弱火で 1 分焼く。丸ごと返さないので崩れにくい。",
+      "cue": "切った断面から液体の卵が出てこない",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 6,
+      "title": "取り分けて塩をふる",
+      "kind": "prep",
+      "tag": "kid",
+      "minutes": 2,
+      "start": 14,
+      "heat": null,
+      "text": "まな板に移して切り分ける。子どもの分を先に取り、残りの大人の分に塩 小さじ 1/8 を全体にふる。",
+      "cue": "中まで黄色く固まり、湯気が立っている",
+      "caution": null,
+      "timer": null,
+      "kid": "塩なし。1cm 幅の棒状に切って手づかみに。冷ましてから出す",
+      "ingredients": [
+       "塩"
+      ]
+     },
+     {
+      "dish": "にんじんとミニトマトの半月オムレツ",
+      "n": 7,
+      "title": "盛り付け",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 1,
+      "start": 16,
+      "heat": null,
+      "text": "皿に断面を見せて盛り、配膳する。",
+      "cue": "にんじんとトマトの色が断面に見える",
+      "caution": null,
+      "timer": null,
+      "kid": null,
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-l"
+     ],
+     "hand": [
+      "fp26"
+     ],
+     "note": "スライサーは使った直後に水で流すと落ちやすい"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261222-butakoma-to-gobo-no-stroganoff-fu"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-22T23:46:43+09:00"
 }
