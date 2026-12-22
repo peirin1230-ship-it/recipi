@@ -1,4 +1,5 @@
 ---
+listed: "2026-12-22T23:52:42+09:00"
 id: r-20261222-butakoma-to-gobo-no-stroganoff-fu
 title: 豚こまとごぼうのストロガノフ風 ミルクトマトソース
 version: 1
