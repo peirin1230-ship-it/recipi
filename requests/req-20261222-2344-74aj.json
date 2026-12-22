@@ -1,0 +1,21 @@
+{
+ "id": "req-20261222-2344-74aj",
+ "ts": "2026-12-22T23:44:15+09:00",
+ "type": "dinner",
+ "time_budget": 60,
+ "servings": {
+  "adults": 2,
+  "kids": 1
+ },
+ "dishes": "main+side",
+ "mood": [],
+ "use_up": [
+  "豚こま切れ肉"
+ ],
+ "exclude": [],
+ "note": "",
+ "mode": "auto",
+ "status": "pending",
+ "error": null,
+ "result": null
+}
