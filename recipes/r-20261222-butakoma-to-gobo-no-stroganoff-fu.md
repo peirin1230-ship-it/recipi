@@ -4,7 +4,7 @@ id: r-20261222-butakoma-to-gobo-no-stroganoff-fu
 title: 豚こまとごぼうのストロガノフ風 ミルクトマトソース
 version: 1
 supersedes: null
-status: draft
+status: tried
 created: '2026-12-22'
 request: req-20261222-2344-74aj
 generated_by: {model: claude-code, prompt_version: 11}
@@ -339,4 +339,4 @@ together: [r-20261222-ninjin-to-mini-tomato-no-omelette]
 - フライパンは鍋で煮ている間に洗い、副菜に使う。生肉を切ったまな板と包丁は、副菜を切る前に洗剤で洗う
 
 ## 作ったときのメモ
-
+- 2026-12-23 ・ 58 分（見込み 54）・ R 97 ・ F 4 ・ そのまま ・ 分量 ×3 ・ 📷 20261223-1.jpg
