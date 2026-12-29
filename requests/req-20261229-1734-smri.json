@@ -15,7 +15,700 @@
  "exclude": [],
  "note": "ハニーマリネ",
  "mode": "auto",
- "status": "pending",
+ "status": "done",
  "error": null,
- "result": null
+ "result": {
+  "feasible": true,
+  "infeasible_reason": null,
+  "nearest_options": [],
+  "alternatives": [
+   {
+    "title": "冷凍うどんの卵ミルクカルボナーラ風",
+    "minutes": 20,
+    "why": "冷凍うどんと牛乳・卵で20分。みんなが好きなミルク味で、卵は弱火で火を通す",
+    "kind": "new"
+   },
+   {
+    "title": "ヨーグルト生地のフライパン平焼きピザ風 ミニトマトとなすのせ",
+    "minutes": 40,
+    "why": "小麦粉とヨーグルトで発酵なし。ミニトマトを使い切れて、手づかみで食べられる",
+    "kind": "new"
+   }
+  ],
+  "recipe_id": "r-20261229-nabe-daki-ketchup-rice-no-omurice",
+  "recipe": {
+   "id": "r-20261229-nabe-daki-ketchup-rice-no-omurice",
+   "title": "鍋炊きケチャップライスのオムライス",
+   "version": 1,
+   "supersedes": null,
+   "status": "draft",
+   "created": "2026-12-29",
+   "request": "req-20261229-1734-smri",
+   "generated_by": {
+    "model": "claude-code",
+    "prompt_version": 11
+   },
+   "type": "dinner",
+   "servings": {
+    "adults": 2,
+    "kids": 1
+   },
+   "time": {
+    "budget": 60,
+    "planned": 48,
+    "active": 26,
+    "raw_estimate": 45,
+    "speed_factor": 0.96
+   },
+   "image_text": "つやのある黄色い薄焼き卵が、ほんのり赤いケチャップライスをふんわり包んでいる。上に赤いケチャップがひとすじかかり、バターの香りが立つ。",
+   "dishes": [
+    {
+     "name": "鍋炊きケチャップライスのオムライス",
+     "role": "main"
+    }
+   ],
+   "equipment": [
+    "gas-r",
+    "gas-l",
+    "kettle",
+    "pot20",
+    "fp26",
+    "bowl-m"
+   ],
+   "ingredients": [
+    {
+     "name": "米",
+     "qty": 1.5,
+     "unit": "合",
+     "grams": 225,
+     "pantry": "米",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "水",
+     "qty": 340,
+     "unit": "ml",
+     "grams": 340,
+     "pantry": null,
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "卵",
+     "qty": 4,
+     "unit": "個",
+     "grams": 200,
+     "pantry": "卵",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "牛乳",
+     "qty": 2,
+     "unit": "大さじ",
+     "grams": 30,
+     "pantry": "牛乳",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": null,
+     "use_up": false
+    },
+    {
+     "name": "バター",
+     "qty": 20,
+     "unit": "g",
+     "grams": 20,
+     "pantry": "バター",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": "サラダ油 大さじ1と1/2",
+     "use_up": false
+    },
+    {
+     "name": "コンソメ",
+     "qty": 0.5,
+     "unit": "個",
+     "grams": 2.5,
+     "pantry": "コンソメ",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": "鶏がらスープの素 小さじ1",
+     "use_up": false
+    },
+    {
+     "name": "ケチャップ",
+     "qty": 4,
+     "unit": "大さじ",
+     "grams": 60,
+     "pantry": "ケチャップ",
+     "for": "鍋炊きケチャップライスのオムライス",
+     "substitute": null,
+     "use_up": false
+    }
+   ],
+   "tags": [
+    "卵",
+    "牛乳",
+    "米",
+    "鍋ひとつ",
+    "洋食",
+    "子ども取り分け"
+   ],
+   "salt": {
+    "total_g": 3.6,
+    "adult_per_serving_g": 1.5,
+    "kid_g": 0.5
+   },
+   "kid": {
+    "rule": "separate",
+    "cut": "卵は1cm幅の短い帯に切り、ご飯はひと口大の小さなおにぎりに",
+    "note": "ご飯は仕上げのケチャップをかける前に取り分ける。卵は両面を焼いて中まで固める。人肌に冷ましてから出す。"
+   },
+   "keep": {
+    "fridge_days": 1,
+    "freezer": true,
+    "reheat": "冷凍はケチャップライスだけ（1か月）。600Wで1人分2分、途中で混ぜて湯気が立つまで温める。卵は当日焼く"
+   },
+   "timeline": [
+    {
+     "minute": 0,
+     "lane": "hands",
+     "text": "電気ケトルで湯を沸かす。米を研いでザルに上げる"
+    },
+    {
+     "minute": 5,
+     "lane": "gas-l",
+     "text": "鍋にバターを溶かし、米を炒める"
+    },
+    {
+     "minute": 7,
+     "lane": "gas-l",
+     "text": "湯とコンソメを入れて沸かす"
+    },
+    {
+     "minute": 9,
+     "lane": "gas-l",
+     "text": "蓋をして弱火で12分炊く"
+    },
+    {
+     "minute": 10,
+     "lane": "hands",
+     "text": "待つ間に副菜のマリネを作る"
+    },
+    {
+     "minute": 21,
+     "lane": "gas-l",
+     "text": "火を止め、ケチャップをのせて蓋をし、10分蒸らす"
+    },
+    {
+     "minute": 23,
+     "lane": "hands",
+     "text": "卵を溶いて牛乳を混ぜる。使った道具を洗う"
+    },
+    {
+     "minute": 31,
+     "lane": "hands",
+     "text": "ご飯を混ぜ、子どもの分を取り分けて冷ます。大人の分を皿に盛る"
+    },
+    {
+     "minute": 33,
+     "lane": "gas-r",
+     "text": "卵を3回に分けて焼く（子どもの分が先）"
+    },
+    {
+     "minute": 42,
+     "lane": "hands",
+     "text": "卵をのせ、ケチャップをかける。子どもの分を切る"
+    },
+    {
+     "minute": 45,
+     "lane": "hands",
+     "text": "配膳"
+    }
+   ],
+   "steps": [
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 1,
+     "title": "米を研ぎ、湯を沸かす",
+     "kind": "prep",
+     "tag": "rice",
+     "minutes": 5,
+     "start": 0,
+     "heat": null,
+     "text": "電気ケトルにたっぷり800mlほどを入れて沸かす（ご飯と、副菜の湯むきに使う）。米 1.5合を研ぎ、ザルに上げて水けをよく切る。浸水はしなくてよい。",
+     "cue": "ザルを振っても水が落ちてこない。ケトルの湯が沸いている。",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "米"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 2,
+     "title": "米をバターで炒める",
+     "kind": "heat",
+     "tag": "stir-fry",
+     "minutes": 2,
+     "start": 5,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "鍋にバター 10gを溶かし、米を入れてお玉で底から混ぜながら炒める。",
+     "cue": "米の1粒ずつに油が回ってつやが出て、バターの香りが立つ。",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "バター",
+      "米"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 3,
+     "title": "湯とコンソメを入れて沸かす",
+     "kind": "heat",
+     "tag": "boil",
+     "minutes": 2,
+     "start": 7,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "中火"
+     },
+     "text": "ケトルの湯 340mlを計って注ぎ、コンソメ 0.5個を崩して入れる。底を一度こそげるように混ぜ、沸くまで待つ。",
+     "cue": "全体がふつふつと泡立ち、コンソメの粒が溶けている。",
+     "caution": "熱い鍋に湯を注ぐと蒸気が上がる。鍋のふちから静かに入れる。",
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "水",
+      "コンソメ"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 4,
+     "title": "蓋をして弱火で炊く",
+     "kind": "wait",
+     "tag": "simmer",
+     "minutes": 12,
+     "start": 9,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "弱火"
+     },
+     "text": "蓋をして弱火で12分炊く。途中で蓋は開けない。この間に副菜のマリネを作る。",
+     "cue": "ぐつぐつという音がチリチリと小さくなり、表面に湯が見えない。",
+     "caution": "12分で表面に湯が残っていたら、蓋をして弱火であと2分。",
+     "timer": 720,
+     "kid": null,
+     "ingredients": []
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 5,
+     "title": "ケチャップをのせて蒸らす",
+     "kind": "wait",
+     "tag": "wait",
+     "minutes": 10,
+     "start": 21,
+     "heat": {
+      "equipment": "gas-l",
+      "level": "消火（余熱）"
+     },
+     "text": "火を止める。ケチャップ 大さじ3をご飯の上に広げてのせ（残りの大さじ1は仕上げに）、すぐ蓋をして10分蒸らす。",
+     "cue": "米に芯がなく、指でつぶすとふっくらつぶれる。",
+     "caution": null,
+     "timer": 600,
+     "kid": null,
+     "ingredients": [
+      "ケチャップ"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 6,
+     "title": "卵液を作る",
+     "kind": "prep",
+     "tag": "season",
+     "minutes": 3,
+     "start": 23,
+     "heat": null,
+     "text": "ボウル（中）に卵 4個を割り入れ、牛乳 大さじ2を加えて、菜箸で白身を切るように混ぜる。",
+     "cue": "白身のかたまりがなく、持ち上げるとさらっと落ちる。",
+     "caution": null,
+     "timer": null,
+     "kid": null,
+     "ingredients": [
+      "卵",
+      "牛乳"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 7,
+     "title": "ご飯を混ぜて取り分ける",
+     "kind": "prep",
+     "tag": "kid",
+     "minutes": 2,
+     "start": 31,
+     "heat": null,
+     "text": "鍋のご飯を底から切るように混ぜ、ケチャップを全体に回す。子どもの分（茶碗に軽く半分）を取り分け、残りを大人2皿に盛って形を整える。",
+     "cue": "白い所がなく、全体が均一な薄い赤色。",
+     "caution": null,
+     "timer": null,
+     "kid": "ここで取り分け、ひと口大の小さなおにぎりにして冷ます。固めなら湯 小さじ1を足して混ぜる。",
+     "ingredients": []
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 8,
+     "title": "卵を3回に分けて焼く",
+     "kind": "heat",
+     "tag": "sear",
+     "minutes": 9,
+     "start": 33,
+     "heat": {
+      "equipment": "gas-r",
+      "level": "中火→弱火"
+     },
+     "text": "フライパンにバター 10gの1/3を溶かし、卵液の約1/4（子どもの分）を流して広げる。中火で30秒、縁が固まったら蓋をして弱火で1分、返して30秒焼き、皿に出す。残りのバターと卵液を半分ずつ使い、大人の2枚を同じように焼く。",
+     "cue": "表面につやが残っても液が流れず、中まで固まっている。裏は薄い焼き色。",
+     "caution": "フライ返しを差し入れて底がはがれるのを確かめてから返す。はがれにくければ、返さず蓋をしたまま弱火であと1分焼いて火を通す。",
+     "timer": null,
+     "kid": "子どもの分は最初に焼き、中まで完全に固めてから冷ます。",
+     "ingredients": [
+      "バター",
+      "卵"
+     ]
+    },
+    {
+     "dish": "鍋炊きケチャップライスのオムライス",
+     "n": 9,
+     "title": "盛り付けて配膳",
+     "kind": "serve",
+     "tag": "serve",
+     "minutes": 3,
+     "start": 42,
+     "heat": null,
+     "text": "大人の皿のご飯に卵を1枚ずつかぶせ、残りのケチャップ 大さじ1を半分ずつかける。副菜を添えて出す。",
+     "cue": "卵がご飯を覆い、赤いケチャップがひとすじ見える。",
+     "caution": null,
+     "timer": null,
+     "kid": "卵は1cm幅の短い帯に切り、おにぎりと並べる。ケチャップは足さない。人肌に冷めたのを確かめて出す。",
+     "ingredients": [
+      "ケチャップ"
+     ]
+    }
+   ],
+   "cleanup": {
+    "dishwasher": [
+     "bowl-m"
+    ],
+    "hand": [
+     "pot20",
+     "fp26"
+    ],
+    "note": "鍋はご飯をよそったらすぐ湯を張ると、底のおこげがはがれやすい"
+   },
+   "photo": null,
+   "stats": {
+    "cooked": 0,
+    "r_avg": null,
+    "f_avg": null,
+    "last": null
+   },
+   "detail": "full",
+   "together": [
+    "r-20261229-mini-tomato-to-uzura-no-honey-marinade-f"
+   ],
+   "memo": []
+  },
+  "side_recipe_ids": [
+   "r-20261229-mini-tomato-to-uzura-no-honey-marinade-f"
+  ],
+  "side_recipes": [
+   {
+    "id": "r-20261229-mini-tomato-to-uzura-no-honey-marinade-f",
+    "title": "ミニトマトとうずらの卵のハニーマリネ風",
+    "version": 1,
+    "supersedes": null,
+    "status": "draft",
+    "created": "2026-12-29",
+    "request": "req-20261229-1734-smri",
+    "generated_by": {
+     "model": "claude-code",
+     "prompt_version": 11
+    },
+    "type": "dinner",
+    "servings": {
+     "adults": 2,
+     "kids": 1
+    },
+    "time": {
+     "budget": 60,
+     "planned": 24,
+     "active": 10,
+     "raw_estimate": 20,
+     "speed_factor": 0.96
+    },
+    "image_text": "皮をむいてつるんとした赤いミニトマトと白いうずらの卵が、甘酸っぱい汁をまとって小鉢でつやつや光っている。オリーブオイルの粒が汁に浮かぶ。",
+    "dishes": [
+     {
+      "name": "ミニトマトとうずらの卵のハニーマリネ風",
+      "role": "side"
+     }
+    ],
+    "equipment": [
+     "kettle",
+     "bowl-l"
+    ],
+    "ingredients": [
+     {
+      "name": "ミニトマト",
+      "qty": 1,
+      "unit": "パック",
+      "grams": 150,
+      "pantry": "ミニトマト",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": null,
+      "use_up": true
+     },
+     {
+      "name": "調理済うずらの卵",
+      "qty": 6,
+      "unit": "個",
+      "grams": 60,
+      "pantry": "調理済うずらの卵",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "酢",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 15,
+      "pantry": "酢",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "砂糖",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 9,
+      "pantry": "砂糖",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": "はちみつ 大さじ1/2（あれば。こちらが本来のハニーマリネ）",
+      "use_up": false
+     },
+     {
+      "name": "オリーブオイル",
+      "qty": 1,
+      "unit": "大さじ",
+      "grams": 12,
+      "pantry": "オリーブオイル",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": null,
+      "use_up": false
+     },
+     {
+      "name": "塩",
+      "qty": 0.125,
+      "unit": "小さじ",
+      "grams": 0.75,
+      "pantry": "塩",
+      "for": "ミニトマトとうずらの卵のハニーマリネ風",
+      "substitute": null,
+      "use_up": false
+     }
+    ],
+    "tags": [
+     "トマト",
+     "うずらの卵",
+     "マリネ",
+     "火を使わない",
+     "副菜",
+     "子ども取り分け"
+    ],
+    "salt": {
+     "total_g": 0.8,
+     "adult_per_serving_g": 0.4,
+     "kid_g": 0.1
+    },
+    "kid": {
+     "rule": "separate",
+     "cut": "ミニトマトもうずらの卵も必ず4等分",
+     "note": "皮をむいたミニトマト2個とうずらの卵1個を、和える前に取り分ける。マリネ液は小さじ1/2だけからめる。丸のままは出さない。"
+    },
+    "keep": {
+     "fridge_days": 1,
+     "freezer": false,
+     "reheat": "温めずに冷たいまま。子どもの分は当日に食べ切る"
+    },
+    "timeline": [
+     {
+      "minute": 0,
+      "lane": "hands",
+      "text": "ミニトマトのヘタを取り、切り込みを入れて熱湯に20秒"
+     },
+     {
+      "minute": 4,
+      "lane": "hands",
+      "text": "冷水に取って皮をむく"
+     },
+     {
+      "minute": 7,
+      "lane": "hands",
+      "text": "マリネ液を混ぜ、子どもの分を取り分けて和える"
+     },
+     {
+      "minute": 9,
+      "lane": "hands",
+      "text": "冷蔵庫で10分以上おく（主菜の仕上げ中）"
+     },
+     {
+      "minute": 19,
+      "lane": "hands",
+      "text": "小鉢に盛る"
+     },
+     {
+      "minute": 20,
+      "lane": "hands",
+      "text": "配膳"
+     }
+    ],
+    "steps": [
+     {
+      "dish": "ミニトマトとうずらの卵のハニーマリネ風",
+      "n": 1,
+      "title": "ミニトマトを湯につける",
+      "kind": "prep",
+      "tag": "boil",
+      "minutes": 4,
+      "start": 0,
+      "heat": null,
+      "text": "ミニトマト 1パックのヘタを取り、おしりに包丁の先で浅い切り込みを入れる。ボウル（大）に入れ、電気ケトルの熱湯をかぶるまで注いで20秒おく。",
+      "cue": "切り込みの所から皮がめくれてくる。",
+      "caution": "20秒より長くおくと実が崩れる。すぐ冷水へ。",
+      "timer": 20,
+      "kid": null,
+      "ingredients": [
+       "ミニトマト"
+      ]
+     },
+     {
+      "dish": "ミニトマトとうずらの卵のハニーマリネ風",
+      "n": 2,
+      "title": "皮をむく",
+      "kind": "prep",
+      "tag": "cut",
+      "minutes": 3,
+      "start": 4,
+      "heat": null,
+      "text": "ザルに上げて冷水で冷やし、めくれた所から指で皮をむく。水けをよく切る。",
+      "cue": "つるんと皮がむけ、形が崩れていない。",
+      "caution": null,
+      "timer": null,
+      "kid": "皮がないので子どもも噛み切りやすい。",
+      "ingredients": [
+       "ミニトマト"
+      ]
+     },
+     {
+      "dish": "ミニトマトとうずらの卵のハニーマリネ風",
+      "n": 3,
+      "title": "マリネ液で和える",
+      "kind": "prep",
+      "tag": "season",
+      "minutes": 2,
+      "start": 7,
+      "heat": null,
+      "text": "空けたボウルをふき、酢 大さじ1、砂糖 大さじ1、塩 小さじ1/8を溶けるまで混ぜ、オリーブオイル 大さじ1を加える。子どもの分を取り分け、残りのミニトマトと調理済うずらの卵を入れて和える。はちみつがあれば、砂糖の代わりに大さじ1/2使う。",
+      "cue": "砂糖のざらつきが消え、液が少しとろっとして全体につやが出る。",
+      "caution": null,
+      "timer": null,
+      "kid": "和える前にミニトマト2個とうずらの卵1個を取り、4等分に切ってマリネ液 小さじ1/2だけからめる。",
+      "ingredients": [
+       "酢",
+       "砂糖",
+       "塩",
+       "オリーブオイル",
+       "ミニトマト",
+       "調理済うずらの卵"
+      ]
+     },
+     {
+      "dish": "ミニトマトとうずらの卵のハニーマリネ風",
+      "n": 4,
+      "title": "冷やして味をなじませる",
+      "kind": "prep",
+      "tag": "marinate",
+      "minutes": 10,
+      "start": 9,
+      "heat": null,
+      "text": "ラップをかけて冷蔵庫に10分以上おく。その間に主菜を仕上げる。",
+      "cue": "ミニトマトから汁が出て、マリネ液が薄い赤色になる。",
+      "caution": null,
+      "timer": 600,
+      "kid": null,
+      "ingredients": []
+     },
+     {
+      "dish": "ミニトマトとうずらの卵のハニーマリネ風",
+      "n": 5,
+      "title": "盛り付けて配膳",
+      "kind": "serve",
+      "tag": "serve",
+      "minutes": 1,
+      "start": 19,
+      "heat": null,
+      "text": "軽く混ぜ、汁ごと小鉢に盛る。",
+      "cue": "赤と白が交互に見え、器の底に汁がたまっている。",
+      "caution": null,
+      "timer": null,
+      "kid": "丸い形が残っていないか確かめてから出す。",
+      "ingredients": []
+     }
+    ],
+    "cleanup": {
+     "dishwasher": [
+      "bowl-l"
+     ],
+     "hand": [],
+     "note": "ザルは米を研いだ物を洗って使い回す"
+    },
+    "photo": null,
+    "stats": {
+     "cooked": 0,
+     "r_avg": null,
+     "f_avg": null,
+     "last": null
+    },
+    "detail": "full",
+    "together": [
+     "r-20261229-nabe-daki-ketchup-rice-no-omurice"
+    ],
+    "memo": []
+   }
+  ],
+  "model": "claude-code",
+  "prompt_version": 11,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0.0,
+  "seconds": 0
+ },
+ "finished": "2026-12-29T17:36:09+09:00"
 }
